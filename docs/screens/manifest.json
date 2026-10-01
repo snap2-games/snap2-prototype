@@ -1,0 +1,1811 @@
+[
+  {
+    "section": "A. Guest",
+    "group": "G1 Browse and play",
+    "flow": "G1",
+    "label": "Landing",
+    "file": "G1-landing.webp",
+    "persona": "guest",
+    "route": "#/"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1 Browse and play",
+    "flow": "G1",
+    "label": "Discover",
+    "file": "G1-discover.webp",
+    "persona": "guest",
+    "route": "#/library"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1 Browse and play",
+    "flow": "G1",
+    "label": "Game Detail",
+    "file": "G1-game-detail.webp",
+    "persona": "guest",
+    "route": "#/game/century"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1 Browse and play",
+    "flow": "G1",
+    "label": "Playing a game",
+    "file": "G1-playing-a-game.webp",
+    "persona": "guest",
+    "route": "#/game/century?view=play&score=140"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1 Browse and play",
+    "flow": "G1",
+    "label": "End of game",
+    "file": "G1-end-of-game.webp",
+    "persona": "guest",
+    "route": "#/game/century?view=end&score=1240"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1 Browse and play",
+    "flow": "G1",
+    "label": "Gate: save score",
+    "file": "G1-gate-save-score.webp",
+    "persona": "guest",
+    "route": "#/game/century?view=end&score=1240&gate=save%20score"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1 Browse and play",
+    "flow": "G1",
+    "label": "Gate: rate",
+    "file": "G1-gate-rate.webp",
+    "persona": "guest",
+    "route": "#/game/century?view=end&score=1240&gate=rate"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1 Browse and play",
+    "flow": "G1",
+    "label": "Gate: remix",
+    "file": "G1-gate-remix.webp",
+    "persona": "guest",
+    "route": "#/game/century?gate=remix"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1 Browse and play",
+    "flow": "G1",
+    "label": "Gate: full prompt",
+    "file": "G1-gate-full-prompt.webp",
+    "persona": "guest",
+    "route": "#/game/century?gate=full%20prompt"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1 Browse and play",
+    "flow": "G1",
+    "label": "Gate: comment",
+    "file": "G1-gate-comment.webp",
+    "persona": "guest",
+    "route": "#/game/century?gate=comment"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1 Browse and play",
+    "flow": "G1",
+    "label": "Gate: vote",
+    "file": "G1-gate-vote.webp",
+    "persona": "guest",
+    "route": "#/game/century?gate=vote"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1 Browse and play",
+    "flow": "G1",
+    "label": "Gate: save as template",
+    "file": "G1-gate-save-as-template.webp",
+    "persona": "guest",
+    "route": "#/game/century?gate=template"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1 Browse and play",
+    "flow": "G1",
+    "label": "Gate: report",
+    "file": "G1-gate-report.webp",
+    "persona": "guest",
+    "route": "#/game/century?gate=report"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1b Boosts and Playbooks",
+    "flow": "G1b",
+    "label": "Boosts list",
+    "file": "G1b-boosts-list.webp",
+    "persona": "guest",
+    "route": "#/library?tab=skills"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1b Boosts and Playbooks",
+    "flow": "G1b",
+    "label": "Playbooks list",
+    "file": "G1b-playbooks-list.webp",
+    "persona": "guest",
+    "route": "#/library?tab=knowledge"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1b Boosts and Playbooks",
+    "flow": "G1b",
+    "label": "Boost detail",
+    "file": "G1b-boost-detail.webp",
+    "persona": "guest",
+    "route": "#/library/item/card-shuffle"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1b Boosts and Playbooks",
+    "flow": "G1b",
+    "label": "Gate: download",
+    "file": "G1b-gate-download.webp",
+    "persona": "guest",
+    "route": "#/library/item/card-shuffle?gate=download"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1b Boosts and Playbooks",
+    "flow": "G1b",
+    "label": "Gate: rate a Boost",
+    "file": "G1b-gate-rate-a-boost.webp",
+    "persona": "guest",
+    "route": "#/library/item/card-shuffle?gate=rate"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1c Community",
+    "flow": "G1c",
+    "label": "Community list",
+    "file": "G1c-community-list.webp",
+    "persona": "guest",
+    "route": "#/community"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1c Community",
+    "flow": "G1c",
+    "label": "Thread",
+    "file": "G1c-thread.webp",
+    "persona": "guest",
+    "route": "#/community/level-3-layout"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1c Community",
+    "flow": "G1c",
+    "label": "Gate: comment",
+    "file": "G1c-gate-comment.webp",
+    "persona": "guest",
+    "route": "#/community/level-3-layout?gate=comment"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1c Community",
+    "flow": "G1c",
+    "label": "Gate: vote",
+    "file": "G1c-gate-vote.webp",
+    "persona": "guest",
+    "route": "#/community/level-3-layout?gate=vote"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1c Community",
+    "flow": "G1c",
+    "label": "Gate: start a thread",
+    "file": "G1c-gate-start-a-thread.webp",
+    "persona": "guest",
+    "route": "#/community?gate=post"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G1c Community",
+    "flow": "G1c",
+    "label": "Gate: follow a creator",
+    "file": "G1c-gate-follow-a-creator.webp",
+    "persona": "guest",
+    "route": "#/creator/mazerunner?gate=follow"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G2, G2b, G2c Guest chat",
+    "flow": "G2",
+    "label": "Chat: empty",
+    "file": "G2-chat-empty.webp",
+    "persona": "guest",
+    "route": "#/chat"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G2, G2b, G2c Guest chat",
+    "flow": "G2",
+    "label": "Chat: mid conversation",
+    "file": "G2-chat-mid-conversation.webp",
+    "persona": "guest",
+    "route": "#/chat?demo=mid"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G2, G2b, G2c Guest chat",
+    "flow": "G2",
+    "label": "Chat: final prompt ready",
+    "file": "G2-chat-final-prompt-ready.webp",
+    "persona": "guest",
+    "route": "#/chat?demo=final"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G2, G2b, G2c Guest chat",
+    "flow": "G2",
+    "label": "Gate: build",
+    "file": "G2-gate-build.webp",
+    "persona": "guest",
+    "route": "#/chat?demo=final&gate=build"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G2, G2b, G2c Guest chat",
+    "flow": "G2",
+    "label": "Chat: 10 messages used",
+    "file": "G2-chat-10-messages-used.webp",
+    "persona": "guest",
+    "route": "#/chat?demo=limit"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G2, G2b, G2c Guest chat",
+    "flow": "G2",
+    "label": "Gate: guest limit reached",
+    "file": "G2-gate-guest-limit-reached.webp",
+    "persona": "guest",
+    "route": "#/chat?demo=limit&gate=guest%20limit"
+  },
+  {
+    "section": "A. Guest",
+    "group": "G2, G2b, G2c Guest chat",
+    "flow": "G2",
+    "label": "Chat: off-topic reply",
+    "file": "G2-chat-off-topic-reply.webp",
+    "persona": "guest",
+    "route": "#/chat?demo=offtopic"
+  },
+  {
+    "section": "B. Account",
+    "group": "A1, A1b, A1c Sign up",
+    "flow": "A1",
+    "label": "Sign-up screen",
+    "file": "A1-sign-up-screen.webp",
+    "persona": "guest",
+    "route": "#/sign-up"
+  },
+  {
+    "section": "B. Account",
+    "group": "A1, A1b, A1c Sign up",
+    "flow": "A1",
+    "label": "Google account picker",
+    "file": "A1-google-account-picker.webp",
+    "persona": "guest",
+    "route": "#/sign-up/google"
+  },
+  {
+    "section": "B. Account",
+    "group": "A1, A1b, A1c Sign up",
+    "flow": "A1",
+    "label": "Email form",
+    "file": "A1-email-form.webp",
+    "persona": "guest",
+    "route": "#/sign-up/email"
+  },
+  {
+    "section": "B. Account",
+    "group": "A1, A1b, A1c Sign up",
+    "flow": "A1",
+    "label": "Email form: errors",
+    "file": "A1-email-form-errors.webp",
+    "persona": "guest",
+    "route": "#/sign-up/email?errors=1"
+  },
+  {
+    "section": "B. Account",
+    "group": "A1, A1b, A1c Sign up",
+    "flow": "A1b",
+    "label": "Email already has an account (A1b)",
+    "file": "A1b-email-already-has-an-account.webp",
+    "persona": "guest",
+    "route": "#/sign-up/email?exists=1&email=taken%40example.com"
+  },
+  {
+    "section": "B. Account",
+    "group": "A1, A1b, A1c Sign up",
+    "flow": "A1",
+    "label": "Verification email sent",
+    "file": "A1-verification-email-sent.webp",
+    "persona": "guest",
+    "route": "#/sign-up/check-email"
+  },
+  {
+    "section": "B. Account",
+    "group": "A1, A1b, A1c Sign up",
+    "flow": "A1c",
+    "label": "New verification email sent (A1c)",
+    "file": "A1c-new-verification-email-sent.webp",
+    "persona": "guest",
+    "route": "#/sign-up/check-email?resent=1"
+  },
+  {
+    "section": "B. Account",
+    "group": "A1, A1b, A1c Sign up",
+    "flow": "A1c",
+    "label": "Verification link expired (A1c)",
+    "file": "A1c-verification-link-expired.webp",
+    "persona": "guest",
+    "route": "#/verify?link=expired"
+  },
+  {
+    "section": "B. Account",
+    "group": "A1, A1b, A1c Sign up",
+    "flow": "A1",
+    "label": "Set display name and username",
+    "file": "A1-set-display-name-and-username.webp",
+    "persona": "guest",
+    "route": "#/sign-up/profile"
+  },
+  {
+    "section": "B. Account",
+    "group": "A1, A1b, A1c Sign up",
+    "flow": "A1",
+    "label": "Username taken",
+    "file": "A1-username-taken.webp",
+    "persona": "guest",
+    "route": "#/sign-up/profile?demo=taken"
+  },
+  {
+    "section": "B. Account",
+    "group": "A3, A4, A5, A6 Log in",
+    "flow": "A3",
+    "label": "Log in",
+    "file": "A3-log-in.webp",
+    "persona": "guest",
+    "route": "#/log-in"
+  },
+  {
+    "section": "B. Account",
+    "group": "A3, A4, A5, A6 Log in",
+    "flow": "A3",
+    "label": "Google account picker",
+    "file": "A3-google-account-picker.webp",
+    "persona": "guest",
+    "route": "#/log-in?step=google"
+  },
+  {
+    "section": "B. Account",
+    "group": "A3, A4, A5, A6 Log in",
+    "flow": "A3",
+    "label": "Email or password incorrect",
+    "file": "A3-email-or-password-incorrect.webp",
+    "persona": "guest",
+    "route": "#/log-in?problem=incorrect&email=starter%40example.test"
+  },
+  {
+    "section": "B. Account",
+    "group": "A3, A4, A5, A6 Log in",
+    "flow": "A5",
+    "label": "Google account signing in with a password (A5)",
+    "file": "A5-google-account-signing-in-with-a-password.webp",
+    "persona": "guest",
+    "route": "#/log-in?problem=google&email=nazar%40example.com"
+  },
+  {
+    "section": "B. Account",
+    "group": "A3, A4, A5, A6 Log in",
+    "flow": "A3",
+    "label": "Forgot password: enter email",
+    "file": "A3-forgot-password-enter-email.webp",
+    "persona": "guest",
+    "route": "#/log-in/forgot"
+  },
+  {
+    "section": "B. Account",
+    "group": "A3, A4, A5, A6 Log in",
+    "flow": "A3",
+    "label": "Forgot password: link sent",
+    "file": "A3-forgot-password-link-sent.webp",
+    "persona": "guest",
+    "route": "#/log-in/forgot?sent=1&email=starter%40example.test"
+  },
+  {
+    "section": "B. Account",
+    "group": "A3, A4, A5, A6 Log in",
+    "flow": "A3",
+    "label": "Forgot password: Google account, no email",
+    "file": "A3-forgot-password-google-account-no-email.webp",
+    "persona": "guest",
+    "route": "#/log-in/forgot?sent=1&email=nazar%40example.com"
+  },
+  {
+    "section": "B. Account",
+    "group": "A3, A4, A5, A6 Log in",
+    "flow": "A3",
+    "label": "Forgot password: no such account",
+    "file": "A3-forgot-password-no-such-account.webp",
+    "persona": "guest",
+    "route": "#/log-in/forgot?sent=1&email=nobody%40example.test"
+  },
+  {
+    "section": "B. Account",
+    "group": "A3, A4, A5, A6 Log in",
+    "flow": "A3",
+    "label": "Set a new password",
+    "file": "A3-set-a-new-password.webp",
+    "persona": "guest",
+    "route": "#/log-in/reset?link=valid&email=starter%40example.test"
+  },
+  {
+    "section": "B. Account",
+    "group": "A3, A4, A5, A6 Log in",
+    "flow": "A3",
+    "label": "Reset link expired",
+    "file": "A3-reset-link-expired.webp",
+    "persona": "guest",
+    "route": "#/log-in/reset?link=expired&email=starter%40example.test"
+  },
+  {
+    "section": "B. Account",
+    "group": "A3, A4, A5, A6 Log in",
+    "flow": "A6",
+    "label": "Session expired popup (A6)",
+    "file": "A6-session-expired-popup.webp",
+    "persona": "starter",
+    "route": "#/project/new?expire=now"
+  },
+  {
+    "section": "B. Account",
+    "group": "A2, A2b Settings",
+    "flow": "A2",
+    "label": "Profile",
+    "file": "A2-profile.webp",
+    "persona": "creator",
+    "route": "#/settings"
+  },
+  {
+    "section": "B. Account",
+    "group": "A2, A2b Settings",
+    "flow": "A2",
+    "label": "Profile: username taken",
+    "file": "A2-profile-username-taken.webp",
+    "persona": "creator",
+    "route": "#/settings?demo=taken"
+  },
+  {
+    "section": "B. Account",
+    "group": "A2, A2b Settings",
+    "flow": "A2",
+    "label": "Privacy (Creator)",
+    "file": "A2-privacy-creator.webp",
+    "persona": "creator",
+    "route": "#/settings?tab=privacy"
+  },
+  {
+    "section": "B. Account",
+    "group": "A2, A2b Settings",
+    "flow": "A2",
+    "label": "Privacy: explain popup (Creator)",
+    "file": "A2-privacy-explain-popup-creator.webp",
+    "persona": "creator",
+    "route": "#/settings?tab=privacy&modal=explain"
+  },
+  {
+    "section": "B. Account",
+    "group": "A2, A2b Settings",
+    "flow": "A2",
+    "label": "Privacy (Starter)",
+    "file": "A2-privacy-starter.webp",
+    "persona": "starter",
+    "route": "#/settings?tab=privacy"
+  },
+  {
+    "section": "B. Account",
+    "group": "A2, A2b Settings",
+    "flow": "A2",
+    "label": "Privacy: Creator feature popup (Starter)",
+    "file": "A2-privacy-creator-feature-popup-starter.webp",
+    "persona": "starter",
+    "route": "#/settings?tab=privacy&modal=creator-only"
+  },
+  {
+    "section": "C. Create",
+    "group": "C1, C1b, C1c First build",
+    "flow": "C1",
+    "label": "Chat: empty",
+    "file": "C1-chat-empty.webp",
+    "persona": "starter",
+    "route": "#/project/new"
+  },
+  {
+    "section": "C. Create",
+    "group": "C1, C1b, C1c First build",
+    "flow": "C1",
+    "label": "Chat: final prompt ready",
+    "file": "C1-chat-final-prompt-ready.webp",
+    "persona": "starter",
+    "route": "#/project/new?demo=final"
+  },
+  {
+    "section": "C. Create",
+    "group": "C1, C1b, C1c First build",
+    "flow": "C1d",
+    "label": "Game type and scoring changed by a message (C1d)",
+    "file": "C1d-game-type-and-scoring-changed-by-a-message.webp",
+    "persona": "starter",
+    "route": "#/project/new?demo=final&shot=retype"
+  },
+  {
+    "section": "C. Create",
+    "group": "C1, C1b, C1c First build",
+    "flow": "C1",
+    "label": "Build running (Build Console)",
+    "file": "C1-build-running-build-console.webp",
+    "persona": "starter",
+    "route": "#/project/new?demo=building"
+  },
+  {
+    "section": "C. Create",
+    "group": "C1, C1b, C1c First build",
+    "flow": "C1",
+    "label": "Build finished: game preview",
+    "file": "C1-build-finished-game-preview.webp",
+    "persona": "starter",
+    "route": "#/project/century"
+  },
+  {
+    "section": "C. Create",
+    "group": "C1, C1b, C1c First build",
+    "flow": "C1b",
+    "label": "Build failed (C1b)",
+    "file": "C1b-build-failed.webp",
+    "persona": "starter",
+    "route": "#/project/new?demo=failed"
+  },
+  {
+    "section": "C. Create",
+    "group": "C1, C1b, C1c First build",
+    "flow": "C1c",
+    "label": "Build blocked (C1c)",
+    "file": "C1c-build-blocked.webp",
+    "persona": "starter",
+    "route": "#/project/new?demo=blocked"
+  },
+  {
+    "section": "C. Create",
+    "group": "C1, C1b, C1c First build",
+    "flow": "C1",
+    "label": "Project limit popup (second project)",
+    "file": "C1-project-limit-popup-second-project.webp",
+    "persona": "starter",
+    "route": "#/project/new?demo=has-project"
+  },
+  {
+    "section": "C. Create",
+    "group": "C2, C2b Upload a game",
+    "flow": "C2",
+    "label": "Upload screen",
+    "file": "C2-upload-screen.webp",
+    "persona": "starter",
+    "route": "#/project/upload"
+  },
+  {
+    "section": "C. Create",
+    "group": "C2, C2b Upload a game",
+    "flow": "C2",
+    "label": "Details form (file chosen)",
+    "file": "C2-details-form-file-chosen.webp",
+    "persona": "starter",
+    "route": "#/project/upload?sample=clean"
+  },
+  {
+    "section": "C. Create",
+    "group": "C2, C2b Upload a game",
+    "flow": "C2",
+    "label": "File error: too big",
+    "file": "C2-file-error-too-big.webp",
+    "persona": "starter",
+    "route": "#/project/upload?sample=big"
+  },
+  {
+    "section": "C. Create",
+    "group": "C2, C2b Upload a game",
+    "flow": "C2",
+    "label": "File error: corrupted zip",
+    "file": "C2-file-error-corrupted-zip.webp",
+    "persona": "starter",
+    "route": "#/project/upload?sample=corrupted"
+  },
+  {
+    "section": "C. Create",
+    "group": "C2, C2b Upload a game",
+    "flow": "C2",
+    "label": "File error: empty zip",
+    "file": "C2-file-error-empty-zip.webp",
+    "persona": "starter",
+    "route": "#/project/upload?sample=empty"
+  },
+  {
+    "section": "C. Create",
+    "group": "C2, C2b Upload a game",
+    "flow": "C2",
+    "label": "File error: not a zip",
+    "file": "C2-file-error-not-a-zip.webp",
+    "persona": "starter",
+    "route": "#/project/upload?sample=notzip"
+  },
+  {
+    "section": "C. Create",
+    "group": "C2, C2b Upload a game",
+    "flow": "C2",
+    "label": "Scan: clean, straight to preview",
+    "file": "C2-scan-clean-straight-to-preview.webp",
+    "persona": "starter",
+    "route": "#/project/upload?sample=clean&autorun=1"
+  },
+  {
+    "section": "C. Create",
+    "group": "C2, C2b Upload a game",
+    "flow": "C2",
+    "label": "Scan results: warnings only",
+    "file": "C2-scan-results-warnings-only.webp",
+    "persona": "starter",
+    "route": "#/project/upload?sample=warnings&autorun=1"
+  },
+  {
+    "section": "C. Create",
+    "group": "C2, C2b Upload a game",
+    "flow": "C2c",
+    "label": "Scan results: not bot-ready (C2c)",
+    "file": "C2c-scan-results-not-bot-ready.webp",
+    "persona": "starter",
+    "route": "#/project/upload?sample=nobot&autorun=1"
+  },
+  {
+    "section": "C. Create",
+    "group": "C2, C2b Upload a game",
+    "flow": "C2",
+    "label": "Scan results: must fix",
+    "file": "C2-scan-results-must-fix.webp",
+    "persona": "starter",
+    "route": "#/project/upload?sample=mustfix&autorun=1"
+  },
+  {
+    "section": "C. Create",
+    "group": "C2, C2b Upload a game",
+    "flow": "C2b",
+    "label": "Upload blocked (C2b)",
+    "file": "C2b-upload-blocked.webp",
+    "persona": "starter",
+    "route": "#/project/upload?sample=blocked&autorun=1"
+  },
+  {
+    "section": "C. Create",
+    "group": "C3 Iterate on a game",
+    "flow": "C3",
+    "label": "Century, v1 in the preview",
+    "file": "C3-century-v1-in-the-preview.webp",
+    "persona": "starter",
+    "route": "#/project/century"
+  },
+  {
+    "section": "C. Create",
+    "group": "C3 Iterate on a game",
+    "flow": "C3",
+    "label": "Change applied (non-breaking)",
+    "file": "C3-change-applied-non-breaking.webp",
+    "persona": "starter",
+    "route": "#/project/century?try=darker-cards"
+  },
+  {
+    "section": "C. Create",
+    "group": "C3 Iterate on a game",
+    "flow": "C3",
+    "label": "Breaking change: fork suggested",
+    "file": "C3-breaking-change-fork-suggested.webp",
+    "persona": "starter",
+    "route": "#/project/century?try=first-to-50"
+  },
+  {
+    "section": "C. Create",
+    "group": "C4 Fork a variation",
+    "flow": "C4",
+    "label": "Fork suggested from a change",
+    "file": "C4-fork-suggested-from-a-change.webp",
+    "persona": "starter",
+    "route": "#/project/century?try=t10"
+  },
+  {
+    "section": "C. Create",
+    "group": "C4 Fork a variation",
+    "flow": "C4",
+    "label": "Name your variation popup",
+    "file": "C4-name-your-variation-popup.webp",
+    "persona": "starter",
+    "route": "#/project/century?fork=name"
+  },
+  {
+    "section": "C. Create",
+    "group": "C4 Fork a variation",
+    "flow": "C4",
+    "label": "Variation limit popup",
+    "file": "C4-variation-limit-popup.webp",
+    "persona": "starter",
+    "route": "#/project/century?variations=3&fork=name"
+  },
+  {
+    "section": "C. Create",
+    "group": "C4 Fork a variation",
+    "flow": "C4",
+    "label": "Variation created (its chat)",
+    "file": "C4-variation-created-its-chat.webp",
+    "persona": "starter",
+    "route": "#/project/century-var-1790795472810cy19"
+  },
+  {
+    "section": "C. Create",
+    "group": "C4 Fork a variation",
+    "flow": "C4",
+    "label": "Projects overview with variations",
+    "file": "C4-projects-overview-with-variations.webp",
+    "persona": "starter",
+    "route": "#/project/overview?demo=variations"
+  },
+  {
+    "section": "C. Create",
+    "group": "C5 Restore from version history",
+    "flow": "C5",
+    "label": "Century with three versions",
+    "file": "C5-century-with-three-versions.webp",
+    "persona": "starter",
+    "route": "#/project/century?history=c3"
+  },
+  {
+    "section": "C. Create",
+    "group": "C5 Restore from version history",
+    "flow": "C5",
+    "label": "Version history panel",
+    "file": "C5-version-history-panel.webp",
+    "persona": "starter",
+    "route": "#/project/century?history=c3&panel=history"
+  },
+  {
+    "section": "C. Create",
+    "group": "C5 Restore from version history",
+    "flow": "C5",
+    "label": "Restore an older version (picked)",
+    "file": "C5-restore-an-older-version-picked.webp",
+    "persona": "starter",
+    "route": "#/project/century?history=c3&panel=restore"
+  },
+  {
+    "section": "C. Create",
+    "group": "C5 Restore from version history",
+    "flow": "C5",
+    "label": "Restored to an older version",
+    "file": "C5-restored-to-an-older-version.webp",
+    "persona": "starter",
+    "route": "#/project/century?history=c3&panel=restored"
+  },
+  {
+    "section": "C. Create",
+    "group": "C6 Remix",
+    "flow": "C6",
+    "label": "Remix chat: canon loaded",
+    "file": "C6-remix-chat-canon-loaded.webp",
+    "persona": "creator",
+    "route": "#/project/remix-tic-tac-toe-1790795494634"
+  },
+  {
+    "section": "D. Publish",
+    "group": "P1, P1b Submit for review",
+    "flow": "P1",
+    "label": "Ready to submit (played through)",
+    "file": "P1-ready-to-submit-played-through.webp",
+    "persona": "creator",
+    "route": "#/project/century?played=1"
+  },
+  {
+    "section": "D. Publish",
+    "group": "P1, P1b Submit for review",
+    "flow": "P1",
+    "label": "Submit popup",
+    "file": "P1-submit-popup.webp",
+    "persona": "creator",
+    "route": "#/project/century?played=1&shot=submit"
+  },
+  {
+    "section": "D. Publish",
+    "group": "P1, P1b Submit for review",
+    "flow": "P1b",
+    "label": "Finish your game once first (P1b)",
+    "file": "P1b-finish-your-game-once-first.webp",
+    "persona": "creator",
+    "route": "#/project/century?shot=submit"
+  },
+  {
+    "section": "D. Publish",
+    "group": "P1, P1b Submit for review",
+    "flow": "P1",
+    "label": "Plan gate: submitting is on Creator",
+    "file": "P1-plan-gate-submitting-is-on-creator.webp",
+    "persona": "starter",
+    "route": "#/upgrade"
+  },
+  {
+    "section": "D. Publish",
+    "group": "P1, P1b Submit for review",
+    "flow": "P1",
+    "label": "Submitted: in review",
+    "file": "P1-submitted-in-review.webp",
+    "persona": "creator",
+    "route": "#/project/century?played=1&review=pending"
+  },
+  {
+    "section": "D. Publish",
+    "group": "P2a, P2b, P2c Review outcome",
+    "flow": "P2a",
+    "label": "Approved: Game is live",
+    "file": "P2a-approved-game-is-live.webp",
+    "persona": "creator",
+    "route": "#/project/century?played=1&review=pending&shot=approved"
+  },
+  {
+    "section": "D. Publish",
+    "group": "P2a, P2b, P2c Review outcome",
+    "flow": "P2b",
+    "label": "Returned with reasons (P2b)",
+    "file": "P2b-returned-with-reasons.webp",
+    "persona": "creator",
+    "route": "#/project/century?played=1&review=pending&shot=returned"
+  },
+  {
+    "section": "D. Publish",
+    "group": "P2a, P2b, P2c Review outcome",
+    "flow": "P2c",
+    "label": "Blocked (P2c)",
+    "file": "P2c-blocked.webp",
+    "persona": "creator",
+    "route": "#/project/century?played=1&review=pending&shot=blocked"
+  },
+  {
+    "section": "D. Publish",
+    "group": "P3, P3b Update a live game",
+    "flow": "P3",
+    "label": "Live game",
+    "file": "P3-live-game.webp",
+    "persona": "creator",
+    "route": "#/project/century?played=1&live=1"
+  },
+  {
+    "section": "D. Publish",
+    "group": "P3, P3b Update a live game",
+    "flow": "P3",
+    "label": "Bug fix ready to build",
+    "file": "P3-bug-fix-ready-to-build.webp",
+    "persona": "creator",
+    "route": "#/project/century?played=1&live=1&shot=live-ask"
+  },
+  {
+    "section": "D. Publish",
+    "group": "P3, P3b Update a live game",
+    "flow": "P3",
+    "label": "Bug fix went live, no review",
+    "file": "P3-bug-fix-went-live-no-review.webp",
+    "persona": "creator",
+    "route": "#/project/century?played=1&live=1&shot=live-fix"
+  },
+  {
+    "section": "D. Publish",
+    "group": "P3, P3b Update a live game",
+    "flow": "P3",
+    "label": "Gameplay change: submit for review",
+    "file": "P3-gameplay-change-submit-for-review.webp",
+    "persona": "creator",
+    "route": "#/project/century?played=1&live=1&shot=live-feature"
+  },
+  {
+    "section": "D. Publish",
+    "group": "P3, P3b Update a live game",
+    "flow": "P3c",
+    "label": "Update approved: reset-leaderboard prompt (P3c)",
+    "file": "P3c-update-approved-reset-leaderboard-prompt.webp",
+    "persona": "creator",
+    "route": "#/project/century?played=1&live=1&shot=live-approved"
+  },
+  {
+    "section": "D. Publish",
+    "group": "P3, P3b Update a live game",
+    "flow": "P3b",
+    "label": "Change conflicts with the canon (P3b)",
+    "file": "P3b-change-conflicts-with-the-canon.webp",
+    "persona": "creator",
+    "route": "#/project/century?played=1&live=1&shot=live-conflict"
+  },
+  {
+    "section": "D. Publish",
+    "group": "P4 Undo an update",
+    "flow": "P4",
+    "label": "Version history on a live game",
+    "file": "P4-version-history-on-a-live-game.webp",
+    "persona": "creator",
+    "route": "#/project/century?history=c3&played=1&live=1&panel=history"
+  },
+  {
+    "section": "D. Publish",
+    "group": "P4 Undo an update",
+    "flow": "P4",
+    "label": "Earlier version live again",
+    "file": "P4-earlier-version-live-again.webp",
+    "persona": "creator",
+    "route": "#/project/century?history=c3&played=1&live=1&shot=undo-done"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M1, M1b Upgrade and checkout",
+    "flow": "M1",
+    "label": "Plans",
+    "file": "M1-plans.webp",
+    "persona": "starter",
+    "route": "#/upgrade"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M1, M1b Upgrade and checkout",
+    "flow": "M1",
+    "label": "Plans: sent here from a gate (Remix)",
+    "file": "M1-plans-sent-here-from-a-gate-remix.webp",
+    "persona": "starter",
+    "route": "#/upgrade?reason=Remixing%20is%20on%20the%20Creator%20plan&returnTo=%2Fgame%2Ftic-tac-toe"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M1, M1b Upgrade and checkout",
+    "flow": "M1",
+    "label": "Configure and checkout",
+    "file": "M1-configure-and-checkout.webp",
+    "persona": "starter",
+    "route": "#/upgrade/checkout"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M1, M1b Upgrade and checkout",
+    "flow": "M1",
+    "label": "Checkout: test card filled",
+    "file": "M1-checkout-test-card-filled.webp",
+    "persona": "starter",
+    "route": "#/upgrade/checkout?fill=ok"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M1, M1b Upgrade and checkout",
+    "flow": "M1",
+    "label": "Checkout: declining card filled",
+    "file": "M1-checkout-declining-card-filled.webp",
+    "persona": "starter",
+    "route": "#/upgrade/checkout?fill=decline"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M1, M1b Upgrade and checkout",
+    "flow": "M1b",
+    "label": "Payment declined (M1b)",
+    "file": "M1b-payment-declined.webp",
+    "persona": "starter",
+    "route": "#/upgrade/checkout?demo=declined"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M1, M1b Upgrade and checkout",
+    "flow": "M1",
+    "label": "Welcome to Creator",
+    "file": "M1-welcome-to-creator.webp",
+    "persona": "creator",
+    "route": "#/upgrade/checkout?demo=welcome"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M1c Enterprise enquiry",
+    "flow": "M1c",
+    "label": "Enquiry form",
+    "file": "M1c-enquiry-form.webp",
+    "persona": "starter",
+    "route": "#/upgrade/enterprise"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M1c Enterprise enquiry",
+    "flow": "M1c",
+    "label": "Enquiry form: filled in",
+    "file": "M1c-enquiry-form-filled-in.webp",
+    "persona": "starter",
+    "route": "#/upgrade/enterprise?fill=1"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M1c Enterprise enquiry",
+    "flow": "M1c",
+    "label": "Enquiry sent",
+    "file": "M1c-enquiry-sent.webp",
+    "persona": "starter",
+    "route": "#/upgrade/enterprise?demo=sent"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M1d Manage or cancel plan",
+    "flow": "M1d",
+    "label": "Billing: Creator, monthly",
+    "file": "M1d-billing-creator-monthly.webp",
+    "persona": "creator",
+    "route": "#/settings?tab=billing&demo=monthly"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M1d Manage or cancel plan",
+    "flow": "M1d",
+    "label": "Billing: Creator, annual",
+    "file": "M1d-billing-creator-annual.webp",
+    "persona": "creator",
+    "route": "#/settings?tab=billing&demo=annual"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M1d Manage or cancel plan",
+    "flow": "M1d",
+    "label": "Cancel plan popup",
+    "file": "M1d-cancel-plan-popup.webp",
+    "persona": "creator",
+    "route": "#/settings?tab=billing&demo=cancel-popup"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M1d Manage or cancel plan",
+    "flow": "M1d",
+    "label": "Plan cancelled (ends on a date)",
+    "file": "M1d-plan-cancelled-ends-on-a-date.webp",
+    "persona": "creator",
+    "route": "#/settings?tab=billing&demo=cancelled"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M1d Manage or cancel plan",
+    "flow": "M1d",
+    "label": "Billing: Starter",
+    "file": "M1d-billing-starter.webp",
+    "persona": "starter",
+    "route": "#/settings?tab=billing"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M2a, M2b Credits",
+    "flow": "M2a",
+    "label": "Low credits banner (Starter)",
+    "file": "M2a-low-credits-banner-starter.webp",
+    "persona": "starter",
+    "route": "#/project/century?credits=12"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M2a, M2b Credits",
+    "flow": "M2a",
+    "label": "Low credits banner (Creator)",
+    "file": "M2a-low-credits-banner-creator.webp",
+    "persona": "creator",
+    "route": "#/project/century?credits=12"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M2a, M2b Credits",
+    "flow": "M2a",
+    "label": "Not enough credits to build",
+    "file": "M2a-not-enough-credits-to-build.webp",
+    "persona": "starter",
+    "route": "#/project/new?demo=building&credits=3"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M2a, M2b Credits",
+    "flow": "M2a",
+    "label": "Not enough credits to update",
+    "file": "M2a-not-enough-credits-to-update.webp",
+    "persona": "starter",
+    "route": "#/project/century?credits=3&try=darker-cards"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M3 Project and variation limits",
+    "flow": "M3",
+    "label": "Project limit popup",
+    "file": "M3-project-limit-popup.webp",
+    "persona": "starter",
+    "route": "#/project/new?demo=has-project"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M3 Project and variation limits",
+    "flow": "M3",
+    "label": "Variation limit popup",
+    "file": "M3-variation-limit-popup.webp",
+    "persona": "starter",
+    "route": "#/project/century?variations=3&fork=name"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M4a, M4b Off-topic and fair usage",
+    "flow": "M4a",
+    "label": "Off-topic message: first chat",
+    "file": "M4a-off-topic-message-first-chat.webp",
+    "persona": "starter",
+    "route": "#/project/new?shot=offtopic"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M4a, M4b Off-topic and fair usage",
+    "flow": "M4a",
+    "label": "Off-topic message: on a draft",
+    "file": "M4a-off-topic-message-on-a-draft.webp",
+    "persona": "starter",
+    "route": "#/project/century?shot=offtopic"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M4a, M4b Off-topic and fair usage",
+    "flow": "M4a",
+    "label": "Fair-usage limit on a build (Starter)",
+    "file": "M4a-fair-usage-limit-on-a-build-starter.webp",
+    "persona": "starter",
+    "route": "#/project/new?demo=building&usage=full"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M4a, M4b Off-topic and fair usage",
+    "flow": "M4a",
+    "label": "Fair-usage limit on an update (Starter)",
+    "file": "M4a-fair-usage-limit-on-an-update-starter.webp",
+    "persona": "starter",
+    "route": "#/project/century?usage=full&try=darker-cards"
+  },
+  {
+    "section": "E. Monetisation",
+    "group": "M4a, M4b Off-topic and fair usage",
+    "flow": "M4a",
+    "label": "Fair-usage limit on an update (Creator)",
+    "file": "M4a-fair-usage-limit-on-an-update-creator.webp",
+    "persona": "creator",
+    "route": "#/project/century?usage=full&try=darker-cards"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D1, D1b Browse Discover",
+    "flow": "D1",
+    "label": "Discover: Games",
+    "file": "D1-discover-games.webp",
+    "persona": "starter",
+    "route": "#/library"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D1, D1b Browse Discover",
+    "flow": "D1",
+    "label": "Discover: genre filter",
+    "file": "D1-discover-genre-filter.webp",
+    "persona": "starter",
+    "route": "#/library?genre=Puzzle"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D1, D1b Browse Discover",
+    "flow": "D1",
+    "label": "No results",
+    "file": "D1-no-results.webp",
+    "persona": "starter",
+    "route": "#/library?q=zzzzz"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D1, D1b Browse Discover",
+    "flow": "D1",
+    "label": "Boosts",
+    "file": "D1-boosts.webp",
+    "persona": "starter",
+    "route": "#/library?tab=skills"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D1, D1b Browse Discover",
+    "flow": "D1",
+    "label": "Playbooks",
+    "file": "D1-playbooks.webp",
+    "persona": "starter",
+    "route": "#/library?tab=knowledge"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D1, D1b Browse Discover",
+    "flow": "D1",
+    "label": "Boosts: no results",
+    "file": "D1-boosts-no-results.webp",
+    "persona": "starter",
+    "route": "#/library?tab=skills&q=zzzzz"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D2, D2b to D2f A game",
+    "flow": "D2",
+    "label": "Game Detail",
+    "file": "D2-game-detail.webp",
+    "persona": "starter",
+    "route": "#/game/century"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D2, D2b to D2f A game",
+    "flow": "D2",
+    "label": "Playing a game",
+    "file": "D2-playing-a-game.webp",
+    "persona": "starter",
+    "route": "#/game/century?view=play&score=140"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D2, D2b to D2f A game",
+    "flow": "D2",
+    "label": "End of game",
+    "file": "D2-end-of-game.webp",
+    "persona": "starter",
+    "route": "#/game/century?view=end&score=1240"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D2, D2b to D2f A game",
+    "flow": "D2",
+    "label": "Rated: thanks for rating",
+    "file": "D2-rated-thanks-for-rating.webp",
+    "persona": "starter",
+    "route": "#/game/century?view=end&score=1240"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D2, D2b to D2f A game",
+    "flow": "D2",
+    "label": "Comment posted",
+    "file": "D2-comment-posted.webp",
+    "persona": "starter",
+    "route": "#/game/century?shot=commented"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D2, D2b to D2f A game",
+    "flow": "D2",
+    "label": "Flag a comment popup",
+    "file": "D2-flag-a-comment-popup.webp",
+    "persona": "starter",
+    "route": "#/game/century?modal=flag-comment"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D2, D2b to D2f A game",
+    "flow": "D2",
+    "label": "Full build journey",
+    "file": "D2-full-build-journey.webp",
+    "persona": "starter",
+    "route": "#/game/century?modal=journey"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D2, D2b to D2f A game",
+    "flow": "D2",
+    "label": "Saved as a template",
+    "file": "D2-saved-as-a-template.webp",
+    "persona": "starter",
+    "route": "#/game/century"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D2, D2b to D2f A game",
+    "flow": "D2",
+    "label": "My Library: Saved Games",
+    "file": "D2-my-library-saved-games.webp",
+    "persona": "starter",
+    "route": "#/my-library"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D2, D2b to D2f A game",
+    "flow": "D2",
+    "label": "Report a game popup",
+    "file": "D2-report-a-game-popup.webp",
+    "persona": "starter",
+    "route": "#/game/century?modal=report"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D3, D3b, D3c Community",
+    "flow": "D3",
+    "label": "Community list",
+    "file": "D3-community-list.webp",
+    "persona": "starter",
+    "route": "#/community"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D3, D3b, D3c Community",
+    "flow": "D3",
+    "label": "Thread",
+    "file": "D3-thread.webp",
+    "persona": "starter",
+    "route": "#/community/level-3-layout"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D3, D3b, D3c Community",
+    "flow": "D3",
+    "label": "Reply posted",
+    "file": "D3-reply-posted.webp",
+    "persona": "starter",
+    "route": "#/community/level-3-layout?shot=commented"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D3, D3b, D3c Community",
+    "flow": "D3",
+    "label": "Flag a post popup",
+    "file": "D3-flag-a-post-popup.webp",
+    "persona": "starter",
+    "route": "#/community/level-3-layout?modal=flag-post"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D3, D3b, D3c Community",
+    "flow": "D3",
+    "label": "Flag a reply popup",
+    "file": "D3-flag-a-reply-popup.webp",
+    "persona": "starter",
+    "route": "#/community/level-3-layout?modal=flag-reply"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D3, D3b, D3c Community",
+    "flow": "D3",
+    "label": "Plan gate: starting a thread",
+    "file": "D3-plan-gate-starting-a-thread.webp",
+    "persona": "starter",
+    "route": "#/upgrade?reason=Starting%20a%20thread%20is%20on%20the%20Creator%20plan&returnTo=%2Fcommunity"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D3, D3b, D3c Community",
+    "flow": "D3",
+    "label": "Start a thread (Creator)",
+    "file": "D3-start-a-thread-creator.webp",
+    "persona": "creator",
+    "route": "#/community/new"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D3, D3b, D3c Community",
+    "flow": "D3",
+    "label": "Start a thread: written, ready to post",
+    "file": "D3-start-a-thread-written-ready-to-post.webp",
+    "persona": "creator",
+    "route": "#/community/new?fill=1"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D3, D3b, D3c Community",
+    "flow": "D3",
+    "label": "Thread is live",
+    "file": "D3-thread-is-live.webp",
+    "persona": "creator",
+    "route": "#/community/demo-thread"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D4, D4b, D4c Add, buy and use a Boost",
+    "flow": "D4",
+    "label": "Boost page",
+    "file": "D4-boost-page.webp",
+    "persona": "creator",
+    "route": "#/library/item/card-shuffle"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D4, D4b, D4c Add, buy and use a Boost",
+    "flow": "D4",
+    "label": "Added to my library",
+    "file": "D4-added-to-my-library.webp",
+    "persona": "creator",
+    "route": "#/library/item/card-shuffle"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D4, D4b, D4c Add, buy and use a Boost",
+    "flow": "D4",
+    "label": "Plan gate: adding a Boost",
+    "file": "D4-plan-gate-adding-a-boost.webp",
+    "persona": "starter",
+    "route": "#/upgrade?reason=Adding%20Boosts%20and%20Playbooks%20is%20on%20the%20Creator%20plan&returnTo=%2Flibrary%2Fitem%2Fcard-shuffle"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D4, D4b, D4c Add, buy and use a Boost",
+    "flow": "D4",
+    "label": "Paid Playbook page",
+    "file": "D4-paid-playbook-page.webp",
+    "persona": "creator",
+    "route": "#/library/item/bot-decision-tree"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D4, D4b, D4c Add, buy and use a Boost",
+    "flow": "D4",
+    "label": "Buy popup",
+    "file": "D4-buy-popup.webp",
+    "persona": "creator",
+    "route": "#/library/item/bot-decision-tree?modal=buy"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D4, D4b, D4c Add, buy and use a Boost",
+    "flow": "D4",
+    "label": "Buy popup: test card in",
+    "file": "D4-buy-popup-test-card-in.webp",
+    "persona": "creator",
+    "route": "#/library/item/bot-decision-tree?modal=buy&fill=1"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D4, D4b, D4c Add, buy and use a Boost",
+    "flow": "D4",
+    "label": "Purchased",
+    "file": "D4-purchased.webp",
+    "persona": "creator",
+    "route": "#/library/item/bot-decision-tree"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D4, D4b, D4c Add, buy and use a Boost",
+    "flow": "D4",
+    "label": "My Library: Boosts",
+    "file": "D4-my-library-boosts.webp",
+    "persona": "creator",
+    "route": "#/my-library?tab=skills"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D4, D4b, D4c Add, buy and use a Boost",
+    "flow": "D4",
+    "label": "Attach a Boost picker",
+    "file": "D4-attach-a-boost-picker.webp",
+    "persona": "creator",
+    "route": "#/project/century?shot=attach"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D4, D4b, D4c Add, buy and use a Boost",
+    "flow": "D4",
+    "label": "Boost attached to the build",
+    "file": "D4-boost-attached-to-the-build.webp",
+    "persona": "creator",
+    "route": "#/project/century?shot=attached"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D4d Share your own Boost or Playbook",
+    "flow": "D4d",
+    "label": "Share form",
+    "file": "D4d-share-form.webp",
+    "persona": "creator",
+    "route": "#/library/share"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D4d Share your own Boost or Playbook",
+    "flow": "D4d",
+    "label": "Share form: filled in",
+    "file": "D4d-share-form-filled-in.webp",
+    "persona": "creator",
+    "route": "#/library/share?fill=1"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D4d Share your own Boost or Playbook",
+    "flow": "D4d",
+    "label": "Submitted: in review",
+    "file": "D4d-submitted-in-review.webp",
+    "persona": "creator",
+    "route": "#/library/share?item=shared-demo"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D4d Share your own Boost or Playbook",
+    "flow": "D4d",
+    "label": "Live in Discover",
+    "file": "D4d-live-in-discover.webp",
+    "persona": "creator",
+    "route": "#/library/share?item=shared-demo"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D4d Share your own Boost or Playbook",
+    "flow": "D4d",
+    "label": "Returned with reasons",
+    "file": "D4d-returned-with-reasons.webp",
+    "persona": "creator",
+    "route": "#/library/share?item=shared-demo"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D5 Creator profile",
+    "flow": "D5",
+    "label": "Creator profile",
+    "file": "D5-creator-profile.webp",
+    "persona": "starter",
+    "route": "#/creator/mazerunner"
+  },
+  {
+    "section": "F. Discover and community",
+    "group": "D5 Creator profile",
+    "flow": "D5",
+    "label": "Following",
+    "file": "D5-following.webp",
+    "persona": "starter",
+    "route": "#/creator/mazerunner"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B1, B1a, B1c Build a community bot",
+    "flow": "B1a",
+    "label": "Chat: missing a topic (B1a)",
+    "file": "B1a-chat-missing-a-topic.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe/bot?jump=missing"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B1, B1a, B1c Build a community bot",
+    "flow": "B1",
+    "label": "Chat: all topics covered",
+    "file": "B1-chat-all-topics-covered.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe/bot?jump=covered"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B1, B1a, B1c Build a community bot",
+    "flow": "B1",
+    "label": "Result: returned, illegal move",
+    "file": "B1-result-returned-illegal-move.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe/bot/bot-test-returned-illegal?chat=1"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B1, B1a, B1c Build a community bot",
+    "flow": "B1",
+    "label": "Result: returned, too slow",
+    "file": "B1-result-returned-too-slow.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe/bot/bot-test-returned-slow?chat=1"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B1, B1a, B1c Build a community bot",
+    "flow": "B1",
+    "label": "Result: returned, too similar",
+    "file": "B1-result-returned-too-similar.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe/bot/bot-test-returned-similar?chat=1"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B1, B1a, B1c Build a community bot",
+    "flow": "B1",
+    "label": "Result: returned by admin",
+    "file": "B1-result-returned-by-admin.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe/bot/bot-test-returned-admin?chat=1"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B1, B1a, B1c Build a community bot",
+    "flow": "B1",
+    "label": "Result: blocked",
+    "file": "B1-result-blocked.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe/bot/bot-test-blocked?chat=1"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B1, B1a, B1c Build a community bot",
+    "flow": "B1",
+    "label": "Result: submitted, waiting for admin",
+    "file": "B1-result-submitted-waiting-for-admin.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe/bot/bot-test-pending?chat=1"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B1, B1a, B1c Build a community bot",
+    "flow": "B1",
+    "label": "Result: live",
+    "file": "B1-result-live.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe/bot/bot-test-live?chat=1"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B2 Bot review status",
+    "flow": "B2",
+    "label": "Detail: Checking",
+    "file": "B2-detail-checking.webp",
+    "persona": "creator",
+    "route": "#/bots/bot-test-checking"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B2 Bot review status",
+    "flow": "B2",
+    "label": "Detail: Waiting for admin",
+    "file": "B2-detail-waiting-for-admin.webp",
+    "persona": "creator",
+    "route": "#/bots/bot-test-pending"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B2 Bot review status",
+    "flow": "B2",
+    "label": "Detail: Live",
+    "file": "B2-detail-live.webp",
+    "persona": "creator",
+    "route": "#/bots/bot-test-live"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B2 Bot review status",
+    "flow": "B2",
+    "label": "Detail: Returned",
+    "file": "B2-detail-returned.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe/bot/bot-test-returned-similar"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B2 Bot review status",
+    "flow": "B2",
+    "label": "Detail: Blocked",
+    "file": "B2-detail-blocked.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe/bot/bot-test-blocked"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B3, B3b Play against a bot",
+    "flow": "B3",
+    "label": "Result: Win",
+    "file": "B3-result-win.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe?bot=community-corner&result=win"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B3, B3b Play against a bot",
+    "flow": "B3",
+    "label": "Result: Loss",
+    "file": "B3-result-loss.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe?bot=community-corner&result=loss"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B3, B3b Play against a bot",
+    "flow": "B3",
+    "label": "Result: Draw",
+    "file": "B3-result-draw.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe?bot=community-corner&result=draw"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B4 View leaderboards",
+    "flow": "B4",
+    "label": "Board: Player (populated)",
+    "file": "B4-board-player-populated.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe/leaderboards?tab=player"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B4 View leaderboards",
+    "flow": "B4",
+    "label": "Board: Bot (populated)",
+    "file": "B4-board-bot-populated.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe/leaderboards?tab=bot"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B4 View leaderboards",
+    "flow": "B4",
+    "label": "Board: Past leaderboards (empty state)",
+    "file": "B4-board-past-leaderboards-empty-state.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe/leaderboards?tab=past"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B4 View leaderboards",
+    "flow": "B4",
+    "label": "Entry detail: Player",
+    "file": "B4-entry-detail-player.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe/leaderboards?tab=player&entry=p-alex"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B4 View leaderboards",
+    "flow": "B4",
+    "label": "Entry detail: Bot",
+    "file": "B4-entry-detail-bot.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe/leaderboards?tab=bot&entry=community-corner"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B4 View leaderboards",
+    "flow": "B4",
+    "label": "Rank display: top 3",
+    "file": "B4-rank-display-top-3.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe/leaderboards?tab=player"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B4 View leaderboards",
+    "flow": "B4",
+    "label": "Rank display: your rank ± 2",
+    "file": "B4-rank-display-your-rank-2.webp",
+    "persona": "creator",
+    "route": "#/game/tic-tac-toe/leaderboards?tab=player"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B5 Reset the leaderboard",
+    "flow": "B5",
+    "label": "Reset: confirm modal open",
+    "file": "B5-reset-confirm-modal-open.webp",
+    "persona": "creator",
+    "route": "#/game/century/leaderboards?tab=player&reset=1"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B5 Reset the leaderboard",
+    "flow": "B5",
+    "label": "Board: freshly reset (empty Player + Bot)",
+    "file": "B5-board-freshly-reset-empty-player-bot.webp",
+    "persona": "creator",
+    "route": "#/game/century/leaderboards?tab=player"
+  },
+  {
+    "section": "G. Bot module",
+    "group": "B5 Reset the leaderboard",
+    "flow": "B5",
+    "label": "Past leaderboards: one archived entry",
+    "file": "B5-past-leaderboards-one-archived-entry.webp",
+    "persona": "creator",
+    "route": "#/game/century/leaderboards?tab=past"
+  }
+]
