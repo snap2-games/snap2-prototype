@@ -1,0 +1,148 @@
+/* Configure your plan (reference layout): billing and payment on the left, order summary on the right. */
+.page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, calc(var(--panel-w) + var(--space-12) * 2));
+  gap: var(--space-10);
+  align-items: start;
+  max-width: calc(var(--chat-w) + var(--panel-w) + var(--space-12) * 3);
+  margin: 0 auto;
+}
+.left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-6);
+}
+
+.periods {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+.period {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-1);
+  padding: var(--space-4) var(--space-5);
+  background: var(--surface);
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--ink);
+  text-align: left;
+}
+.period:hover {
+  background: var(--surface-selected);
+}
+.period.on {
+  background: var(--warning-tint);
+  box-shadow: var(--shadow-sm);
+}
+.periodTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: var(--space-2);
+}
+.radio {
+  width: var(--icon-md);
+  height: var(--icon-md);
+  border: var(--border);
+  border-radius: var(--radius-round);
+  background: var(--surface-raised);
+}
+.on .radio {
+  box-shadow: inset 0 0 0 var(--space-0-5) var(--surface-raised);
+  background: var(--brand);
+}
+.save {
+  padding: 0 var(--space-1-5);
+  background: var(--success-soft);
+  border-radius: var(--radius-xs);
+  color: var(--success-text);
+  font-family: var(--font-mono);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-label);
+  text-transform: uppercase;
+}
+.periodName {
+  font-weight: var(--weight-semibold);
+  font-size: var(--fs-body);
+}
+.periodPrice {
+  font-family: var(--font-mono);
+  font-size: var(--fs-body);
+}
+
+.payment {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-6);
+  background: var(--surface);
+  border: var(--border-thin);
+  border-radius: var(--radius-sm);
+}
+.pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+.summary {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding: var(--space-8);
+  background: var(--surface);
+  border: var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+.summaryTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-variation-settings: var(--opsz-display);
+  font-weight: var(--weight-extrabold);
+  font-size: var(--fs-section);
+}
+.lines {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  font-size: var(--fs-body);
+}
+.lines div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+.lines dt {
+  color: var(--text-body);
+}
+.lines dd {
+  margin: 0;
+}
+.total {
+  padding-top: var(--space-3);
+  font-weight: var(--weight-bold);
+}
+.total dt {
+  color: var(--ink);
+}
+.renew {
+  padding: var(--space-3) var(--space-4);
+  background: var(--surface-raised);
+  border: var(--border-thin);
+  border-radius: var(--radius-sm);
+}
+
+@media (max-width: 1100px) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+}

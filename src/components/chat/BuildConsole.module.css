@@ -1,0 +1,74 @@
+/* Chat stream message */
+.message {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-width: var(--bubble-user-max);
+  padding: var(--space-6);
+  background: var(--surface-raised);
+  border: var(--border-thin);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+}
+.messageHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.messageTitle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--fs-body);
+  font-weight: var(--weight-semibold);
+}
+.mono {
+  font-family: var(--font-mono);
+  color: var(--text-body);
+}
+.lines {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.line {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-family: var(--font-mono);
+  font-size: var(--fs-body);
+  color: var(--success-text);
+}
+
+/* Panel steps */
+.step {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1-5);
+}
+.stepLabel {
+  font-size: var(--fs-body);
+}
+.done {
+  font-weight: var(--weight-semibold);
+}
+.active {
+  font-weight: var(--weight-regular);
+}
+.pending {
+  color: var(--text-body);
+}
+.failed {
+  font-weight: var(--weight-semibold);
+  color: var(--error-text);
+}
+.statusFailed {
+  background: var(--error-tint);
+  color: var(--error-text);
+}
+.note {
+  padding-left: calc(var(--status-dot) + var(--space-3));
+}

@@ -1,0 +1,217 @@
+.sidebar {
+  position: sticky;
+  top: 0;
+  height: calc(100vh - var(--protobar-h));
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-6);
+  padding: var(--space-4);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  overflow-y: auto;
+  z-index: 1;
+}
+.expanded {
+  width: var(--sidebar-w);
+}
+.rail {
+  width: var(--rail-w);
+  align-items: center;
+}
+
+.top {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  width: 100%;
+}
+.brandRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.rail .brandRow {
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.wordmark {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-display);
+  font-weight: var(--weight-extrabold);
+  font-size: var(--fs-section);
+  font-variation-settings: var(--opsz-display);
+}
+.iconOnly {
+  display: inline-flex;
+  padding: var(--space-0-5);
+  border-radius: var(--radius-control);
+}
+.iconOnly:hover {
+  background: var(--surface-sand);
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  width: 100%;
+}
+.divider {
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-top: var(--border-thin-w) solid var(--divider);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-control);
+  font-size: var(--fs-nav);
+  font-weight: var(--weight-medium);
+  text-align: left;
+}
+.rail .item {
+  justify-content: center;
+}
+.item:hover {
+  background: var(--divider);
+}
+.item[aria-current="page"],
+.item.selected {
+  background: var(--surface-sand);
+}
+.itemLabel {
+  flex: 1;
+}
+.emoji {
+  width: var(--icon-md);
+  text-align: center;
+  font-size: var(--fs-body-lg);
+  line-height: 1;
+}
+.plain {
+  font-weight: var(--weight-regular);
+}
+
+.sectionLabel {
+  padding: 0 var(--space-3);
+  margin-bottom: var(--space-1);
+}
+
+.bottom {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  width: 100%;
+}
+.rail .bottom {
+  align-items: center;
+}
+
+/* Upgrade card */
+.upgrade {
+  --elev: var(--elev-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  background: var(--surface);
+  border: var(--border-thin);
+  border-radius: var(--radius-md);
+  text-align: left;
+}
+.upgradeHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: var(--weight-bold);
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.userName {
+  font-weight: var(--weight-semibold);
+}
+
+/* Project rows: a ⋯ menu shows on hover or keyboard focus (Delete, Create variation). */
+.projectRow {
+  position: relative;
+}
+.projectRow .item {
+  padding-right: calc(var(--icon-button) + var(--space-3));
+}
+.rowMenu {
+  position: absolute;
+  top: 50%;
+  right: var(--space-1);
+  transform: translateY(-50%);
+  opacity: 0;
+}
+.projectRow:hover .rowMenu,
+.projectRow:focus-within .rowMenu,
+.menuOpen .rowMenu {
+  opacity: 1;
+}
+.more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--icon-button);
+  height: var(--icon-button);
+  border-radius: var(--radius-control);
+  color: var(--ink);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-body-lg);
+}
+.more:hover,
+.more[aria-expanded='true'] {
+  background: var(--surface-sand);
+}
+.menu {
+  position: absolute;
+  top: calc(100% + var(--space-1));
+  right: 0;
+  z-index: var(--z-toolbar);
+  display: flex;
+  flex-direction: column;
+  min-width: max-content;
+  padding: var(--space-1);
+  background: var(--surface);
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+}
+.menu button {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-control);
+  color: var(--ink);
+  font-size: var(--fs-body);
+  text-align: left;
+}
+.menu button:hover {
+  background: var(--surface-sand);
+}
+.menu .danger {
+  color: var(--error-text);
+}
+
+/* A2: the avatar (rail) and the user row (expanded) open Settings. */
+.avatarButton {
+  display: inline-flex;
+  border-radius: var(--radius-round);
+}
+.avatarButton:hover {
+  outline: var(--border-thin);
+  outline-offset: var(--space-0-5);
+}

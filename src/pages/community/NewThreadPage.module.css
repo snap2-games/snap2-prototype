@@ -1,0 +1,161 @@
+/* D3b: form card on the left, posting guidelines on the right. */
+.layout {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-8);
+  padding-top: var(--space-6);
+}
+.card {
+  flex: 1;
+  min-width: 0;
+  max-width: calc(var(--chat-w) + var(--space-8));
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-5);
+  padding: var(--space-8);
+  background: var(--surface);
+  border: var(--border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-sm);
+}
+.card > div,
+.card > header {
+  align-self: stretch;
+}
+.head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1-5);
+}
+.pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1-5);
+}
+.select {
+  min-height: var(--control-h);
+  padding: 0 var(--space-3);
+  background: var(--surface-raised);
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+  font: inherit;
+  font-size: var(--fs-body-lg);
+  color: var(--ink);
+}
+.segment {
+  display: flex;
+  min-height: var(--control-h);
+  padding: var(--space-0-5);
+  background: var(--surface-sand);
+  border: var(--border);
+  border-radius: var(--radius-sm);
+}
+.segment button {
+  flex: 1;
+  padding: var(--space-1-5) var(--space-3);
+  border-radius: var(--radius-control);
+  font-family: var(--font-mono);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-label);
+  text-transform: uppercase;
+  color: var(--ink);
+}
+/* Active segment: ink fill (rule 12). */
+.segment .on {
+  background: var(--ink);
+  color: var(--text-on-ink);
+}
+.attach {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+.attached {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-1) var(--space-2) var(--space-1) var(--space-1);
+  background: var(--surface-raised);
+  border: var(--border-thin);
+  border-radius: var(--radius-sm);
+}
+.attached img {
+  width: var(--space-10);
+  height: var(--space-8);
+  object-fit: cover;
+  border-radius: var(--radius-badge);
+}
+.remove {
+  padding: 0 var(--space-1);
+  border-radius: var(--radius-xs);
+  font-size: var(--fs-body-lg);
+  color: var(--ink);
+}
+.remove:hover {
+  background: var(--surface-sand);
+}
+.shotWrap {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+.shot {
+  max-width: 100%;
+  max-height: calc(var(--space-12) * 4);
+  border: var(--border-thin);
+  border-radius: var(--radius-sm);
+}
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  padding-top: var(--space-4);
+  border-top: var(--border-thin-w) solid var(--divider);
+}
+.guidelines {
+  flex: 0 0 calc(var(--panel-w) + var(--space-8));
+  position: sticky;
+  top: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  background: var(--surface);
+  border: var(--border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-sm);
+}
+.rules {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding-left: var(--space-5);
+}
+@media (max-width: 1100px) {
+  .layout {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .guidelines {
+    position: static;
+    flex-basis: auto;
+  }
+}
+@media (max-width: 700px) {
+  .pair {
+    grid-template-columns: 1fr;
+  }
+  .card {
+    padding: var(--space-5);
+  }
+}

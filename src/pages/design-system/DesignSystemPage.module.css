@@ -1,0 +1,237 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  padding-top: var(--space-6);
+}
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+.personaRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+.toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+}
+.toc a {
+  color: var(--text-body);
+  text-decoration: none;
+}
+.toc a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+/* Colour */
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(calc(var(--space-12) * 3.5), 1fr));
+  gap: var(--space-4);
+  width: 100%;
+}
+.swatch {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1-5);
+}
+.chip {
+  height: var(--space-12);
+  border: var(--border-thin);
+  border-radius: var(--radius-sm);
+}
+.contrast {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+.contrast span {
+  padding: var(--space-2) var(--space-3);
+  border: var(--border-thin);
+  border-radius: var(--radius-control);
+}
+.onCream {
+  background: var(--surface);
+}
+.onPage {
+  background: var(--page-bg);
+}
+.onSand {
+  background: var(--surface-sand);
+}
+
+/* Type */
+.typeList {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.typeRow {
+  display: grid;
+  grid-template-columns: calc(var(--space-12) * 5) 1fr;
+  gap: var(--space-6);
+  align-items: baseline;
+  padding: var(--space-4) 0;
+  border-bottom: var(--border-thin-w) solid var(--divider);
+}
+.typeMeta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+/* Shape */
+.shapeItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: calc(var(--space-12) * 2.5);
+}
+.radiusBox,
+.borderBox,
+.shadowBox {
+  width: var(--space-12);
+  height: var(--space-12);
+  background: var(--surface-raised);
+  border: var(--border);
+}
+.borderBox {
+  border-style: solid;
+  border-color: var(--ink);
+  border-radius: var(--radius-sm);
+}
+.shadowBox {
+  border: var(--border-thin);
+  border-radius: var(--radius-sm);
+  width: calc(var(--space-12) * 2);
+}
+
+/* Spacing */
+.spaceList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.spaceRow {
+  display: grid;
+  grid-template-columns: calc(var(--space-12) * 2.5) auto;
+  align-items: center;
+  gap: var(--space-4);
+}
+.spaceBar {
+  height: var(--space-4);
+  background: var(--brand);
+  border: var(--border-thin);
+}
+
+/* Background */
+.bgSample {
+  position: relative;
+  width: 100%;
+  height: calc(var(--space-12) * 4);
+  border: var(--border-thin);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background-color: var(--page-bg);
+}
+.bgSample::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: var(--page-gradient);
+  background-size: cover;
+  transform: rotate(180deg);
+}
+
+/* Component sections */
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  width: 100%;
+}
+.stateGrid {
+  width: 100%;
+  overflow-x: auto;
+  padding: var(--space-1) var(--space-2) var(--space-3) var(--space-1);
+  display: grid;
+  grid-template-columns: calc(var(--space-12) * 2) repeat(6, auto);
+  align-items: center;
+  justify-content: start;
+  gap: var(--space-4) var(--space-5);
+}
+.stateHead {
+  color: var(--text-body);
+}
+.modalStage {
+  padding: var(--space-6);
+  background: var(--overlay);
+  border-radius: var(--radius-sm);
+}
+.chatStage {
+  padding: var(--space-6);
+  background: var(--page-bg);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  width: 100%;
+  max-width: calc(var(--bubble-bot-max) + var(--space-12) * 2);
+}
+.frame {
+  display: flex;
+  height: calc(var(--space-12) * 14);
+  border: var(--border-thin);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--page-bg);
+}
+.framedSidebar {
+  position: relative;
+  height: 100%;
+}
+.frameContent {
+  flex: 1;
+  padding: var(--space-4);
+}
+.fieldCol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  width: calc(var(--space-12) * 7);
+}
+.composerCol {
+  flex: 1;
+  min-width: calc(var(--space-12) * 10);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  max-width: calc(var(--bubble-bot-max) + var(--space-12) * 3);
+}
+.gameRow {
+  display: flex;
+  gap: var(--space-5);
+  flex-wrap: wrap;
+}
+.creatorCol {
+  width: calc(var(--space-12) * 8.5);
+}
+.postCol {
+  width: 100%;
+  max-width: calc(var(--bubble-bot-max) + var(--space-12) * 4);
+}
+.panelRow {
+  display: flex;
+  gap: var(--space-6);
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+.meterCol {
+  width: calc(var(--sidebar-w) - var(--space-8));
+}

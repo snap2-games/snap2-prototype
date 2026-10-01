@@ -1,0 +1,120 @@
+/* Right half of the screen, flush to the top, right and bottom edges (1:1506). */
+.pane {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: var(--protobar-h);
+  z-index: var(--z-pane);
+  width: calc((100vw - var(--shell-sidebar-w)) * var(--preview-share));
+  overflow: hidden;
+  background: radial-gradient(ellipse at 30% 0%, var(--table-green-top), var(--table-green) 70%);
+}
+.max {
+  width: calc(100vw - var(--shell-sidebar-w));
+}
+.art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  /* The whole table is always visible and centred; the pane's green fills any space around it. */
+  object-fit: contain;
+  object-position: center;
+}
+.dim {
+  position: absolute;
+  inset: 0;
+  background: var(--preview-dim);
+}
+
+.head {
+  position: absolute;
+  top: var(--space-5);
+  left: var(--space-2);
+  right: var(--space-10);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.collapse {
+  display: inline-flex;
+  padding: 0;
+}
+.title {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text-on-ink);
+  font-weight: var(--weight-semibold);
+  font-size: var(--fs-body);
+}
+.sample {
+  display: inline-flex;
+}
+.actions {
+  display: inline-flex;
+  gap: var(--space-6);
+  margin-left: auto;
+}
+.iconButton {
+  display: inline-flex;
+  padding: 0;
+}
+.collapse:focus-visible,
+.iconButton:focus-visible {
+  outline: var(--focus-ring);
+  outline-color: var(--text-on-ink);
+  outline-offset: var(--focus-offset);
+}
+
+/* Figma's big PLAY button: 143 x 65, centred just below the middle. */
+.playWrap {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: var(--space-6);
+  pointer-events: none;
+}
+.play {
+  padding: var(--space-6) var(--space-12);
+  pointer-events: auto;
+}
+
+/* Phones: the preview covers the screen next to the rail (700px: preview-only breakpoint). */
+@media (max-width: 700px) {
+  .pane {
+    width: calc(100vw - var(--shell-sidebar-w));
+  }
+}
+
+.note {
+  position: absolute;
+  top: calc(var(--space-12) + var(--space-2));
+  left: var(--space-8);
+}
+
+/* Bar under the preview (P1 Submit for review). */
+.footer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-6);
+  background: var(--overlay);
+  color: var(--text-on-ink);
+}
+
+/* P3: which version players have while a different one is on show. */
+.liveNote {
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+  color: var(--text-on-ink);
+}

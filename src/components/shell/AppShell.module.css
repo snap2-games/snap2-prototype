@@ -1,0 +1,57 @@
+.shell {
+  /* Width the sidebar takes right now, so full-width layouts (the C1 preview split) can size to it. */
+  --shell-sidebar-w: var(--sidebar-w);
+  position: relative;
+  display: flex;
+  min-height: calc(100vh - var(--protobar-h));
+  isolation: isolate;
+}
+
+.railShell {
+  --shell-sidebar-w: var(--rail-w);
+}
+
+.background {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-color: var(--page-bg);
+  background-image: var(--page-gradient);
+  background-size: cover;
+  background-position: center;
+  transform: rotate(180deg);
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 0 var(--space-8) var(--space-12);
+  /* Content that bleeds right (Discover's card strips) stops at the window edge, with no sideways page scroll. */
+  overflow-x: clip;
+}
+
+.content {
+  width: 100%;
+  max-width: var(--content-max);
+}
+
+/* Chat pages: fill the window; the chat stream is the only thing that scrolls. */
+.fill {
+  height: calc(100vh - var(--protobar-h));
+  height: calc(100dvh - var(--protobar-h));
+  padding-bottom: 0;
+}
+.fill .content {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+/* Narrow windows stack the panel above the chat, so the page scrolls as normal again. */
+@media (max-width: 1100px) {
+  .fill {
+    height: auto;
+  }
+}

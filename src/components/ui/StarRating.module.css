@@ -1,0 +1,30 @@
+.rating {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.stars {
+  display: inline-flex;
+  gap: var(--space-1);
+  font-size: var(--star-size);
+  line-height: 1;
+}
+.on {
+  color: var(--star);
+}
+.off {
+  color: var(--text-muted);
+}
+.input button {
+  font-size: var(--star-size);
+  line-height: 1;
+  padding: 0;
+  transition: transform var(--duration-fast) ease-out;
+}
+.input button:hover:not(:disabled) {
+  transform: translate(var(--hover-lift), var(--hover-lift));
+}
+.input button:disabled {
+  cursor: not-allowed;
+  opacity: var(--disabled-opacity);
+}

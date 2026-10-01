@@ -1,0 +1,177 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+  padding-top: var(--space-6);
+}
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-5);
+  text-align: center;
+  max-width: calc(var(--bubble-bot-max) + var(--space-3));
+  margin: 0 auto;
+}
+.search {
+  width: 100%;
+  text-align: left;
+}
+
+.body {
+  display: flex;
+  gap: var(--space-8);
+  align-items: flex-start;
+}
+.filters {
+  flex-shrink: 0;
+  width: calc(var(--space-12) * 4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+.tabs {
+  display: flex;
+  flex-direction: column;
+}
+.tab {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-1) 0;
+  text-align: left;
+  font-size: var(--fs-body);
+  font-weight: var(--weight-semibold);
+  color: var(--text-muted);
+}
+.tab:hover {
+  color: var(--ink);
+}
+/* Active tab: brand orange, not Figma's #f24822 (rule 12) */
+.tabActive {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--brand);
+  text-decoration-thickness: var(--border-w);
+  text-underline-offset: var(--space-1);
+}
+.rule {
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-top: var(--border-thin);
+}
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.group legend {
+  margin-bottom: var(--space-2);
+}
+
+.results {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+.rowHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  /* Same height on every tab (the Skills tab's Share button is taller than a text link), so titles don't move. */
+  min-height: var(--space-8);
+}
+/* Section headings use Bricolage here (Figma had Geist Bold 18: inconsistency 15) */
+.rowTitle {
+  font-family: var(--font-display);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-panel-title);
+  font-variation-settings: var(--opsz-text);
+}
+.link {
+  color: var(--ink);
+}
+.link:hover {
+  text-decoration: underline;
+}
+.strip {
+  /* Runs off the right edge of the window (AppShell clips it there), so more cards peek in on any width. */
+  --bleed: calc(var(--space-8) + max(0px, 100vw - var(--shell-sidebar-w) - 2 * var(--space-8) - var(--content-max)));
+  display: flex;
+  gap: var(--space-5);
+  overflow-x: auto;
+  margin-right: calc(-1 * var(--bleed));
+  padding: var(--space-1) var(--bleed) var(--space-3) var(--space-1);
+  scroll-padding-inline-end: var(--bleed);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(var(--game-card-w), 1fr));
+  gap: var(--space-6) var(--space-5);
+}
+.itemGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(calc(var(--space-12) * 5.5), 1fr));
+  gap: var(--space-4);
+}
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-12) 0;
+  text-align: center;
+}
+
+@media (max-width: 1100px) {
+  .body {
+    flex-direction: column;
+  }
+  .filters {
+    width: 100%;
+  }
+  .tabs {
+    flex-direction: row;
+    gap: var(--space-4);
+  }
+  /* Stacked: filter groups sit side by side, so the panel is the same height on every tab and titles don't move. */
+  .filters {
+    flex-direction: row;
+    flex-wrap: wrap;
+    column-gap: var(--space-12);
+  }
+  .tabs,
+  .rule:first-of-type {
+    flex-basis: 100%;
+  }
+  .rule:not(:first-of-type) {
+    display: none;
+  }
+}
+
+/* D4d: share your own item */
+.shareBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-left: auto;
+}
+
+/* My Library header: left aligned, unlike the Discover hero */
+.mineHead {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}

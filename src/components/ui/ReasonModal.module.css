@@ -1,0 +1,24 @@
+.reasons {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.reason {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: var(--surface-raised);
+  border: var(--border-thin);
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-body);
+  cursor: pointer;
+}
+.reason:has(input:checked) {
+  background: var(--surface-sand);
+  border-color: var(--ink);
+}
+.reason input {
+  margin: 0;
+  accent-color: var(--ink);
+}

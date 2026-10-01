@@ -1,0 +1,79 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-6);
+  background: var(--overlay);
+  backdrop-filter: blur(var(--overlay-blur));
+}
+
+.card {
+  width: 100%;
+  max-width: var(--modal-w);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  padding: var(--space-8);
+  background: var(--surface);
+  border: var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  outline: none;
+  max-height: calc(100vh - var(--space-12));
+  overflow-y: auto;
+}
+.wide {
+  max-width: var(--modal-w-wide);
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+.titleBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--dialog-title-gap);
+}
+.body {
+  color: var(--text-body);
+}
+.close {
+  display: inline-flex;
+  flex-shrink: 0;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--space-3);
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--text-muted);
+}
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  border-top: var(--border-thin-w) solid var(--divider);
+}
+
+.footnote {
+  text-align: center;
+  color: var(--text-body);
+}
+.footnote button {
+  font-weight: var(--weight-bold);
+  color: var(--ink);
+  text-decoration: underline;
+}

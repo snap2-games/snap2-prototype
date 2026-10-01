@@ -1,0 +1,149 @@
+/* Test aids (prototype only): dashed grey, flat (no shadow), mono text, "TEST" label. */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  padding: 0 var(--space-1);
+  background: var(--test-tag);
+  border-radius: var(--radius-xs);
+  color: var(--text-on-ink);
+  font-family: var(--font-mono);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-label);
+  line-height: var(--lh-small);
+  text-transform: uppercase;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1-5);
+  padding: var(--space-1) var(--space-2);
+  background: var(--test-fill);
+  border: var(--border-badge-w) dashed var(--test-border);
+  border-radius: var(--radius-control);
+  color: var(--test-text);
+  font-family: var(--font-mono);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-label);
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.button:hover {
+  background: var(--test-fill-hover);
+}
+.button:focus-visible {
+  outline: var(--border-w) solid var(--ink);
+  outline-offset: var(--space-0-5);
+}
+.button:disabled {
+  cursor: not-allowed;
+  opacity: var(--disabled-opacity);
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  background: var(--test-fill);
+  border: var(--border-badge-w) dashed var(--test-border);
+  border-radius: var(--radius-sm);
+  color: var(--test-text);
+}
+.panelHead {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+  font-family: var(--font-mono);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-label);
+  text-transform: uppercase;
+}
+
+.note {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  background: var(--test-fill);
+  border: var(--border-badge-w) dashed var(--test-border);
+  border-radius: var(--radius-sm);
+  color: var(--test-text);
+  font-size: var(--fs-small);
+  line-height: var(--lh-small);
+}
+
+/* Floating test panel: docked bottom-right, just above the prototype bar. Soft neutral grey and a blurred shadow,
+   so it reads as a testing aid floating over the app, never as part of a screen. */
+.dock {
+  position: fixed;
+  right: var(--space-4);
+  bottom: calc(var(--protobar-h) + var(--space-3));
+  z-index: var(--z-testdock);
+  width: min(var(--test-dock-w), calc(100vw - 2 * var(--space-4)));
+  display: flex;
+  flex-direction: column;
+  background: var(--test-dock-bg);
+  border: var(--border-badge-w) dashed var(--test-border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-soft);
+  color: var(--test-text);
+}
+/* Nothing to show on this screen: no panel. */
+.dock:has(.dockBody:empty) {
+  display: none;
+}
+.dockHead {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  font-family: var(--font-mono);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-label);
+  text-transform: uppercase;
+  color: var(--test-text);
+  text-align: left;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+.dockHead:active {
+  cursor: grabbing;
+}
+.chevron {
+  margin-left: auto;
+  font-size: var(--fs-body);
+}
+.dockBody {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--space-2);
+  max-height: 45vh;
+  overflow-y: auto;
+  padding: 0 var(--space-3) var(--space-3);
+}
+.dockBody[hidden] {
+  display: none;
+}
+/* Panels and notes take the full width of the dock; single buttons flow in rows. */
+.dockBody > .panel,
+.dockBody > .note {
+  flex-basis: 100%;
+}
+.dockBody .panel {
+  padding: var(--space-2) 0 0;
+  background: none;
+  border: 0;
+  border-top: var(--border-badge-w) dashed var(--test-border);
+  border-radius: 0;
+}
+.dockBody .note {
+  background: none;
+  border: 0;
+  padding: 0;
+}

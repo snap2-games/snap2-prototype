@@ -1,0 +1,124 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-mono);
+  font-weight: var(--weight-bold);
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--ink);
+}
+
+/* Default size: 4px shadow (rule 3) */
+.md {
+  --elev: var(--elev-md);
+  padding: var(--space-3) var(--space-6);
+  font-size: var(--fs-button);
+  line-height: var(--lh-button);
+  border-radius: var(--radius-sm);
+  border: var(--border);
+}
+
+/* Small size: 2px shadow (rule 3) */
+.sm {
+  --elev: var(--elev-sm);
+  padding: var(--space-1-5) var(--space-3);
+  font-size: var(--fs-label);
+  line-height: var(--lh-button);
+  border-radius: var(--radius-control);
+  border: var(--border-badge);
+}
+
+.primary {
+  background: var(--brand);
+}
+
+/* Secondary and outline: white with black text; hover and press fill orange (PM direction, one rule for every
+   bordered button). Primary is orange already, so it only lifts. */
+.secondary,
+.outline {
+  background: var(--surface-raised);
+}
+.secondary:hover:not(:disabled),
+.secondary:active:not(:disabled),
+.secondary[data-force="hover"],
+.secondary[data-force="pressed"],
+.outline:hover:not(:disabled),
+.outline:active:not(:disabled),
+.outline[data-force="hover"],
+.outline[data-force="pressed"] {
+  background: var(--brand);
+}
+
+/* Text link: e.g. "Keep browsing for free" */
+.text {
+  background: none;
+  border: 0;
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--fs-label);
+  color: var(--text-muted);
+}
+.text:hover:not(:disabled),
+.text[data-force="hover"] {
+  color: var(--ink);
+  text-decoration: underline;
+}
+.text[data-force="pressed"] {
+  color: var(--ink);
+}
+.text[data-force="focus"] {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.full {
+  width: 100%;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  box-shadow: none;
+  opacity: var(--disabled-opacity);
+}
+.button[aria-busy="true"] {
+  cursor: progress;
+  opacity: 1;
+}
+
+/* Icon button: bell, version history */
+.iconButton {
+  --elev: var(--elev-sm);
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--icon-button);
+  height: var(--icon-button);
+  background: var(--surface-raised);
+  border: var(--border-thin);
+  border-radius: var(--radius-control);
+}
+/* Disabled (e.g. the heart once a game is saved as a template): dimmed, flat, no pointer. */
+.iconButton:disabled {
+  cursor: not-allowed;
+  box-shadow: none;
+  opacity: var(--disabled-opacity);
+}
+/* White to orange on hover and press, like every button. */
+.iconButton:hover:not(:disabled),
+.iconButton:active:not(:disabled),
+.iconButton[data-force="hover"],
+.iconButton[data-force="pressed"] {
+  background: var(--brand);
+}
+/* Unread dot */
+.dot {
+  position: absolute;
+  top: var(--space-1);
+  right: var(--space-1);
+  width: var(--dot-sm);
+  height: var(--dot-sm);
+  border-radius: var(--radius-round);
+  background: var(--error);
+}

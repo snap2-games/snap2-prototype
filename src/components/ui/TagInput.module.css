@@ -1,0 +1,64 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1-5);
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--control-h);
+}
+/* Same look as a neutral Tag (rule 11), with a remove button. */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-0-5) var(--space-1) var(--space-0-5) var(--space-1-5);
+  border-radius: var(--radius-xs);
+  background: var(--surface-sand);
+  color: var(--text-body);
+  font-family: var(--font-mono);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-label);
+  line-height: var(--lh-small);
+  text-transform: uppercase;
+}
+.remove {
+  padding: 0 var(--space-0-5);
+  border-radius: var(--radius-xs);
+  color: var(--ink);
+  font-size: var(--fs-body);
+  line-height: 1;
+}
+.remove:hover {
+  background: var(--surface);
+}
+.add {
+  padding: var(--space-1) var(--space-2);
+  border: var(--border-badge);
+  border-style: dashed;
+  border-radius: var(--radius-badge);
+  font-family: var(--font-mono);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-label);
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.add:hover {
+  background: var(--surface-sand);
+}
+.input {
+  min-width: calc(var(--space-12) * 4);
+  padding: var(--space-1) var(--space-2);
+  background: var(--surface-raised);
+  border: var(--border-badge);
+  border-radius: var(--radius-badge);
+  font-size: var(--fs-body);
+  outline: none;
+}
+.input:focus {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}

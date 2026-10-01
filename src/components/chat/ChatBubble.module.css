@@ -1,0 +1,64 @@
+.row {
+  display: flex;
+  width: 100%;
+}
+.userRow {
+  justify-content: flex-end;
+}
+
+.user {
+  max-width: var(--bubble-user-max);
+  padding: var(--space-4);
+  background: var(--surface);
+  border-radius: var(--radius-sm);
+}
+
+.botStack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  max-width: var(--bubble-bot-max);
+}
+.bot {
+  padding: var(--space-4);
+  background: var(--surface-raised);
+  border: var(--border-thin);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+}
+.choices {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+/* Only test quick answers here: they're in the floating test panel instead. */
+.choices:empty {
+  display: none;
+}
+
+.system {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--text-body);
+}
+.system::before,
+.system::after {
+  content: "";
+  flex: 1;
+  border-top: var(--border-thin-w) solid var(--divider);
+}
+.system span {
+  padding: var(--space-0-5) var(--space-2);
+  background: var(--surface-sand);
+  border-radius: var(--radius-badge);
+}
+.extra {
+  margin-top: var(--space-4);
+}
+.typing {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text-body);
+}

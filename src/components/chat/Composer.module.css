@@ -1,0 +1,100 @@
+.composer {
+  display: flex;
+  flex-direction: column;
+  min-height: var(--composer-min-h);
+  background: var(--surface-raised);
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+}
+.composer:focus-within,
+.focused {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+.disabled {
+  box-shadow: none;
+  opacity: var(--disabled-opacity);
+}
+
+.input {
+  flex: 1;
+  resize: none;
+  border: 0;
+  background: transparent;
+  padding: var(--space-4) var(--space-5) var(--space-2);
+  font-size: var(--fs-body-lg);
+  line-height: var(--lh-body-lg);
+  outline: none;
+}
+.input::placeholder {
+  color: var(--text-muted);
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-2) var(--space-5);
+  border-top: var(--border-thin-w) solid var(--divider);
+}
+.left,
+.right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.plus {
+  font-size: var(--fs-panel-title);
+  line-height: 1;
+}
+.upload {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1-5);
+  color: var(--text-body);
+}
+
+.buildWrap {
+  position: relative;
+}
+.build {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-body);
+  color: var(--ink);
+}
+.chevron {
+  transform: rotate(90deg);
+}
+.menu {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + var(--space-2));
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  background: var(--surface);
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+  z-index: var(--z-toolbar);
+}
+.menu button {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.mic {
+  display: inline-flex;
+}
+/* The "+" menu opens to the right of the button. */
+.menuLeft {
+  right: auto;
+  left: 0;
+  white-space: nowrap;
+}

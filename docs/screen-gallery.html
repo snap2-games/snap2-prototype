@@ -1,0 +1,1070 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SNAP 2.0 prototype: screen gallery</title>
+<style>
+  :root { --ink:#171717; --cream:#fbf9f4; --page:#efead8; --muted:#5c5850; --brand:#e97a50; --line:#171717; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#f2efe6; --cream:#23211d; --page:#171613; --muted:#b6b0a0; --line:#f2efe6; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--page); color:var(--ink); font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  header { position:sticky; top:0; z-index:5; background:var(--cream); border-bottom:2px solid var(--line); padding:12px 24px; display:flex; flex-wrap:wrap; gap:12px 24px; align-items:center; }
+  header h1 { margin:0; font-size:18px; }
+  header p { margin:0; color:var(--muted); font-size:13px; }
+  nav { display:flex; flex-wrap:wrap; gap:6px; }
+  nav a { color:var(--ink); text-decoration:none; border:2px solid var(--line); border-radius:6px; padding:2px 10px; font-size:13px; background:var(--cream); }
+  nav a:hover { background:var(--brand); color:#171717; }
+  nav span { opacity:.6; margin-left:4px; }
+  input[type=search] { margin-left:auto; min-width:220px; padding:6px 10px; border:2px solid var(--line); border-radius:6px; background:var(--cream); color:var(--ink); font:inherit; }
+  main { padding:8px 24px 64px; max-width:1600px; margin:0 auto; }
+  .section { padding-top:72px; margin-top:-44px; }
+  .section h2 { font-size:28px; margin:0 0 4px; }
+  .group h3 { margin:24px 0 10px; font-size:17px; border-bottom:2px solid var(--line); padding-bottom:4px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:16px; }
+  figure { margin:0; background:var(--cream); border:2px solid var(--line); border-radius:10px; overflow:hidden; box-shadow:3px 3px 0 var(--line); }
+  figure img { display:block; width:100%; height:auto; background:#ddd; aspect-ratio:1440/900; }
+  figcaption { padding:8px 10px 10px; font-size:13px; line-height:1.35; }
+  figcaption b { font-family:ui-monospace,Menlo,monospace; background:var(--ink); color:var(--cream); border-radius:4px; padding:0 6px; margin-right:6px; }
+  figcaption small { display:block; color:var(--muted); font-family:ui-monospace,Menlo,monospace; font-size:11px; margin-top:2px; overflow-wrap:anywhere; }
+  .hidden { display:none; }
+  .empty { display:none; padding:40px 0; color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>SNAP 2.0 prototype: screen gallery</h1>
+    <p>201 screens, one per TEST jump link. Click a screen for the full size.</p>
+  </div>
+  <nav><a href="#a-guest">A. Guest <span>31</span></a><a href="#b-account">B. Account <span>27</span></a><a href="#c-create">C. Create <span>32</span></a><a href="#d-publish">D. Publish <span>16</span></a><a href="#e-monetisation">E. Monetisation <span>26</span></a><a href="#f-discover-and-community">F. Discover and community <span>42</span></a><a href="#g-bot-module">G. Bot module <span>27</span></a></nav>
+  <input type="search" id="q" placeholder="Filter: flow ID, label, persona..." aria-label="Filter screens">
+</header>
+<main>
+
+<section id="a-guest" class="section">
+  <h2>A. Guest</h2>
+  
+  <div class="group">
+    <h3>G1 Browse and play</h3>
+    <div class="grid">
+      <figure data-search="g1 landing g1 browse and play guest">
+        <a href="screens/G1-landing.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1-landing.webp" alt="Landing" width="1440" height="900"></a>
+        <figcaption><b>G1</b> Landing<small>guest · #/</small></figcaption>
+      </figure>
+      <figure data-search="g1 discover g1 browse and play guest">
+        <a href="screens/G1-discover.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1-discover.webp" alt="Discover" width="1440" height="900"></a>
+        <figcaption><b>G1</b> Discover<small>guest · #/library</small></figcaption>
+      </figure>
+      <figure data-search="g1 game detail g1 browse and play guest">
+        <a href="screens/G1-game-detail.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1-game-detail.webp" alt="Game Detail" width="1440" height="900"></a>
+        <figcaption><b>G1</b> Game Detail<small>guest · #/game/century</small></figcaption>
+      </figure>
+      <figure data-search="g1 playing a game g1 browse and play guest">
+        <a href="screens/G1-playing-a-game.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1-playing-a-game.webp" alt="Playing a game" width="1440" height="900"></a>
+        <figcaption><b>G1</b> Playing a game<small>guest · #/game/century?view=play&amp;score=140</small></figcaption>
+      </figure>
+      <figure data-search="g1 end of game g1 browse and play guest">
+        <a href="screens/G1-end-of-game.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1-end-of-game.webp" alt="End of game" width="1440" height="900"></a>
+        <figcaption><b>G1</b> End of game<small>guest · #/game/century?view=end&amp;score=1240</small></figcaption>
+      </figure>
+      <figure data-search="g1 gate: save score g1 browse and play guest">
+        <a href="screens/G1-gate-save-score.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1-gate-save-score.webp" alt="Gate: save score" width="1440" height="900"></a>
+        <figcaption><b>G1</b> Gate: save score<small>guest · #/game/century?view=end&amp;score=1240&amp;gate=save%20score</small></figcaption>
+      </figure>
+      <figure data-search="g1 gate: rate g1 browse and play guest">
+        <a href="screens/G1-gate-rate.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1-gate-rate.webp" alt="Gate: rate" width="1440" height="900"></a>
+        <figcaption><b>G1</b> Gate: rate<small>guest · #/game/century?view=end&amp;score=1240&amp;gate=rate</small></figcaption>
+      </figure>
+      <figure data-search="g1 gate: remix g1 browse and play guest">
+        <a href="screens/G1-gate-remix.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1-gate-remix.webp" alt="Gate: remix" width="1440" height="900"></a>
+        <figcaption><b>G1</b> Gate: remix<small>guest · #/game/century?gate=remix</small></figcaption>
+      </figure>
+      <figure data-search="g1 gate: full prompt g1 browse and play guest">
+        <a href="screens/G1-gate-full-prompt.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1-gate-full-prompt.webp" alt="Gate: full prompt" width="1440" height="900"></a>
+        <figcaption><b>G1</b> Gate: full prompt<small>guest · #/game/century?gate=full%20prompt</small></figcaption>
+      </figure>
+      <figure data-search="g1 gate: comment g1 browse and play guest">
+        <a href="screens/G1-gate-comment.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1-gate-comment.webp" alt="Gate: comment" width="1440" height="900"></a>
+        <figcaption><b>G1</b> Gate: comment<small>guest · #/game/century?gate=comment</small></figcaption>
+      </figure>
+      <figure data-search="g1 gate: vote g1 browse and play guest">
+        <a href="screens/G1-gate-vote.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1-gate-vote.webp" alt="Gate: vote" width="1440" height="900"></a>
+        <figcaption><b>G1</b> Gate: vote<small>guest · #/game/century?gate=vote</small></figcaption>
+      </figure>
+      <figure data-search="g1 gate: save as template g1 browse and play guest">
+        <a href="screens/G1-gate-save-as-template.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1-gate-save-as-template.webp" alt="Gate: save as template" width="1440" height="900"></a>
+        <figcaption><b>G1</b> Gate: save as template<small>guest · #/game/century?gate=template</small></figcaption>
+      </figure>
+      <figure data-search="g1 gate: report g1 browse and play guest">
+        <a href="screens/G1-gate-report.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1-gate-report.webp" alt="Gate: report" width="1440" height="900"></a>
+        <figcaption><b>G1</b> Gate: report<small>guest · #/game/century?gate=report</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>G1b Boosts and Playbooks</h3>
+    <div class="grid">
+      <figure data-search="g1b boosts list g1b boosts and playbooks guest">
+        <a href="screens/G1b-boosts-list.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1b-boosts-list.webp" alt="Boosts list" width="1440" height="900"></a>
+        <figcaption><b>G1b</b> Boosts list<small>guest · #/library?tab=skills</small></figcaption>
+      </figure>
+      <figure data-search="g1b playbooks list g1b boosts and playbooks guest">
+        <a href="screens/G1b-playbooks-list.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1b-playbooks-list.webp" alt="Playbooks list" width="1440" height="900"></a>
+        <figcaption><b>G1b</b> Playbooks list<small>guest · #/library?tab=knowledge</small></figcaption>
+      </figure>
+      <figure data-search="g1b boost detail g1b boosts and playbooks guest">
+        <a href="screens/G1b-boost-detail.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1b-boost-detail.webp" alt="Boost detail" width="1440" height="900"></a>
+        <figcaption><b>G1b</b> Boost detail<small>guest · #/library/item/card-shuffle</small></figcaption>
+      </figure>
+      <figure data-search="g1b gate: download g1b boosts and playbooks guest">
+        <a href="screens/G1b-gate-download.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1b-gate-download.webp" alt="Gate: download" width="1440" height="900"></a>
+        <figcaption><b>G1b</b> Gate: download<small>guest · #/library/item/card-shuffle?gate=download</small></figcaption>
+      </figure>
+      <figure data-search="g1b gate: rate a boost g1b boosts and playbooks guest">
+        <a href="screens/G1b-gate-rate-a-boost.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1b-gate-rate-a-boost.webp" alt="Gate: rate a Boost" width="1440" height="900"></a>
+        <figcaption><b>G1b</b> Gate: rate a Boost<small>guest · #/library/item/card-shuffle?gate=rate</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>G1c Community</h3>
+    <div class="grid">
+      <figure data-search="g1c community list g1c community guest">
+        <a href="screens/G1c-community-list.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1c-community-list.webp" alt="Community list" width="1440" height="900"></a>
+        <figcaption><b>G1c</b> Community list<small>guest · #/community</small></figcaption>
+      </figure>
+      <figure data-search="g1c thread g1c community guest">
+        <a href="screens/G1c-thread.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1c-thread.webp" alt="Thread" width="1440" height="900"></a>
+        <figcaption><b>G1c</b> Thread<small>guest · #/community/level-3-layout</small></figcaption>
+      </figure>
+      <figure data-search="g1c gate: comment g1c community guest">
+        <a href="screens/G1c-gate-comment.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1c-gate-comment.webp" alt="Gate: comment" width="1440" height="900"></a>
+        <figcaption><b>G1c</b> Gate: comment<small>guest · #/community/level-3-layout?gate=comment</small></figcaption>
+      </figure>
+      <figure data-search="g1c gate: vote g1c community guest">
+        <a href="screens/G1c-gate-vote.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1c-gate-vote.webp" alt="Gate: vote" width="1440" height="900"></a>
+        <figcaption><b>G1c</b> Gate: vote<small>guest · #/community/level-3-layout?gate=vote</small></figcaption>
+      </figure>
+      <figure data-search="g1c gate: start a thread g1c community guest">
+        <a href="screens/G1c-gate-start-a-thread.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1c-gate-start-a-thread.webp" alt="Gate: start a thread" width="1440" height="900"></a>
+        <figcaption><b>G1c</b> Gate: start a thread<small>guest · #/community?gate=post</small></figcaption>
+      </figure>
+      <figure data-search="g1c gate: follow a creator g1c community guest">
+        <a href="screens/G1c-gate-follow-a-creator.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G1c-gate-follow-a-creator.webp" alt="Gate: follow a creator" width="1440" height="900"></a>
+        <figcaption><b>G1c</b> Gate: follow a creator<small>guest · #/creator/mazerunner?gate=follow</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>G2, G2b, G2c Guest chat</h3>
+    <div class="grid">
+      <figure data-search="g2 chat: empty g2, g2b, g2c guest chat guest">
+        <a href="screens/G2-chat-empty.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G2-chat-empty.webp" alt="Chat: empty" width="1440" height="900"></a>
+        <figcaption><b>G2</b> Chat: empty<small>guest · #/chat</small></figcaption>
+      </figure>
+      <figure data-search="g2 chat: mid conversation g2, g2b, g2c guest chat guest">
+        <a href="screens/G2-chat-mid-conversation.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G2-chat-mid-conversation.webp" alt="Chat: mid conversation" width="1440" height="900"></a>
+        <figcaption><b>G2</b> Chat: mid conversation<small>guest · #/chat?demo=mid</small></figcaption>
+      </figure>
+      <figure data-search="g2 chat: final prompt ready g2, g2b, g2c guest chat guest">
+        <a href="screens/G2-chat-final-prompt-ready.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G2-chat-final-prompt-ready.webp" alt="Chat: final prompt ready" width="1440" height="900"></a>
+        <figcaption><b>G2</b> Chat: final prompt ready<small>guest · #/chat?demo=final</small></figcaption>
+      </figure>
+      <figure data-search="g2 gate: build g2, g2b, g2c guest chat guest">
+        <a href="screens/G2-gate-build.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G2-gate-build.webp" alt="Gate: build" width="1440" height="900"></a>
+        <figcaption><b>G2</b> Gate: build<small>guest · #/chat?demo=final&amp;gate=build</small></figcaption>
+      </figure>
+      <figure data-search="g2 chat: 10 messages used g2, g2b, g2c guest chat guest">
+        <a href="screens/G2-chat-10-messages-used.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G2-chat-10-messages-used.webp" alt="Chat: 10 messages used" width="1440" height="900"></a>
+        <figcaption><b>G2</b> Chat: 10 messages used<small>guest · #/chat?demo=limit</small></figcaption>
+      </figure>
+      <figure data-search="g2 gate: guest limit reached g2, g2b, g2c guest chat guest">
+        <a href="screens/G2-gate-guest-limit-reached.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G2-gate-guest-limit-reached.webp" alt="Gate: guest limit reached" width="1440" height="900"></a>
+        <figcaption><b>G2</b> Gate: guest limit reached<small>guest · #/chat?demo=limit&amp;gate=guest%20limit</small></figcaption>
+      </figure>
+      <figure data-search="g2 chat: off-topic reply g2, g2b, g2c guest chat guest">
+        <a href="screens/G2-chat-off-topic-reply.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/G2-chat-off-topic-reply.webp" alt="Chat: off-topic reply" width="1440" height="900"></a>
+        <figcaption><b>G2</b> Chat: off-topic reply<small>guest · #/chat?demo=offtopic</small></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="b-account" class="section">
+  <h2>B. Account</h2>
+  
+  <div class="group">
+    <h3>A1, A1b, A1c Sign up</h3>
+    <div class="grid">
+      <figure data-search="a1 sign-up screen a1, a1b, a1c sign up guest">
+        <a href="screens/A1-sign-up-screen.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A1-sign-up-screen.webp" alt="Sign-up screen" width="1440" height="900"></a>
+        <figcaption><b>A1</b> Sign-up screen<small>guest · #/sign-up</small></figcaption>
+      </figure>
+      <figure data-search="a1 google account picker a1, a1b, a1c sign up guest">
+        <a href="screens/A1-google-account-picker.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A1-google-account-picker.webp" alt="Google account picker" width="1440" height="900"></a>
+        <figcaption><b>A1</b> Google account picker<small>guest · #/sign-up/google</small></figcaption>
+      </figure>
+      <figure data-search="a1 email form a1, a1b, a1c sign up guest">
+        <a href="screens/A1-email-form.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A1-email-form.webp" alt="Email form" width="1440" height="900"></a>
+        <figcaption><b>A1</b> Email form<small>guest · #/sign-up/email</small></figcaption>
+      </figure>
+      <figure data-search="a1 email form: errors a1, a1b, a1c sign up guest">
+        <a href="screens/A1-email-form-errors.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A1-email-form-errors.webp" alt="Email form: errors" width="1440" height="900"></a>
+        <figcaption><b>A1</b> Email form: errors<small>guest · #/sign-up/email?errors=1</small></figcaption>
+      </figure>
+      <figure data-search="a1b email already has an account (a1b) a1, a1b, a1c sign up guest">
+        <a href="screens/A1b-email-already-has-an-account.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A1b-email-already-has-an-account.webp" alt="Email already has an account (A1b)" width="1440" height="900"></a>
+        <figcaption><b>A1b</b> Email already has an account (A1b)<small>guest · #/sign-up/email?exists=1&amp;email=taken%40example.com</small></figcaption>
+      </figure>
+      <figure data-search="a1 verification email sent a1, a1b, a1c sign up guest">
+        <a href="screens/A1-verification-email-sent.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A1-verification-email-sent.webp" alt="Verification email sent" width="1440" height="900"></a>
+        <figcaption><b>A1</b> Verification email sent<small>guest · #/sign-up/check-email</small></figcaption>
+      </figure>
+      <figure data-search="a1c new verification email sent (a1c) a1, a1b, a1c sign up guest">
+        <a href="screens/A1c-new-verification-email-sent.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A1c-new-verification-email-sent.webp" alt="New verification email sent (A1c)" width="1440" height="900"></a>
+        <figcaption><b>A1c</b> New verification email sent (A1c)<small>guest · #/sign-up/check-email?resent=1</small></figcaption>
+      </figure>
+      <figure data-search="a1c verification link expired (a1c) a1, a1b, a1c sign up guest">
+        <a href="screens/A1c-verification-link-expired.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A1c-verification-link-expired.webp" alt="Verification link expired (A1c)" width="1440" height="900"></a>
+        <figcaption><b>A1c</b> Verification link expired (A1c)<small>guest · #/verify?link=expired</small></figcaption>
+      </figure>
+      <figure data-search="a1 set display name and username a1, a1b, a1c sign up guest">
+        <a href="screens/A1-set-display-name-and-username.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A1-set-display-name-and-username.webp" alt="Set display name and username" width="1440" height="900"></a>
+        <figcaption><b>A1</b> Set display name and username<small>guest · #/sign-up/profile</small></figcaption>
+      </figure>
+      <figure data-search="a1 username taken a1, a1b, a1c sign up guest">
+        <a href="screens/A1-username-taken.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A1-username-taken.webp" alt="Username taken" width="1440" height="900"></a>
+        <figcaption><b>A1</b> Username taken<small>guest · #/sign-up/profile?demo=taken</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>A3, A4, A5, A6 Log in</h3>
+    <div class="grid">
+      <figure data-search="a3 log in a3, a4, a5, a6 log in guest">
+        <a href="screens/A3-log-in.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A3-log-in.webp" alt="Log in" width="1440" height="900"></a>
+        <figcaption><b>A3</b> Log in<small>guest · #/log-in</small></figcaption>
+      </figure>
+      <figure data-search="a3 google account picker a3, a4, a5, a6 log in guest">
+        <a href="screens/A3-google-account-picker.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A3-google-account-picker.webp" alt="Google account picker" width="1440" height="900"></a>
+        <figcaption><b>A3</b> Google account picker<small>guest · #/log-in?step=google</small></figcaption>
+      </figure>
+      <figure data-search="a3 email or password incorrect a3, a4, a5, a6 log in guest">
+        <a href="screens/A3-email-or-password-incorrect.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A3-email-or-password-incorrect.webp" alt="Email or password incorrect" width="1440" height="900"></a>
+        <figcaption><b>A3</b> Email or password incorrect<small>guest · #/log-in?problem=incorrect&amp;email=starter%40example.test</small></figcaption>
+      </figure>
+      <figure data-search="a5 google account signing in with a password (a5) a3, a4, a5, a6 log in guest">
+        <a href="screens/A5-google-account-signing-in-with-a-password.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A5-google-account-signing-in-with-a-password.webp" alt="Google account signing in with a password (A5)" width="1440" height="900"></a>
+        <figcaption><b>A5</b> Google account signing in with a password (A5)<small>guest · #/log-in?problem=google&amp;email=nazar%40example.com</small></figcaption>
+      </figure>
+      <figure data-search="a3 forgot password: enter email a3, a4, a5, a6 log in guest">
+        <a href="screens/A3-forgot-password-enter-email.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A3-forgot-password-enter-email.webp" alt="Forgot password: enter email" width="1440" height="900"></a>
+        <figcaption><b>A3</b> Forgot password: enter email<small>guest · #/log-in/forgot</small></figcaption>
+      </figure>
+      <figure data-search="a3 forgot password: link sent a3, a4, a5, a6 log in guest">
+        <a href="screens/A3-forgot-password-link-sent.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A3-forgot-password-link-sent.webp" alt="Forgot password: link sent" width="1440" height="900"></a>
+        <figcaption><b>A3</b> Forgot password: link sent<small>guest · #/log-in/forgot?sent=1&amp;email=starter%40example.test</small></figcaption>
+      </figure>
+      <figure data-search="a3 forgot password: google account, no email a3, a4, a5, a6 log in guest">
+        <a href="screens/A3-forgot-password-google-account-no-email.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A3-forgot-password-google-account-no-email.webp" alt="Forgot password: Google account, no email" width="1440" height="900"></a>
+        <figcaption><b>A3</b> Forgot password: Google account, no email<small>guest · #/log-in/forgot?sent=1&amp;email=nazar%40example.com</small></figcaption>
+      </figure>
+      <figure data-search="a3 forgot password: no such account a3, a4, a5, a6 log in guest">
+        <a href="screens/A3-forgot-password-no-such-account.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A3-forgot-password-no-such-account.webp" alt="Forgot password: no such account" width="1440" height="900"></a>
+        <figcaption><b>A3</b> Forgot password: no such account<small>guest · #/log-in/forgot?sent=1&amp;email=nobody%40example.test</small></figcaption>
+      </figure>
+      <figure data-search="a3 set a new password a3, a4, a5, a6 log in guest">
+        <a href="screens/A3-set-a-new-password.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A3-set-a-new-password.webp" alt="Set a new password" width="1440" height="900"></a>
+        <figcaption><b>A3</b> Set a new password<small>guest · #/log-in/reset?link=valid&amp;email=starter%40example.test</small></figcaption>
+      </figure>
+      <figure data-search="a3 reset link expired a3, a4, a5, a6 log in guest">
+        <a href="screens/A3-reset-link-expired.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A3-reset-link-expired.webp" alt="Reset link expired" width="1440" height="900"></a>
+        <figcaption><b>A3</b> Reset link expired<small>guest · #/log-in/reset?link=expired&amp;email=starter%40example.test</small></figcaption>
+      </figure>
+      <figure data-search="a6 session expired popup (a6) a3, a4, a5, a6 log in starter">
+        <a href="screens/A6-session-expired-popup.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A6-session-expired-popup.webp" alt="Session expired popup (A6)" width="1440" height="900"></a>
+        <figcaption><b>A6</b> Session expired popup (A6)<small>starter · #/project/new?expire=now</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>A2, A2b Settings</h3>
+    <div class="grid">
+      <figure data-search="a2 profile a2, a2b settings creator">
+        <a href="screens/A2-profile.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A2-profile.webp" alt="Profile" width="1440" height="900"></a>
+        <figcaption><b>A2</b> Profile<small>creator · #/settings</small></figcaption>
+      </figure>
+      <figure data-search="a2 profile: username taken a2, a2b settings creator">
+        <a href="screens/A2-profile-username-taken.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A2-profile-username-taken.webp" alt="Profile: username taken" width="1440" height="900"></a>
+        <figcaption><b>A2</b> Profile: username taken<small>creator · #/settings?demo=taken</small></figcaption>
+      </figure>
+      <figure data-search="a2 privacy (creator) a2, a2b settings creator">
+        <a href="screens/A2-privacy-creator.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A2-privacy-creator.webp" alt="Privacy (Creator)" width="1440" height="900"></a>
+        <figcaption><b>A2</b> Privacy (Creator)<small>creator · #/settings?tab=privacy</small></figcaption>
+      </figure>
+      <figure data-search="a2 privacy: explain popup (creator) a2, a2b settings creator">
+        <a href="screens/A2-privacy-explain-popup-creator.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A2-privacy-explain-popup-creator.webp" alt="Privacy: explain popup (Creator)" width="1440" height="900"></a>
+        <figcaption><b>A2</b> Privacy: explain popup (Creator)<small>creator · #/settings?tab=privacy&amp;modal=explain</small></figcaption>
+      </figure>
+      <figure data-search="a2 privacy (starter) a2, a2b settings starter">
+        <a href="screens/A2-privacy-starter.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A2-privacy-starter.webp" alt="Privacy (Starter)" width="1440" height="900"></a>
+        <figcaption><b>A2</b> Privacy (Starter)<small>starter · #/settings?tab=privacy</small></figcaption>
+      </figure>
+      <figure data-search="a2 privacy: creator feature popup (starter) a2, a2b settings starter">
+        <a href="screens/A2-privacy-creator-feature-popup-starter.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/A2-privacy-creator-feature-popup-starter.webp" alt="Privacy: Creator feature popup (Starter)" width="1440" height="900"></a>
+        <figcaption><b>A2</b> Privacy: Creator feature popup (Starter)<small>starter · #/settings?tab=privacy&amp;modal=creator-only</small></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="c-create" class="section">
+  <h2>C. Create</h2>
+  
+  <div class="group">
+    <h3>C1, C1b, C1c First build</h3>
+    <div class="grid">
+      <figure data-search="c1 chat: empty c1, c1b, c1c first build starter">
+        <a href="screens/C1-chat-empty.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C1-chat-empty.webp" alt="Chat: empty" width="1440" height="900"></a>
+        <figcaption><b>C1</b> Chat: empty<small>starter · #/project/new</small></figcaption>
+      </figure>
+      <figure data-search="c1 chat: final prompt ready c1, c1b, c1c first build starter">
+        <a href="screens/C1-chat-final-prompt-ready.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C1-chat-final-prompt-ready.webp" alt="Chat: final prompt ready" width="1440" height="900"></a>
+        <figcaption><b>C1</b> Chat: final prompt ready<small>starter · #/project/new?demo=final</small></figcaption>
+      </figure>
+      <figure data-search="c1d game type and scoring changed by a message (c1d) c1, c1b, c1c first build starter">
+        <a href="screens/C1d-game-type-and-scoring-changed-by-a-message.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C1d-game-type-and-scoring-changed-by-a-message.webp" alt="Game type and scoring changed by a message (C1d)" width="1440" height="900"></a>
+        <figcaption><b>C1d</b> Game type and scoring changed by a message (C1d)<small>starter · #/project/new?demo=final&amp;shot=retype</small></figcaption>
+      </figure>
+      <figure data-search="c1 build running (build console) c1, c1b, c1c first build starter">
+        <a href="screens/C1-build-running-build-console.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C1-build-running-build-console.webp" alt="Build running (Build Console)" width="1440" height="900"></a>
+        <figcaption><b>C1</b> Build running (Build Console)<small>starter · #/project/new?demo=building</small></figcaption>
+      </figure>
+      <figure data-search="c1 build finished: game preview c1, c1b, c1c first build starter">
+        <a href="screens/C1-build-finished-game-preview.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C1-build-finished-game-preview.webp" alt="Build finished: game preview" width="1440" height="900"></a>
+        <figcaption><b>C1</b> Build finished: game preview<small>starter · #/project/century</small></figcaption>
+      </figure>
+      <figure data-search="c1b build failed (c1b) c1, c1b, c1c first build starter">
+        <a href="screens/C1b-build-failed.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C1b-build-failed.webp" alt="Build failed (C1b)" width="1440" height="900"></a>
+        <figcaption><b>C1b</b> Build failed (C1b)<small>starter · #/project/new?demo=failed</small></figcaption>
+      </figure>
+      <figure data-search="c1c build blocked (c1c) c1, c1b, c1c first build starter">
+        <a href="screens/C1c-build-blocked.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C1c-build-blocked.webp" alt="Build blocked (C1c)" width="1440" height="900"></a>
+        <figcaption><b>C1c</b> Build blocked (C1c)<small>starter · #/project/new?demo=blocked</small></figcaption>
+      </figure>
+      <figure data-search="c1 project limit popup (second project) c1, c1b, c1c first build starter">
+        <a href="screens/C1-project-limit-popup-second-project.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C1-project-limit-popup-second-project.webp" alt="Project limit popup (second project)" width="1440" height="900"></a>
+        <figcaption><b>C1</b> Project limit popup (second project)<small>starter · #/project/new?demo=has-project</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>C2, C2b Upload a game</h3>
+    <div class="grid">
+      <figure data-search="c2 upload screen c2, c2b upload a game starter">
+        <a href="screens/C2-upload-screen.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C2-upload-screen.webp" alt="Upload screen" width="1440" height="900"></a>
+        <figcaption><b>C2</b> Upload screen<small>starter · #/project/upload</small></figcaption>
+      </figure>
+      <figure data-search="c2 details form (file chosen) c2, c2b upload a game starter">
+        <a href="screens/C2-details-form-file-chosen.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C2-details-form-file-chosen.webp" alt="Details form (file chosen)" width="1440" height="900"></a>
+        <figcaption><b>C2</b> Details form (file chosen)<small>starter · #/project/upload?sample=clean</small></figcaption>
+      </figure>
+      <figure data-search="c2 file error: too big c2, c2b upload a game starter">
+        <a href="screens/C2-file-error-too-big.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C2-file-error-too-big.webp" alt="File error: too big" width="1440" height="900"></a>
+        <figcaption><b>C2</b> File error: too big<small>starter · #/project/upload?sample=big</small></figcaption>
+      </figure>
+      <figure data-search="c2 file error: corrupted zip c2, c2b upload a game starter">
+        <a href="screens/C2-file-error-corrupted-zip.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C2-file-error-corrupted-zip.webp" alt="File error: corrupted zip" width="1440" height="900"></a>
+        <figcaption><b>C2</b> File error: corrupted zip<small>starter · #/project/upload?sample=corrupted</small></figcaption>
+      </figure>
+      <figure data-search="c2 file error: empty zip c2, c2b upload a game starter">
+        <a href="screens/C2-file-error-empty-zip.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C2-file-error-empty-zip.webp" alt="File error: empty zip" width="1440" height="900"></a>
+        <figcaption><b>C2</b> File error: empty zip<small>starter · #/project/upload?sample=empty</small></figcaption>
+      </figure>
+      <figure data-search="c2 file error: not a zip c2, c2b upload a game starter">
+        <a href="screens/C2-file-error-not-a-zip.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C2-file-error-not-a-zip.webp" alt="File error: not a zip" width="1440" height="900"></a>
+        <figcaption><b>C2</b> File error: not a zip<small>starter · #/project/upload?sample=notzip</small></figcaption>
+      </figure>
+      <figure data-search="c2 scan: clean, straight to preview c2, c2b upload a game starter">
+        <a href="screens/C2-scan-clean-straight-to-preview.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C2-scan-clean-straight-to-preview.webp" alt="Scan: clean, straight to preview" width="1440" height="900"></a>
+        <figcaption><b>C2</b> Scan: clean, straight to preview<small>starter · #/project/upload?sample=clean&amp;autorun=1</small></figcaption>
+      </figure>
+      <figure data-search="c2 scan results: warnings only c2, c2b upload a game starter">
+        <a href="screens/C2-scan-results-warnings-only.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C2-scan-results-warnings-only.webp" alt="Scan results: warnings only" width="1440" height="900"></a>
+        <figcaption><b>C2</b> Scan results: warnings only<small>starter · #/project/upload?sample=warnings&amp;autorun=1</small></figcaption>
+      </figure>
+      <figure data-search="c2c scan results: not bot-ready (c2c) c2, c2b upload a game starter">
+        <a href="screens/C2c-scan-results-not-bot-ready.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C2c-scan-results-not-bot-ready.webp" alt="Scan results: not bot-ready (C2c)" width="1440" height="900"></a>
+        <figcaption><b>C2c</b> Scan results: not bot-ready (C2c)<small>starter · #/project/upload?sample=nobot&amp;autorun=1</small></figcaption>
+      </figure>
+      <figure data-search="c2 scan results: must fix c2, c2b upload a game starter">
+        <a href="screens/C2-scan-results-must-fix.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C2-scan-results-must-fix.webp" alt="Scan results: must fix" width="1440" height="900"></a>
+        <figcaption><b>C2</b> Scan results: must fix<small>starter · #/project/upload?sample=mustfix&amp;autorun=1</small></figcaption>
+      </figure>
+      <figure data-search="c2b upload blocked (c2b) c2, c2b upload a game starter">
+        <a href="screens/C2b-upload-blocked.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C2b-upload-blocked.webp" alt="Upload blocked (C2b)" width="1440" height="900"></a>
+        <figcaption><b>C2b</b> Upload blocked (C2b)<small>starter · #/project/upload?sample=blocked&amp;autorun=1</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>C3 Iterate on a game</h3>
+    <div class="grid">
+      <figure data-search="c3 century, v1 in the preview c3 iterate on a game starter">
+        <a href="screens/C3-century-v1-in-the-preview.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C3-century-v1-in-the-preview.webp" alt="Century, v1 in the preview" width="1440" height="900"></a>
+        <figcaption><b>C3</b> Century, v1 in the preview<small>starter · #/project/century</small></figcaption>
+      </figure>
+      <figure data-search="c3 change applied (non-breaking) c3 iterate on a game starter">
+        <a href="screens/C3-change-applied-non-breaking.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C3-change-applied-non-breaking.webp" alt="Change applied (non-breaking)" width="1440" height="900"></a>
+        <figcaption><b>C3</b> Change applied (non-breaking)<small>starter · #/project/century?try=darker-cards</small></figcaption>
+      </figure>
+      <figure data-search="c3 breaking change: fork suggested c3 iterate on a game starter">
+        <a href="screens/C3-breaking-change-fork-suggested.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C3-breaking-change-fork-suggested.webp" alt="Breaking change: fork suggested" width="1440" height="900"></a>
+        <figcaption><b>C3</b> Breaking change: fork suggested<small>starter · #/project/century?try=first-to-50</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>C4 Fork a variation</h3>
+    <div class="grid">
+      <figure data-search="c4 fork suggested from a change c4 fork a variation starter">
+        <a href="screens/C4-fork-suggested-from-a-change.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C4-fork-suggested-from-a-change.webp" alt="Fork suggested from a change" width="1440" height="900"></a>
+        <figcaption><b>C4</b> Fork suggested from a change<small>starter · #/project/century?try=t10</small></figcaption>
+      </figure>
+      <figure data-search="c4 name your variation popup c4 fork a variation starter">
+        <a href="screens/C4-name-your-variation-popup.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C4-name-your-variation-popup.webp" alt="Name your variation popup" width="1440" height="900"></a>
+        <figcaption><b>C4</b> Name your variation popup<small>starter · #/project/century?fork=name</small></figcaption>
+      </figure>
+      <figure data-search="c4 variation limit popup c4 fork a variation starter">
+        <a href="screens/C4-variation-limit-popup.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C4-variation-limit-popup.webp" alt="Variation limit popup" width="1440" height="900"></a>
+        <figcaption><b>C4</b> Variation limit popup<small>starter · #/project/century?variations=3&amp;fork=name</small></figcaption>
+      </figure>
+      <figure data-search="c4 variation created (its chat) c4 fork a variation starter">
+        <a href="screens/C4-variation-created-its-chat.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C4-variation-created-its-chat.webp" alt="Variation created (its chat)" width="1440" height="900"></a>
+        <figcaption><b>C4</b> Variation created (its chat)<small>starter · #/project/century-var-1790795472810cy19</small></figcaption>
+      </figure>
+      <figure data-search="c4 projects overview with variations c4 fork a variation starter">
+        <a href="screens/C4-projects-overview-with-variations.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C4-projects-overview-with-variations.webp" alt="Projects overview with variations" width="1440" height="900"></a>
+        <figcaption><b>C4</b> Projects overview with variations<small>starter · #/project/overview?demo=variations</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>C5 Restore from version history</h3>
+    <div class="grid">
+      <figure data-search="c5 century with three versions c5 restore from version history starter">
+        <a href="screens/C5-century-with-three-versions.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C5-century-with-three-versions.webp" alt="Century with three versions" width="1440" height="900"></a>
+        <figcaption><b>C5</b> Century with three versions<small>starter · #/project/century?history=c3</small></figcaption>
+      </figure>
+      <figure data-search="c5 version history panel c5 restore from version history starter">
+        <a href="screens/C5-version-history-panel.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C5-version-history-panel.webp" alt="Version history panel" width="1440" height="900"></a>
+        <figcaption><b>C5</b> Version history panel<small>starter · #/project/century?history=c3&amp;panel=history</small></figcaption>
+      </figure>
+      <figure data-search="c5 restore an older version (picked) c5 restore from version history starter">
+        <a href="screens/C5-restore-an-older-version-picked.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C5-restore-an-older-version-picked.webp" alt="Restore an older version (picked)" width="1440" height="900"></a>
+        <figcaption><b>C5</b> Restore an older version (picked)<small>starter · #/project/century?history=c3&amp;panel=restore</small></figcaption>
+      </figure>
+      <figure data-search="c5 restored to an older version c5 restore from version history starter">
+        <a href="screens/C5-restored-to-an-older-version.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C5-restored-to-an-older-version.webp" alt="Restored to an older version" width="1440" height="900"></a>
+        <figcaption><b>C5</b> Restored to an older version<small>starter · #/project/century?history=c3&amp;panel=restored</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>C6 Remix</h3>
+    <div class="grid">
+      <figure data-search="c6 remix chat: canon loaded c6 remix creator">
+        <a href="screens/C6-remix-chat-canon-loaded.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/C6-remix-chat-canon-loaded.webp" alt="Remix chat: canon loaded" width="1440" height="900"></a>
+        <figcaption><b>C6</b> Remix chat: canon loaded<small>creator · #/project/remix-tic-tac-toe-1790795494634</small></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="d-publish" class="section">
+  <h2>D. Publish</h2>
+  
+  <div class="group">
+    <h3>P1, P1b Submit for review</h3>
+    <div class="grid">
+      <figure data-search="p1 ready to submit (played through) p1, p1b submit for review creator">
+        <a href="screens/P1-ready-to-submit-played-through.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/P1-ready-to-submit-played-through.webp" alt="Ready to submit (played through)" width="1440" height="900"></a>
+        <figcaption><b>P1</b> Ready to submit (played through)<small>creator · #/project/century?played=1</small></figcaption>
+      </figure>
+      <figure data-search="p1 submit popup p1, p1b submit for review creator">
+        <a href="screens/P1-submit-popup.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/P1-submit-popup.webp" alt="Submit popup" width="1440" height="900"></a>
+        <figcaption><b>P1</b> Submit popup<small>creator · #/project/century?played=1&amp;shot=submit</small></figcaption>
+      </figure>
+      <figure data-search="p1b finish your game once first (p1b) p1, p1b submit for review creator">
+        <a href="screens/P1b-finish-your-game-once-first.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/P1b-finish-your-game-once-first.webp" alt="Finish your game once first (P1b)" width="1440" height="900"></a>
+        <figcaption><b>P1b</b> Finish your game once first (P1b)<small>creator · #/project/century?shot=submit</small></figcaption>
+      </figure>
+      <figure data-search="p1 plan gate: submitting is on creator p1, p1b submit for review starter">
+        <a href="screens/P1-plan-gate-submitting-is-on-creator.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/P1-plan-gate-submitting-is-on-creator.webp" alt="Plan gate: submitting is on Creator" width="1440" height="900"></a>
+        <figcaption><b>P1</b> Plan gate: submitting is on Creator<small>starter · #/upgrade</small></figcaption>
+      </figure>
+      <figure data-search="p1 submitted: in review p1, p1b submit for review creator">
+        <a href="screens/P1-submitted-in-review.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/P1-submitted-in-review.webp" alt="Submitted: in review" width="1440" height="900"></a>
+        <figcaption><b>P1</b> Submitted: in review<small>creator · #/project/century?played=1&amp;review=pending</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>P2a, P2b, P2c Review outcome</h3>
+    <div class="grid">
+      <figure data-search="p2a approved: game is live p2a, p2b, p2c review outcome creator">
+        <a href="screens/P2a-approved-game-is-live.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/P2a-approved-game-is-live.webp" alt="Approved: Game is live" width="1440" height="900"></a>
+        <figcaption><b>P2a</b> Approved: Game is live<small>creator · #/project/century?played=1&amp;review=pending&amp;shot=approved</small></figcaption>
+      </figure>
+      <figure data-search="p2b returned with reasons (p2b) p2a, p2b, p2c review outcome creator">
+        <a href="screens/P2b-returned-with-reasons.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/P2b-returned-with-reasons.webp" alt="Returned with reasons (P2b)" width="1440" height="900"></a>
+        <figcaption><b>P2b</b> Returned with reasons (P2b)<small>creator · #/project/century?played=1&amp;review=pending&amp;shot=returned</small></figcaption>
+      </figure>
+      <figure data-search="p2c blocked (p2c) p2a, p2b, p2c review outcome creator">
+        <a href="screens/P2c-blocked.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/P2c-blocked.webp" alt="Blocked (P2c)" width="1440" height="900"></a>
+        <figcaption><b>P2c</b> Blocked (P2c)<small>creator · #/project/century?played=1&amp;review=pending&amp;shot=blocked</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>P3, P3b Update a live game</h3>
+    <div class="grid">
+      <figure data-search="p3 live game p3, p3b update a live game creator">
+        <a href="screens/P3-live-game.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/P3-live-game.webp" alt="Live game" width="1440" height="900"></a>
+        <figcaption><b>P3</b> Live game<small>creator · #/project/century?played=1&amp;live=1</small></figcaption>
+      </figure>
+      <figure data-search="p3 bug fix ready to build p3, p3b update a live game creator">
+        <a href="screens/P3-bug-fix-ready-to-build.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/P3-bug-fix-ready-to-build.webp" alt="Bug fix ready to build" width="1440" height="900"></a>
+        <figcaption><b>P3</b> Bug fix ready to build<small>creator · #/project/century?played=1&amp;live=1&amp;shot=live-ask</small></figcaption>
+      </figure>
+      <figure data-search="p3 bug fix went live, no review p3, p3b update a live game creator">
+        <a href="screens/P3-bug-fix-went-live-no-review.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/P3-bug-fix-went-live-no-review.webp" alt="Bug fix went live, no review" width="1440" height="900"></a>
+        <figcaption><b>P3</b> Bug fix went live, no review<small>creator · #/project/century?played=1&amp;live=1&amp;shot=live-fix</small></figcaption>
+      </figure>
+      <figure data-search="p3 gameplay change: submit for review p3, p3b update a live game creator">
+        <a href="screens/P3-gameplay-change-submit-for-review.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/P3-gameplay-change-submit-for-review.webp" alt="Gameplay change: submit for review" width="1440" height="900"></a>
+        <figcaption><b>P3</b> Gameplay change: submit for review<small>creator · #/project/century?played=1&amp;live=1&amp;shot=live-feature</small></figcaption>
+      </figure>
+      <figure data-search="p3c update approved: reset-leaderboard prompt (p3c) p3, p3b update a live game creator">
+        <a href="screens/P3c-update-approved-reset-leaderboard-prompt.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/P3c-update-approved-reset-leaderboard-prompt.webp" alt="Update approved: reset-leaderboard prompt (P3c)" width="1440" height="900"></a>
+        <figcaption><b>P3c</b> Update approved: reset-leaderboard prompt (P3c)<small>creator · #/project/century?played=1&amp;live=1&amp;shot=live-approved</small></figcaption>
+      </figure>
+      <figure data-search="p3b change conflicts with the canon (p3b) p3, p3b update a live game creator">
+        <a href="screens/P3b-change-conflicts-with-the-canon.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/P3b-change-conflicts-with-the-canon.webp" alt="Change conflicts with the canon (P3b)" width="1440" height="900"></a>
+        <figcaption><b>P3b</b> Change conflicts with the canon (P3b)<small>creator · #/project/century?played=1&amp;live=1&amp;shot=live-conflict</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>P4 Undo an update</h3>
+    <div class="grid">
+      <figure data-search="p4 version history on a live game p4 undo an update creator">
+        <a href="screens/P4-version-history-on-a-live-game.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/P4-version-history-on-a-live-game.webp" alt="Version history on a live game" width="1440" height="900"></a>
+        <figcaption><b>P4</b> Version history on a live game<small>creator · #/project/century?history=c3&amp;played=1&amp;live=1&amp;panel=history</small></figcaption>
+      </figure>
+      <figure data-search="p4 earlier version live again p4 undo an update creator">
+        <a href="screens/P4-earlier-version-live-again.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/P4-earlier-version-live-again.webp" alt="Earlier version live again" width="1440" height="900"></a>
+        <figcaption><b>P4</b> Earlier version live again<small>creator · #/project/century?history=c3&amp;played=1&amp;live=1&amp;shot=undo-done</small></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="e-monetisation" class="section">
+  <h2>E. Monetisation</h2>
+  
+  <div class="group">
+    <h3>M1, M1b Upgrade and checkout</h3>
+    <div class="grid">
+      <figure data-search="m1 plans m1, m1b upgrade and checkout starter">
+        <a href="screens/M1-plans.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M1-plans.webp" alt="Plans" width="1440" height="900"></a>
+        <figcaption><b>M1</b> Plans<small>starter · #/upgrade</small></figcaption>
+      </figure>
+      <figure data-search="m1 plans: sent here from a gate (remix) m1, m1b upgrade and checkout starter">
+        <a href="screens/M1-plans-sent-here-from-a-gate-remix.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M1-plans-sent-here-from-a-gate-remix.webp" alt="Plans: sent here from a gate (Remix)" width="1440" height="900"></a>
+        <figcaption><b>M1</b> Plans: sent here from a gate (Remix)<small>starter · #/upgrade?reason=Remixing%20is%20on%20the%20Creator%20plan&amp;returnTo=%2Fgame%2Ftic-tac-toe</small></figcaption>
+      </figure>
+      <figure data-search="m1 configure and checkout m1, m1b upgrade and checkout starter">
+        <a href="screens/M1-configure-and-checkout.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M1-configure-and-checkout.webp" alt="Configure and checkout" width="1440" height="900"></a>
+        <figcaption><b>M1</b> Configure and checkout<small>starter · #/upgrade/checkout</small></figcaption>
+      </figure>
+      <figure data-search="m1 checkout: test card filled m1, m1b upgrade and checkout starter">
+        <a href="screens/M1-checkout-test-card-filled.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M1-checkout-test-card-filled.webp" alt="Checkout: test card filled" width="1440" height="900"></a>
+        <figcaption><b>M1</b> Checkout: test card filled<small>starter · #/upgrade/checkout?fill=ok</small></figcaption>
+      </figure>
+      <figure data-search="m1 checkout: declining card filled m1, m1b upgrade and checkout starter">
+        <a href="screens/M1-checkout-declining-card-filled.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M1-checkout-declining-card-filled.webp" alt="Checkout: declining card filled" width="1440" height="900"></a>
+        <figcaption><b>M1</b> Checkout: declining card filled<small>starter · #/upgrade/checkout?fill=decline</small></figcaption>
+      </figure>
+      <figure data-search="m1b payment declined (m1b) m1, m1b upgrade and checkout starter">
+        <a href="screens/M1b-payment-declined.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M1b-payment-declined.webp" alt="Payment declined (M1b)" width="1440" height="900"></a>
+        <figcaption><b>M1b</b> Payment declined (M1b)<small>starter · #/upgrade/checkout?demo=declined</small></figcaption>
+      </figure>
+      <figure data-search="m1 welcome to creator m1, m1b upgrade and checkout creator">
+        <a href="screens/M1-welcome-to-creator.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M1-welcome-to-creator.webp" alt="Welcome to Creator" width="1440" height="900"></a>
+        <figcaption><b>M1</b> Welcome to Creator<small>creator · #/upgrade/checkout?demo=welcome</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>M1c Enterprise enquiry</h3>
+    <div class="grid">
+      <figure data-search="m1c enquiry form m1c enterprise enquiry starter">
+        <a href="screens/M1c-enquiry-form.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M1c-enquiry-form.webp" alt="Enquiry form" width="1440" height="900"></a>
+        <figcaption><b>M1c</b> Enquiry form<small>starter · #/upgrade/enterprise</small></figcaption>
+      </figure>
+      <figure data-search="m1c enquiry form: filled in m1c enterprise enquiry starter">
+        <a href="screens/M1c-enquiry-form-filled-in.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M1c-enquiry-form-filled-in.webp" alt="Enquiry form: filled in" width="1440" height="900"></a>
+        <figcaption><b>M1c</b> Enquiry form: filled in<small>starter · #/upgrade/enterprise?fill=1</small></figcaption>
+      </figure>
+      <figure data-search="m1c enquiry sent m1c enterprise enquiry starter">
+        <a href="screens/M1c-enquiry-sent.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M1c-enquiry-sent.webp" alt="Enquiry sent" width="1440" height="900"></a>
+        <figcaption><b>M1c</b> Enquiry sent<small>starter · #/upgrade/enterprise?demo=sent</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>M1d Manage or cancel plan</h3>
+    <div class="grid">
+      <figure data-search="m1d billing: creator, monthly m1d manage or cancel plan creator">
+        <a href="screens/M1d-billing-creator-monthly.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M1d-billing-creator-monthly.webp" alt="Billing: Creator, monthly" width="1440" height="900"></a>
+        <figcaption><b>M1d</b> Billing: Creator, monthly<small>creator · #/settings?tab=billing&amp;demo=monthly</small></figcaption>
+      </figure>
+      <figure data-search="m1d billing: creator, annual m1d manage or cancel plan creator">
+        <a href="screens/M1d-billing-creator-annual.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M1d-billing-creator-annual.webp" alt="Billing: Creator, annual" width="1440" height="900"></a>
+        <figcaption><b>M1d</b> Billing: Creator, annual<small>creator · #/settings?tab=billing&amp;demo=annual</small></figcaption>
+      </figure>
+      <figure data-search="m1d cancel plan popup m1d manage or cancel plan creator">
+        <a href="screens/M1d-cancel-plan-popup.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M1d-cancel-plan-popup.webp" alt="Cancel plan popup" width="1440" height="900"></a>
+        <figcaption><b>M1d</b> Cancel plan popup<small>creator · #/settings?tab=billing&amp;demo=cancel-popup</small></figcaption>
+      </figure>
+      <figure data-search="m1d plan cancelled (ends on a date) m1d manage or cancel plan creator">
+        <a href="screens/M1d-plan-cancelled-ends-on-a-date.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M1d-plan-cancelled-ends-on-a-date.webp" alt="Plan cancelled (ends on a date)" width="1440" height="900"></a>
+        <figcaption><b>M1d</b> Plan cancelled (ends on a date)<small>creator · #/settings?tab=billing&amp;demo=cancelled</small></figcaption>
+      </figure>
+      <figure data-search="m1d billing: starter m1d manage or cancel plan starter">
+        <a href="screens/M1d-billing-starter.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M1d-billing-starter.webp" alt="Billing: Starter" width="1440" height="900"></a>
+        <figcaption><b>M1d</b> Billing: Starter<small>starter · #/settings?tab=billing</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>M2a, M2b Credits</h3>
+    <div class="grid">
+      <figure data-search="m2a low credits banner (starter) m2a, m2b credits starter">
+        <a href="screens/M2a-low-credits-banner-starter.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M2a-low-credits-banner-starter.webp" alt="Low credits banner (Starter)" width="1440" height="900"></a>
+        <figcaption><b>M2a</b> Low credits banner (Starter)<small>starter · #/project/century?credits=12</small></figcaption>
+      </figure>
+      <figure data-search="m2a low credits banner (creator) m2a, m2b credits creator">
+        <a href="screens/M2a-low-credits-banner-creator.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M2a-low-credits-banner-creator.webp" alt="Low credits banner (Creator)" width="1440" height="900"></a>
+        <figcaption><b>M2a</b> Low credits banner (Creator)<small>creator · #/project/century?credits=12</small></figcaption>
+      </figure>
+      <figure data-search="m2a not enough credits to build m2a, m2b credits starter">
+        <a href="screens/M2a-not-enough-credits-to-build.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M2a-not-enough-credits-to-build.webp" alt="Not enough credits to build" width="1440" height="900"></a>
+        <figcaption><b>M2a</b> Not enough credits to build<small>starter · #/project/new?demo=building&amp;credits=3</small></figcaption>
+      </figure>
+      <figure data-search="m2a not enough credits to update m2a, m2b credits starter">
+        <a href="screens/M2a-not-enough-credits-to-update.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M2a-not-enough-credits-to-update.webp" alt="Not enough credits to update" width="1440" height="900"></a>
+        <figcaption><b>M2a</b> Not enough credits to update<small>starter · #/project/century?credits=3&amp;try=darker-cards</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>M3 Project and variation limits</h3>
+    <div class="grid">
+      <figure data-search="m3 project limit popup m3 project and variation limits starter">
+        <a href="screens/M3-project-limit-popup.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M3-project-limit-popup.webp" alt="Project limit popup" width="1440" height="900"></a>
+        <figcaption><b>M3</b> Project limit popup<small>starter · #/project/new?demo=has-project</small></figcaption>
+      </figure>
+      <figure data-search="m3 variation limit popup m3 project and variation limits starter">
+        <a href="screens/M3-variation-limit-popup.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M3-variation-limit-popup.webp" alt="Variation limit popup" width="1440" height="900"></a>
+        <figcaption><b>M3</b> Variation limit popup<small>starter · #/project/century?variations=3&amp;fork=name</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>M4a, M4b Off-topic and fair usage</h3>
+    <div class="grid">
+      <figure data-search="m4a off-topic message: first chat m4a, m4b off-topic and fair usage starter">
+        <a href="screens/M4a-off-topic-message-first-chat.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M4a-off-topic-message-first-chat.webp" alt="Off-topic message: first chat" width="1440" height="900"></a>
+        <figcaption><b>M4a</b> Off-topic message: first chat<small>starter · #/project/new?shot=offtopic</small></figcaption>
+      </figure>
+      <figure data-search="m4a off-topic message: on a draft m4a, m4b off-topic and fair usage starter">
+        <a href="screens/M4a-off-topic-message-on-a-draft.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M4a-off-topic-message-on-a-draft.webp" alt="Off-topic message: on a draft" width="1440" height="900"></a>
+        <figcaption><b>M4a</b> Off-topic message: on a draft<small>starter · #/project/century?shot=offtopic</small></figcaption>
+      </figure>
+      <figure data-search="m4a fair-usage limit on a build (starter) m4a, m4b off-topic and fair usage starter">
+        <a href="screens/M4a-fair-usage-limit-on-a-build-starter.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M4a-fair-usage-limit-on-a-build-starter.webp" alt="Fair-usage limit on a build (Starter)" width="1440" height="900"></a>
+        <figcaption><b>M4a</b> Fair-usage limit on a build (Starter)<small>starter · #/project/new?demo=building&amp;usage=full</small></figcaption>
+      </figure>
+      <figure data-search="m4a fair-usage limit on an update (starter) m4a, m4b off-topic and fair usage starter">
+        <a href="screens/M4a-fair-usage-limit-on-an-update-starter.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M4a-fair-usage-limit-on-an-update-starter.webp" alt="Fair-usage limit on an update (Starter)" width="1440" height="900"></a>
+        <figcaption><b>M4a</b> Fair-usage limit on an update (Starter)<small>starter · #/project/century?usage=full&amp;try=darker-cards</small></figcaption>
+      </figure>
+      <figure data-search="m4a fair-usage limit on an update (creator) m4a, m4b off-topic and fair usage creator">
+        <a href="screens/M4a-fair-usage-limit-on-an-update-creator.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/M4a-fair-usage-limit-on-an-update-creator.webp" alt="Fair-usage limit on an update (Creator)" width="1440" height="900"></a>
+        <figcaption><b>M4a</b> Fair-usage limit on an update (Creator)<small>creator · #/project/century?usage=full&amp;try=darker-cards</small></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="f-discover-and-community" class="section">
+  <h2>F. Discover and community</h2>
+  
+  <div class="group">
+    <h3>D1, D1b Browse Discover</h3>
+    <div class="grid">
+      <figure data-search="d1 discover: games d1, d1b browse discover starter">
+        <a href="screens/D1-discover-games.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D1-discover-games.webp" alt="Discover: Games" width="1440" height="900"></a>
+        <figcaption><b>D1</b> Discover: Games<small>starter · #/library</small></figcaption>
+      </figure>
+      <figure data-search="d1 discover: genre filter d1, d1b browse discover starter">
+        <a href="screens/D1-discover-genre-filter.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D1-discover-genre-filter.webp" alt="Discover: genre filter" width="1440" height="900"></a>
+        <figcaption><b>D1</b> Discover: genre filter<small>starter · #/library?genre=Puzzle</small></figcaption>
+      </figure>
+      <figure data-search="d1 no results d1, d1b browse discover starter">
+        <a href="screens/D1-no-results.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D1-no-results.webp" alt="No results" width="1440" height="900"></a>
+        <figcaption><b>D1</b> No results<small>starter · #/library?q=zzzzz</small></figcaption>
+      </figure>
+      <figure data-search="d1 boosts d1, d1b browse discover starter">
+        <a href="screens/D1-boosts.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D1-boosts.webp" alt="Boosts" width="1440" height="900"></a>
+        <figcaption><b>D1</b> Boosts<small>starter · #/library?tab=skills</small></figcaption>
+      </figure>
+      <figure data-search="d1 playbooks d1, d1b browse discover starter">
+        <a href="screens/D1-playbooks.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D1-playbooks.webp" alt="Playbooks" width="1440" height="900"></a>
+        <figcaption><b>D1</b> Playbooks<small>starter · #/library?tab=knowledge</small></figcaption>
+      </figure>
+      <figure data-search="d1 boosts: no results d1, d1b browse discover starter">
+        <a href="screens/D1-boosts-no-results.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D1-boosts-no-results.webp" alt="Boosts: no results" width="1440" height="900"></a>
+        <figcaption><b>D1</b> Boosts: no results<small>starter · #/library?tab=skills&amp;q=zzzzz</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>D2, D2b to D2f A game</h3>
+    <div class="grid">
+      <figure data-search="d2 game detail d2, d2b to d2f a game starter">
+        <a href="screens/D2-game-detail.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D2-game-detail.webp" alt="Game Detail" width="1440" height="900"></a>
+        <figcaption><b>D2</b> Game Detail<small>starter · #/game/century</small></figcaption>
+      </figure>
+      <figure data-search="d2 playing a game d2, d2b to d2f a game starter">
+        <a href="screens/D2-playing-a-game.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D2-playing-a-game.webp" alt="Playing a game" width="1440" height="900"></a>
+        <figcaption><b>D2</b> Playing a game<small>starter · #/game/century?view=play&amp;score=140</small></figcaption>
+      </figure>
+      <figure data-search="d2 end of game d2, d2b to d2f a game starter">
+        <a href="screens/D2-end-of-game.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D2-end-of-game.webp" alt="End of game" width="1440" height="900"></a>
+        <figcaption><b>D2</b> End of game<small>starter · #/game/century?view=end&amp;score=1240</small></figcaption>
+      </figure>
+      <figure data-search="d2 rated: thanks for rating d2, d2b to d2f a game starter">
+        <a href="screens/D2-rated-thanks-for-rating.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D2-rated-thanks-for-rating.webp" alt="Rated: thanks for rating" width="1440" height="900"></a>
+        <figcaption><b>D2</b> Rated: thanks for rating<small>starter · #/game/century?view=end&amp;score=1240</small></figcaption>
+      </figure>
+      <figure data-search="d2 comment posted d2, d2b to d2f a game starter">
+        <a href="screens/D2-comment-posted.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D2-comment-posted.webp" alt="Comment posted" width="1440" height="900"></a>
+        <figcaption><b>D2</b> Comment posted<small>starter · #/game/century?shot=commented</small></figcaption>
+      </figure>
+      <figure data-search="d2 flag a comment popup d2, d2b to d2f a game starter">
+        <a href="screens/D2-flag-a-comment-popup.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D2-flag-a-comment-popup.webp" alt="Flag a comment popup" width="1440" height="900"></a>
+        <figcaption><b>D2</b> Flag a comment popup<small>starter · #/game/century?modal=flag-comment</small></figcaption>
+      </figure>
+      <figure data-search="d2 full build journey d2, d2b to d2f a game starter">
+        <a href="screens/D2-full-build-journey.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D2-full-build-journey.webp" alt="Full build journey" width="1440" height="900"></a>
+        <figcaption><b>D2</b> Full build journey<small>starter · #/game/century?modal=journey</small></figcaption>
+      </figure>
+      <figure data-search="d2 saved as a template d2, d2b to d2f a game starter">
+        <a href="screens/D2-saved-as-a-template.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D2-saved-as-a-template.webp" alt="Saved as a template" width="1440" height="900"></a>
+        <figcaption><b>D2</b> Saved as a template<small>starter · #/game/century</small></figcaption>
+      </figure>
+      <figure data-search="d2 my library: saved games d2, d2b to d2f a game starter">
+        <a href="screens/D2-my-library-saved-games.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D2-my-library-saved-games.webp" alt="My Library: Saved Games" width="1440" height="900"></a>
+        <figcaption><b>D2</b> My Library: Saved Games<small>starter · #/my-library</small></figcaption>
+      </figure>
+      <figure data-search="d2 report a game popup d2, d2b to d2f a game starter">
+        <a href="screens/D2-report-a-game-popup.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D2-report-a-game-popup.webp" alt="Report a game popup" width="1440" height="900"></a>
+        <figcaption><b>D2</b> Report a game popup<small>starter · #/game/century?modal=report</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>D3, D3b, D3c Community</h3>
+    <div class="grid">
+      <figure data-search="d3 community list d3, d3b, d3c community starter">
+        <a href="screens/D3-community-list.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D3-community-list.webp" alt="Community list" width="1440" height="900"></a>
+        <figcaption><b>D3</b> Community list<small>starter · #/community</small></figcaption>
+      </figure>
+      <figure data-search="d3 thread d3, d3b, d3c community starter">
+        <a href="screens/D3-thread.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D3-thread.webp" alt="Thread" width="1440" height="900"></a>
+        <figcaption><b>D3</b> Thread<small>starter · #/community/level-3-layout</small></figcaption>
+      </figure>
+      <figure data-search="d3 reply posted d3, d3b, d3c community starter">
+        <a href="screens/D3-reply-posted.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D3-reply-posted.webp" alt="Reply posted" width="1440" height="900"></a>
+        <figcaption><b>D3</b> Reply posted<small>starter · #/community/level-3-layout?shot=commented</small></figcaption>
+      </figure>
+      <figure data-search="d3 flag a post popup d3, d3b, d3c community starter">
+        <a href="screens/D3-flag-a-post-popup.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D3-flag-a-post-popup.webp" alt="Flag a post popup" width="1440" height="900"></a>
+        <figcaption><b>D3</b> Flag a post popup<small>starter · #/community/level-3-layout?modal=flag-post</small></figcaption>
+      </figure>
+      <figure data-search="d3 flag a reply popup d3, d3b, d3c community starter">
+        <a href="screens/D3-flag-a-reply-popup.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D3-flag-a-reply-popup.webp" alt="Flag a reply popup" width="1440" height="900"></a>
+        <figcaption><b>D3</b> Flag a reply popup<small>starter · #/community/level-3-layout?modal=flag-reply</small></figcaption>
+      </figure>
+      <figure data-search="d3 plan gate: starting a thread d3, d3b, d3c community starter">
+        <a href="screens/D3-plan-gate-starting-a-thread.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D3-plan-gate-starting-a-thread.webp" alt="Plan gate: starting a thread" width="1440" height="900"></a>
+        <figcaption><b>D3</b> Plan gate: starting a thread<small>starter · #/upgrade?reason=Starting%20a%20thread%20is%20on%20the%20Creator%20plan&amp;returnTo=%2Fcommunity</small></figcaption>
+      </figure>
+      <figure data-search="d3 start a thread (creator) d3, d3b, d3c community creator">
+        <a href="screens/D3-start-a-thread-creator.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D3-start-a-thread-creator.webp" alt="Start a thread (Creator)" width="1440" height="900"></a>
+        <figcaption><b>D3</b> Start a thread (Creator)<small>creator · #/community/new</small></figcaption>
+      </figure>
+      <figure data-search="d3 start a thread: written, ready to post d3, d3b, d3c community creator">
+        <a href="screens/D3-start-a-thread-written-ready-to-post.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D3-start-a-thread-written-ready-to-post.webp" alt="Start a thread: written, ready to post" width="1440" height="900"></a>
+        <figcaption><b>D3</b> Start a thread: written, ready to post<small>creator · #/community/new?fill=1</small></figcaption>
+      </figure>
+      <figure data-search="d3 thread is live d3, d3b, d3c community creator">
+        <a href="screens/D3-thread-is-live.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D3-thread-is-live.webp" alt="Thread is live" width="1440" height="900"></a>
+        <figcaption><b>D3</b> Thread is live<small>creator · #/community/demo-thread</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>D4, D4b, D4c Add, buy and use a Boost</h3>
+    <div class="grid">
+      <figure data-search="d4 boost page d4, d4b, d4c add, buy and use a boost creator">
+        <a href="screens/D4-boost-page.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D4-boost-page.webp" alt="Boost page" width="1440" height="900"></a>
+        <figcaption><b>D4</b> Boost page<small>creator · #/library/item/card-shuffle</small></figcaption>
+      </figure>
+      <figure data-search="d4 added to my library d4, d4b, d4c add, buy and use a boost creator">
+        <a href="screens/D4-added-to-my-library.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D4-added-to-my-library.webp" alt="Added to my library" width="1440" height="900"></a>
+        <figcaption><b>D4</b> Added to my library<small>creator · #/library/item/card-shuffle</small></figcaption>
+      </figure>
+      <figure data-search="d4 plan gate: adding a boost d4, d4b, d4c add, buy and use a boost starter">
+        <a href="screens/D4-plan-gate-adding-a-boost.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D4-plan-gate-adding-a-boost.webp" alt="Plan gate: adding a Boost" width="1440" height="900"></a>
+        <figcaption><b>D4</b> Plan gate: adding a Boost<small>starter · #/upgrade?reason=Adding%20Boosts%20and%20Playbooks%20is%20on%20the%20Creator%20plan&amp;returnTo=%2Flibrary%2Fitem%2Fcard-shuffle</small></figcaption>
+      </figure>
+      <figure data-search="d4 paid playbook page d4, d4b, d4c add, buy and use a boost creator">
+        <a href="screens/D4-paid-playbook-page.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D4-paid-playbook-page.webp" alt="Paid Playbook page" width="1440" height="900"></a>
+        <figcaption><b>D4</b> Paid Playbook page<small>creator · #/library/item/bot-decision-tree</small></figcaption>
+      </figure>
+      <figure data-search="d4 buy popup d4, d4b, d4c add, buy and use a boost creator">
+        <a href="screens/D4-buy-popup.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D4-buy-popup.webp" alt="Buy popup" width="1440" height="900"></a>
+        <figcaption><b>D4</b> Buy popup<small>creator · #/library/item/bot-decision-tree?modal=buy</small></figcaption>
+      </figure>
+      <figure data-search="d4 buy popup: test card in d4, d4b, d4c add, buy and use a boost creator">
+        <a href="screens/D4-buy-popup-test-card-in.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D4-buy-popup-test-card-in.webp" alt="Buy popup: test card in" width="1440" height="900"></a>
+        <figcaption><b>D4</b> Buy popup: test card in<small>creator · #/library/item/bot-decision-tree?modal=buy&amp;fill=1</small></figcaption>
+      </figure>
+      <figure data-search="d4 purchased d4, d4b, d4c add, buy and use a boost creator">
+        <a href="screens/D4-purchased.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D4-purchased.webp" alt="Purchased" width="1440" height="900"></a>
+        <figcaption><b>D4</b> Purchased<small>creator · #/library/item/bot-decision-tree</small></figcaption>
+      </figure>
+      <figure data-search="d4 my library: boosts d4, d4b, d4c add, buy and use a boost creator">
+        <a href="screens/D4-my-library-boosts.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D4-my-library-boosts.webp" alt="My Library: Boosts" width="1440" height="900"></a>
+        <figcaption><b>D4</b> My Library: Boosts<small>creator · #/my-library?tab=skills</small></figcaption>
+      </figure>
+      <figure data-search="d4 attach a boost picker d4, d4b, d4c add, buy and use a boost creator">
+        <a href="screens/D4-attach-a-boost-picker.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D4-attach-a-boost-picker.webp" alt="Attach a Boost picker" width="1440" height="900"></a>
+        <figcaption><b>D4</b> Attach a Boost picker<small>creator · #/project/century?shot=attach</small></figcaption>
+      </figure>
+      <figure data-search="d4 boost attached to the build d4, d4b, d4c add, buy and use a boost creator">
+        <a href="screens/D4-boost-attached-to-the-build.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D4-boost-attached-to-the-build.webp" alt="Boost attached to the build" width="1440" height="900"></a>
+        <figcaption><b>D4</b> Boost attached to the build<small>creator · #/project/century?shot=attached</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>D4d Share your own Boost or Playbook</h3>
+    <div class="grid">
+      <figure data-search="d4d share form d4d share your own boost or playbook creator">
+        <a href="screens/D4d-share-form.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D4d-share-form.webp" alt="Share form" width="1440" height="900"></a>
+        <figcaption><b>D4d</b> Share form<small>creator · #/library/share</small></figcaption>
+      </figure>
+      <figure data-search="d4d share form: filled in d4d share your own boost or playbook creator">
+        <a href="screens/D4d-share-form-filled-in.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D4d-share-form-filled-in.webp" alt="Share form: filled in" width="1440" height="900"></a>
+        <figcaption><b>D4d</b> Share form: filled in<small>creator · #/library/share?fill=1</small></figcaption>
+      </figure>
+      <figure data-search="d4d submitted: in review d4d share your own boost or playbook creator">
+        <a href="screens/D4d-submitted-in-review.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D4d-submitted-in-review.webp" alt="Submitted: in review" width="1440" height="900"></a>
+        <figcaption><b>D4d</b> Submitted: in review<small>creator · #/library/share?item=shared-demo</small></figcaption>
+      </figure>
+      <figure data-search="d4d live in discover d4d share your own boost or playbook creator">
+        <a href="screens/D4d-live-in-discover.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D4d-live-in-discover.webp" alt="Live in Discover" width="1440" height="900"></a>
+        <figcaption><b>D4d</b> Live in Discover<small>creator · #/library/share?item=shared-demo</small></figcaption>
+      </figure>
+      <figure data-search="d4d returned with reasons d4d share your own boost or playbook creator">
+        <a href="screens/D4d-returned-with-reasons.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D4d-returned-with-reasons.webp" alt="Returned with reasons" width="1440" height="900"></a>
+        <figcaption><b>D4d</b> Returned with reasons<small>creator · #/library/share?item=shared-demo</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>D5 Creator profile</h3>
+    <div class="grid">
+      <figure data-search="d5 creator profile d5 creator profile starter">
+        <a href="screens/D5-creator-profile.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D5-creator-profile.webp" alt="Creator profile" width="1440" height="900"></a>
+        <figcaption><b>D5</b> Creator profile<small>starter · #/creator/mazerunner</small></figcaption>
+      </figure>
+      <figure data-search="d5 following d5 creator profile starter">
+        <a href="screens/D5-following.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/D5-following.webp" alt="Following" width="1440" height="900"></a>
+        <figcaption><b>D5</b> Following<small>starter · #/creator/mazerunner</small></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="g-bot-module" class="section">
+  <h2>G. Bot module</h2>
+  
+  <div class="group">
+    <h3>B1, B1a, B1c Build a community bot</h3>
+    <div class="grid">
+      <figure data-search="b1a chat: missing a topic (b1a) b1, b1a, b1c build a community bot creator">
+        <a href="screens/B1a-chat-missing-a-topic.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B1a-chat-missing-a-topic.webp" alt="Chat: missing a topic (B1a)" width="1440" height="900"></a>
+        <figcaption><b>B1a</b> Chat: missing a topic (B1a)<small>creator · #/game/tic-tac-toe/bot?jump=missing</small></figcaption>
+      </figure>
+      <figure data-search="b1 chat: all topics covered b1, b1a, b1c build a community bot creator">
+        <a href="screens/B1-chat-all-topics-covered.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B1-chat-all-topics-covered.webp" alt="Chat: all topics covered" width="1440" height="900"></a>
+        <figcaption><b>B1</b> Chat: all topics covered<small>creator · #/game/tic-tac-toe/bot?jump=covered</small></figcaption>
+      </figure>
+      <figure data-search="b1 result: returned, illegal move b1, b1a, b1c build a community bot creator">
+        <a href="screens/B1-result-returned-illegal-move.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B1-result-returned-illegal-move.webp" alt="Result: returned, illegal move" width="1440" height="900"></a>
+        <figcaption><b>B1</b> Result: returned, illegal move<small>creator · #/game/tic-tac-toe/bot/bot-test-returned-illegal?chat=1</small></figcaption>
+      </figure>
+      <figure data-search="b1 result: returned, too slow b1, b1a, b1c build a community bot creator">
+        <a href="screens/B1-result-returned-too-slow.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B1-result-returned-too-slow.webp" alt="Result: returned, too slow" width="1440" height="900"></a>
+        <figcaption><b>B1</b> Result: returned, too slow<small>creator · #/game/tic-tac-toe/bot/bot-test-returned-slow?chat=1</small></figcaption>
+      </figure>
+      <figure data-search="b1 result: returned, too similar b1, b1a, b1c build a community bot creator">
+        <a href="screens/B1-result-returned-too-similar.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B1-result-returned-too-similar.webp" alt="Result: returned, too similar" width="1440" height="900"></a>
+        <figcaption><b>B1</b> Result: returned, too similar<small>creator · #/game/tic-tac-toe/bot/bot-test-returned-similar?chat=1</small></figcaption>
+      </figure>
+      <figure data-search="b1 result: returned by admin b1, b1a, b1c build a community bot creator">
+        <a href="screens/B1-result-returned-by-admin.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B1-result-returned-by-admin.webp" alt="Result: returned by admin" width="1440" height="900"></a>
+        <figcaption><b>B1</b> Result: returned by admin<small>creator · #/game/tic-tac-toe/bot/bot-test-returned-admin?chat=1</small></figcaption>
+      </figure>
+      <figure data-search="b1 result: blocked b1, b1a, b1c build a community bot creator">
+        <a href="screens/B1-result-blocked.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B1-result-blocked.webp" alt="Result: blocked" width="1440" height="900"></a>
+        <figcaption><b>B1</b> Result: blocked<small>creator · #/game/tic-tac-toe/bot/bot-test-blocked?chat=1</small></figcaption>
+      </figure>
+      <figure data-search="b1 result: submitted, waiting for admin b1, b1a, b1c build a community bot creator">
+        <a href="screens/B1-result-submitted-waiting-for-admin.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B1-result-submitted-waiting-for-admin.webp" alt="Result: submitted, waiting for admin" width="1440" height="900"></a>
+        <figcaption><b>B1</b> Result: submitted, waiting for admin<small>creator · #/game/tic-tac-toe/bot/bot-test-pending?chat=1</small></figcaption>
+      </figure>
+      <figure data-search="b1 result: live b1, b1a, b1c build a community bot creator">
+        <a href="screens/B1-result-live.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B1-result-live.webp" alt="Result: live" width="1440" height="900"></a>
+        <figcaption><b>B1</b> Result: live<small>creator · #/game/tic-tac-toe/bot/bot-test-live?chat=1</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>B2 Bot review status</h3>
+    <div class="grid">
+      <figure data-search="b2 detail: checking b2 bot review status creator">
+        <a href="screens/B2-detail-checking.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B2-detail-checking.webp" alt="Detail: Checking" width="1440" height="900"></a>
+        <figcaption><b>B2</b> Detail: Checking<small>creator · #/bots/bot-test-checking</small></figcaption>
+      </figure>
+      <figure data-search="b2 detail: waiting for admin b2 bot review status creator">
+        <a href="screens/B2-detail-waiting-for-admin.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B2-detail-waiting-for-admin.webp" alt="Detail: Waiting for admin" width="1440" height="900"></a>
+        <figcaption><b>B2</b> Detail: Waiting for admin<small>creator · #/bots/bot-test-pending</small></figcaption>
+      </figure>
+      <figure data-search="b2 detail: live b2 bot review status creator">
+        <a href="screens/B2-detail-live.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B2-detail-live.webp" alt="Detail: Live" width="1440" height="900"></a>
+        <figcaption><b>B2</b> Detail: Live<small>creator · #/bots/bot-test-live</small></figcaption>
+      </figure>
+      <figure data-search="b2 detail: returned b2 bot review status creator">
+        <a href="screens/B2-detail-returned.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B2-detail-returned.webp" alt="Detail: Returned" width="1440" height="900"></a>
+        <figcaption><b>B2</b> Detail: Returned<small>creator · #/game/tic-tac-toe/bot/bot-test-returned-similar</small></figcaption>
+      </figure>
+      <figure data-search="b2 detail: blocked b2 bot review status creator">
+        <a href="screens/B2-detail-blocked.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B2-detail-blocked.webp" alt="Detail: Blocked" width="1440" height="900"></a>
+        <figcaption><b>B2</b> Detail: Blocked<small>creator · #/game/tic-tac-toe/bot/bot-test-blocked</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>B3, B3b Play against a bot</h3>
+    <div class="grid">
+      <figure data-search="b3 result: win b3, b3b play against a bot creator">
+        <a href="screens/B3-result-win.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B3-result-win.webp" alt="Result: Win" width="1440" height="900"></a>
+        <figcaption><b>B3</b> Result: Win<small>creator · #/game/tic-tac-toe?bot=community-corner&amp;result=win</small></figcaption>
+      </figure>
+      <figure data-search="b3 result: loss b3, b3b play against a bot creator">
+        <a href="screens/B3-result-loss.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B3-result-loss.webp" alt="Result: Loss" width="1440" height="900"></a>
+        <figcaption><b>B3</b> Result: Loss<small>creator · #/game/tic-tac-toe?bot=community-corner&amp;result=loss</small></figcaption>
+      </figure>
+      <figure data-search="b3 result: draw b3, b3b play against a bot creator">
+        <a href="screens/B3-result-draw.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B3-result-draw.webp" alt="Result: Draw" width="1440" height="900"></a>
+        <figcaption><b>B3</b> Result: Draw<small>creator · #/game/tic-tac-toe?bot=community-corner&amp;result=draw</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>B4 View leaderboards</h3>
+    <div class="grid">
+      <figure data-search="b4 board: player (populated) b4 view leaderboards creator">
+        <a href="screens/B4-board-player-populated.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B4-board-player-populated.webp" alt="Board: Player (populated)" width="1440" height="900"></a>
+        <figcaption><b>B4</b> Board: Player (populated)<small>creator · #/game/tic-tac-toe/leaderboards?tab=player</small></figcaption>
+      </figure>
+      <figure data-search="b4 board: bot (populated) b4 view leaderboards creator">
+        <a href="screens/B4-board-bot-populated.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B4-board-bot-populated.webp" alt="Board: Bot (populated)" width="1440" height="900"></a>
+        <figcaption><b>B4</b> Board: Bot (populated)<small>creator · #/game/tic-tac-toe/leaderboards?tab=bot</small></figcaption>
+      </figure>
+      <figure data-search="b4 board: past leaderboards (empty state) b4 view leaderboards creator">
+        <a href="screens/B4-board-past-leaderboards-empty-state.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B4-board-past-leaderboards-empty-state.webp" alt="Board: Past leaderboards (empty state)" width="1440" height="900"></a>
+        <figcaption><b>B4</b> Board: Past leaderboards (empty state)<small>creator · #/game/tic-tac-toe/leaderboards?tab=past</small></figcaption>
+      </figure>
+      <figure data-search="b4 entry detail: player b4 view leaderboards creator">
+        <a href="screens/B4-entry-detail-player.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B4-entry-detail-player.webp" alt="Entry detail: Player" width="1440" height="900"></a>
+        <figcaption><b>B4</b> Entry detail: Player<small>creator · #/game/tic-tac-toe/leaderboards?tab=player&amp;entry=p-alex</small></figcaption>
+      </figure>
+      <figure data-search="b4 entry detail: bot b4 view leaderboards creator">
+        <a href="screens/B4-entry-detail-bot.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B4-entry-detail-bot.webp" alt="Entry detail: Bot" width="1440" height="900"></a>
+        <figcaption><b>B4</b> Entry detail: Bot<small>creator · #/game/tic-tac-toe/leaderboards?tab=bot&amp;entry=community-corner</small></figcaption>
+      </figure>
+      <figure data-search="b4 rank display: top 3 b4 view leaderboards creator">
+        <a href="screens/B4-rank-display-top-3.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B4-rank-display-top-3.webp" alt="Rank display: top 3" width="1440" height="900"></a>
+        <figcaption><b>B4</b> Rank display: top 3<small>creator · #/game/tic-tac-toe/leaderboards?tab=player</small></figcaption>
+      </figure>
+      <figure data-search="b4 rank display: your rank ± 2 b4 view leaderboards creator">
+        <a href="screens/B4-rank-display-your-rank-2.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B4-rank-display-your-rank-2.webp" alt="Rank display: your rank ± 2" width="1440" height="900"></a>
+        <figcaption><b>B4</b> Rank display: your rank ± 2<small>creator · #/game/tic-tac-toe/leaderboards?tab=player</small></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="group">
+    <h3>B5 Reset the leaderboard</h3>
+    <div class="grid">
+      <figure data-search="b5 reset: confirm modal open b5 reset the leaderboard creator">
+        <a href="screens/B5-reset-confirm-modal-open.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B5-reset-confirm-modal-open.webp" alt="Reset: confirm modal open" width="1440" height="900"></a>
+        <figcaption><b>B5</b> Reset: confirm modal open<small>creator · #/game/century/leaderboards?tab=player&amp;reset=1</small></figcaption>
+      </figure>
+      <figure data-search="b5 board: freshly reset (empty player + bot) b5 reset the leaderboard creator">
+        <a href="screens/B5-board-freshly-reset-empty-player-bot.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B5-board-freshly-reset-empty-player-bot.webp" alt="Board: freshly reset (empty Player + Bot)" width="1440" height="900"></a>
+        <figcaption><b>B5</b> Board: freshly reset (empty Player + Bot)<small>creator · #/game/century/leaderboards?tab=player</small></figcaption>
+      </figure>
+      <figure data-search="b5 past leaderboards: one archived entry b5 reset the leaderboard creator">
+        <a href="screens/B5-past-leaderboards-one-archived-entry.webp" target="_blank" rel="noopener"><img loading="lazy" src="screens/B5-past-leaderboards-one-archived-entry.webp" alt="Past leaderboards: one archived entry" width="1440" height="900"></a>
+        <figcaption><b>B5</b> Past leaderboards: one archived entry<small>creator · #/game/century/leaderboards?tab=past</small></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+<p class="empty" id="none">No screens match.</p>
+</main>
+<script>
+  var q = document.getElementById('q'), none = document.getElementById('none');
+  q.addEventListener('input', function () {
+    var t = q.value.trim().toLowerCase(), shown = 0;
+    document.querySelectorAll('figure').forEach(function (f) {
+      var ok = !t || f.dataset.search.indexOf(t) !== -1;
+      f.classList.toggle('hidden', !ok);
+      if (ok) shown++;
+    });
+    document.querySelectorAll('.group').forEach(function (g) { g.classList.toggle('hidden', !g.querySelector('figure:not(.hidden)')); });
+    document.querySelectorAll('.section').forEach(function (s) { s.classList.toggle('hidden', !s.querySelector('figure:not(.hidden)')); });
+    none.style.display = shown ? 'none' : 'block';
+  });
+</script>
+</body>
+</html>

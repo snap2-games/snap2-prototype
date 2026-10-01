@@ -1,0 +1,85 @@
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.terms {
+  color: var(--text-muted);
+}
+.ink {
+  color: var(--ink);
+}
+
+/* Mock Google account chooser */
+.accounts {
+  display: flex;
+  flex-direction: column;
+  border: var(--border-thin);
+  border-radius: var(--radius-sm);
+  background: var(--surface-raised);
+}
+.account {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  text-align: left;
+  border-radius: var(--radius-sm);
+}
+.account:hover {
+  background: var(--divider);
+}
+.accountText {
+  display: flex;
+  flex-direction: column;
+}
+.accountName {
+  font-weight: var(--weight-semibold);
+}
+
+/* Mock inbox */
+.inbox {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  background: var(--surface-raised);
+  border: var(--border-thin);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+}
+.mail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) 0;
+}
+.mail + .mail {
+  border-top: var(--border-thin-w) solid var(--divider);
+}
+.mailText {
+  display: flex;
+  flex-direction: column;
+}
+.mailSubject {
+  font-weight: var(--weight-semibold);
+}
+
+.tipRow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1-5);
+}
+
+/* A3 / A4 */
+.inlineLink {
+  font-weight: var(--weight-semibold);
+  text-decoration: underline;
+  color: inherit;
+}
+.forgot {
+  align-self: flex-end;
+  color: var(--ink);
+  text-decoration: underline;
+}

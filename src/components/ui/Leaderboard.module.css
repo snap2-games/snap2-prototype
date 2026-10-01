@@ -1,0 +1,32 @@
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: var(--border-thin);
+  border-radius: var(--radius-sm);
+  background: var(--surface-raised);
+  overflow: hidden;
+}
+.row {
+  display: grid;
+  grid-template-columns: var(--space-8) 1fr auto;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--fs-body);
+}
+.row + .row {
+  border-top: var(--border-thin-w) solid var(--divider);
+}
+.rank {
+  color: var(--text-muted);
+}
+.name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.you {
+  background: var(--warning-tint);
+  font-weight: var(--weight-bold);
+}

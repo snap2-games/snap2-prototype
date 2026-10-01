@@ -1,0 +1,27 @@
+.card {
+  --elev: var(--elev-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  text-align: left;
+  background: var(--surface);
+  border: var(--border-thin);
+  border-radius: var(--radius-sm);
+}
+.top {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+.title {
+  font-family: var(--font-display);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-panel-title);
+  font-variation-settings: var(--opsz-text);
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1-5);
+}

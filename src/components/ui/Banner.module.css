@@ -1,0 +1,114 @@
+.banner {
+  position: relative;
+  display: flex;
+  gap: var(--space-4);
+  border: var(--border);
+  width: 100%;
+}
+.md {
+  padding: var(--space-6);
+  border-radius: var(--radius-card);
+}
+.sm {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-control);
+  border-width: var(--border-thin-w);
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-4);
+}
+.text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-weight: var(--weight-extrabold);
+  font-variation-settings: var(--opsz-display);
+}
+.body {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  color: var(--text-body);
+}
+.md .body {
+  padding-left: var(--space-5);
+}
+.md .title + .body {
+  padding-left: var(--space-5);
+}
+.action {
+  flex-shrink: 0;
+}
+.close {
+  align-self: flex-start;
+  display: inline-flex;
+}
+
+/* Warning (Figma): peach, orange border, no shadow */
+.warning {
+  background: var(--warning-tint);
+  border-color: var(--warning-fg);
+}
+/* Error (proposed, stronger): red border, ink shadow, solid icon */
+.error {
+  background: var(--error-tint);
+  border-color: var(--error);
+  box-shadow: var(--shadow-sm);
+}
+/* Success (proposed) */
+.success {
+  background: var(--success-soft);
+  border-color: var(--success-solid);
+}
+.sm.success .body {
+  color: var(--success-text);
+}
+/* Info (proposed) */
+.info {
+  background: var(--surface);
+  border-color: var(--ink);
+}
+
+/* Status mark */
+.mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: var(--radius-round);
+  font-family: var(--font-mono);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-label);
+  line-height: 1;
+}
+.mark_warning {
+  width: var(--dot-md);
+  height: var(--dot-md);
+  background: var(--warning-fg);
+}
+.mark_error {
+  width: var(--icon-md);
+  height: var(--icon-md);
+  background: var(--error);
+  border: var(--border-thin);
+  color: var(--ink);
+}
+.mark_info {
+  width: var(--icon-md);
+  height: var(--icon-md);
+  background: var(--ink);
+  color: var(--text-on-ink);
+}
+.sm .mark_warning {
+  margin-top: var(--space-1);
+}

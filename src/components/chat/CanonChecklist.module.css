@@ -1,0 +1,106 @@
+/* Right-hand panel shared by CANON checklist and Build Console */
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  width: var(--panel-w);
+  padding: var(--space-6);
+  background: var(--surface);
+  border: var(--border-thin);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+}
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.intro {
+  color: var(--text-body);
+}
+.rule {
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-top: var(--border-thin-w) solid var(--text-muted);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.item {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+}
+.itemText {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+.itemHead {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+.itemLabel {
+  font-size: var(--fs-body);
+  font-weight: var(--weight-bold);
+}
+.value {
+  color: var(--text-body);
+}
+.itemOpen {
+  font-weight: var(--weight-medium);
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: var(--status-dot);
+  height: var(--status-dot);
+  border-radius: var(--radius-md);
+  font-family: var(--font-mono);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-label);
+}
+.statusConfirmed {
+  background: var(--success-tint);
+}
+.statusAssumed {
+  background: var(--assumed-tint);
+  color: var(--assumed-text);
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.track {
+  display: flex;
+  height: var(--meter-h);
+  border-radius: var(--radius-xs);
+  background: var(--surface-sand);
+  overflow: hidden;
+}
+.confirmed {
+  background: var(--success-solid);
+}
+.assumed {
+  background: var(--assumed-fg);
+}
+.caption {
+  color: var(--text-body);
+  text-transform: none;
+}

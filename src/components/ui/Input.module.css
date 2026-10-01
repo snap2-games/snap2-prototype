@@ -1,0 +1,107 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1-5);
+}
+.label {
+  color: var(--ink);
+}
+.hint {
+  color: var(--text-body);
+}
+.error {
+  color: var(--error-text);
+}
+
+/* Inputs: white surface, 2px border, 2px shadow (rule 3 and 10) */
+.box {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  background: var(--surface-raised);
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+  padding: 0 var(--space-4);
+}
+.box:focus-within,
+.focused {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+.search {
+  min-height: var(--control-h);
+}
+.invalid {
+  border-color: var(--error);
+  background: var(--error-tint);
+}
+.disabled {
+  box-shadow: none;
+  opacity: var(--disabled-opacity);
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  padding: var(--space-3) 0;
+  font-size: var(--fs-body-lg);
+  line-height: var(--lh-body-lg);
+  outline: none;
+}
+.input::placeholder {
+  color: var(--text-muted);
+}
+.input:disabled {
+  cursor: not-allowed;
+}
+.textarea {
+  resize: vertical;
+}
+
+/* Checkbox (Library filters). Checked state is proposed. */
+.checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-1) 0;
+  cursor: pointer;
+}
+.checkbox input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.check {
+  position: relative;
+  width: var(--icon-md);
+  height: var(--icon-md);
+  border: var(--border);
+  border-radius: var(--radius-badge);
+  background: transparent;
+  flex-shrink: 0;
+}
+.checkbox input:checked + .check {
+  background: var(--ink);
+}
+.checkbox input:checked + .check::after {
+  content: "";
+  position: absolute;
+  left: 30%;
+  top: 10%;
+  width: 30%;
+  height: 55%;
+  border: solid var(--text-on-ink);
+  border-width: 0 var(--border-w) var(--border-w) 0;
+  transform: rotate(45deg);
+}
+.checkbox input:focus-visible + .check {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+.checkbox input:disabled + .check,
+.checkbox input:disabled ~ span {
+  opacity: var(--disabled-opacity);
+}

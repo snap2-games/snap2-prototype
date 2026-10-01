@@ -1,0 +1,78 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1-5);
+}
+.user {
+  align-items: flex-end;
+}
+.buildRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  width: 100%;
+}
+.estimate {
+  color: var(--text-body);
+}
+.buildButton {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-1);
+}
+.history {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: var(--space-2);
+  white-space: nowrap;
+}
+/* Plain draft label next to the title (no box). */
+.draftLabel {
+  color: var(--text-body);
+  white-space: nowrap;
+}
+/* C3 test changes (prototype only; the panel is a TestPanel) */
+.exampleRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+.exampleLabel {
+  min-width: calc(var(--space-12) * 2);
+}
+
+/* C5 restore notice: the flows.md message, then Figma's "Ignores N newer updates" */
+.restoreBody {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.restoreNote {
+  color: var(--text-muted);
+}
+
+/* P2b reviewer notes */
+.notes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin: 0;
+  padding-left: var(--space-5);
+}
+
+/* M2a / M2b / M4b banner buttons */
+.bannerActions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}

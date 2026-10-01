@@ -1,0 +1,63 @@
+.item {
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-4) 0;
+  border-bottom: var(--border-thin);
+}
+.reply {
+  padding: var(--space-2) 0 0;
+  border-bottom: 0;
+}
+.body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+.head {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+.name {
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-body);
+}
+.time {
+  font-weight: var(--weight-regular);
+  color: var(--text-muted);
+}
+.actions {
+  display: flex;
+  gap: var(--space-3);
+  padding-top: var(--space-1);
+}
+.link {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: var(--space-0-5);
+}
+.vote {
+  font-weight: var(--weight-regular);
+  color: var(--text-muted);
+}
+.vote:hover,
+.link:hover {
+  color: var(--ink);
+}
+.voted {
+  color: var(--ink);
+  font-weight: var(--weight-bold);
+}
+
+/* D2c / D3c: flag is an icon button, no text (PM direction). */
+.flag {
+  display: inline-flex;
+  padding: var(--space-0-5);
+  border-radius: var(--radius-control);
+}
+.flag:hover {
+  background: var(--surface-sand);
+}

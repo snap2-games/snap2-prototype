@@ -1,0 +1,443 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  padding-top: var(--space-4);
+}
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.titleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+.by {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-mono);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-label);
+  color: var(--text-body);
+}
+.sep {
+  width: var(--border-thin-w);
+  height: var(--space-4);
+  background: var(--ink);
+}
+
+.columns {
+  display: flex;
+  gap: var(--space-12);
+  align-items: flex-start;
+}
+.main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+.side {
+  flex: 0 0 calc(var(--panel-w) + var(--space-12) * 2);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+/* Media */
+.mediaBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+.media {
+  position: relative;
+  border: var(--border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  background: var(--ink);
+}
+.media img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.launch {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.launch:hover:not(:disabled) {
+  transform: translate(calc(-50% + var(--hover-lift)), calc(-50% + var(--hover-lift)));
+}
+.launch:active:not(:disabled) {
+  transform: translate(calc(-50% + var(--press-sink)), calc(-50% + var(--press-sink)));
+}
+/* Stats and icon actions, straight on the page under the game frame */
+.metaRow {
+  /* Sits close under the game frame (the column gap is wider) so the two read as a group. */
+  margin-top: calc(var(--space-4) - var(--space-12));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+.stats {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  flex-wrap: wrap;
+}
+.stat {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--space-1);
+}
+
+/* Sections */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+.sectionHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+.prompts {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.textLink {
+  color: var(--ink);
+  font-size: var(--fs-body);
+  text-decoration: underline;
+  text-underline-offset: var(--space-1);
+}
+
+.rateRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  padding: var(--space-4);
+  background: var(--surface);
+  border: var(--border-badge);
+  border-radius: var(--radius-sm);
+}
+.rateTitle {
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-body);
+}
+.rateRight {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  flex-wrap: wrap;
+}
+.composer {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-3) var(--space-3) var(--space-4);
+  background: var(--surface-raised);
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+}
+.composer:focus-within {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+.composerInput {
+  flex: 1;
+  min-width: 0;
+  align-self: center;
+  border: none;
+  background: transparent;
+  resize: vertical;
+  font-family: inherit;
+  color: var(--ink);
+}
+.composerInput:focus {
+  outline: none;
+}
+.composerInput::placeholder {
+  color: var(--text-muted);
+}
+.composerActions {
+  display: flex;
+  flex-shrink: 0;
+}
+.chips {
+  display: flex;
+  gap: var(--space-2);
+}
+
+/* Right column */
+.sideBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+/* Creator / Leaderboard toggle: text links, same styling as the top bar breadcrumb. */
+.tabLinks {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  font-family: var(--font-mono);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-label);
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.tabLinks button {
+  text-transform: inherit;
+  color: inherit;
+}
+.tabLinks button:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+.tabLinkActive {
+  color: var(--ink);
+}
+/* Fixed to the creator card's height for both tabs (so Built with and Game lineage below
+   never shift when switching), scrolling inside instead of growing: up to 20 leaderboard
+   rows scroll here rather than stretching the page. */
+.tabPanel {
+  height: calc(var(--space-12) * 7);
+  overflow-y: auto;
+}
+/* The leaderboard preview is a fixed short list, so it never scrolls. */
+.tabPanelBoard {
+  overflow: hidden;
+}
+.leaderboardBox {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  height: 100%;
+  padding: var(--space-4) var(--space-5);
+  background: var(--surface);
+  border: var(--border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-sm);
+}
+.thumbs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(calc(var(--space-12) * 2.5), 1fr));
+  gap: var(--space-3);
+}
+.thumb {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1-5);
+  text-align: left;
+}
+.thumb img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border: var(--border-thin);
+  border-radius: var(--radius-badge);
+}
+.thumb:hover img {
+  box-shadow: var(--shadow-sm);
+}
+
+/* Game lineage (1:2805): origin as a wide card, branches as a scrolling row of small cards. */
+.origin {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+  align-items: start;
+  text-align: left;
+}
+.origin img,
+.branch img {
+  width: 100%;
+  object-fit: cover;
+  border: var(--border-thin);
+  border-radius: var(--radius-badge);
+}
+.origin img {
+  aspect-ratio: 206 / 125;
+}
+.origin:hover img,
+.branch:hover img {
+  box-shadow: var(--shadow-sm);
+}
+.originText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.originTitle {
+  font-weight: var(--weight-semibold);
+  font-size: var(--fs-body);
+}
+.branches {
+  display: flex;
+  gap: var(--space-3);
+  overflow-x: auto;
+  padding-bottom: var(--space-2);
+}
+.branch {
+  flex: 0 0 calc(var(--space-12) * 3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-0-5);
+  text-align: left;
+}
+.branch img {
+  aspect-ratio: 147 / 100;
+  margin-bottom: var(--space-1);
+}
+.handle {
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+  color: var(--text-muted);
+}
+.thumbTitle {
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-body);
+}
+.builtGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.builtGroupLabel {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1-5);
+}
+.builtItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-0-5);
+  padding: var(--space-1) var(--space-3);
+  text-align: left;
+  border-left: var(--border-w) solid var(--brand);
+}
+.builtItem:hover .builtTitle {
+  text-decoration: underline;
+}
+.builtTitle {
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-body);
+}
+
+/* Full build journey modal */
+.journey {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.journeyItem {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-2);
+}
+.journeyItem > article {
+  width: 100%;
+}
+
+@media (max-width: 1100px) {
+  .columns {
+    flex-direction: column;
+  }
+  .side {
+    flex-basis: auto;
+    width: 100%;
+  }
+}
+
+/* Play / Play against a bot, centred on the preview */
+.launchRow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+}
+/* Save as template and Report: icon-only, under the preview */
+.iconRow {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-2);
+}
+/* Leaderboard preview (your rank, a few rows either side) */
+.boardTabs {
+  display: flex;
+  gap: var(--space-4);
+  font-family: var(--font-mono);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-label);
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.boardTabs button {
+  text-transform: inherit;
+  color: inherit;
+}
+.boardTabs button[aria-pressed='true'] {
+  color: var(--ink);
+  text-decoration: underline;
+}
+.boardList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  flex: 1;
+}
+.boardRow {
+  display: grid;
+  grid-template-columns: calc(var(--space-10)) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-control);
+}
+.boardRowYou {
+  background: var(--warning-tint);
+  font-weight: var(--weight-bold);
+}
+.boardName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

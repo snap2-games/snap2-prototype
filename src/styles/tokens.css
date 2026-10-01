@@ -1,0 +1,205 @@
+/*
+  SNAP 2.0 design tokens. The ONLY place raw colours, sizes, radii and shadows live.
+  Approved in Step 1 (see CLAUDE.md section 5 and section 7 rulings).
+  Anything marked "proposed" is not in Figma and was designed to match.
+*/
+:root {
+  /* ---------- Colour: neutrals ---------- */
+  --ink: #171717;                 /* text, borders, every shadow */
+  --text-body: #5c5850;           /* body copy */
+  --text-muted: #6f6a57;          /* secondary text. 5.2:1 on cream, 4.5:1 on page (darkened from Figma #958f79) */
+  --text-on-ink: #fbf9f4;         /* text on ink-filled chips */
+  --text-on-photo: #efead8;       /* landing hero text on the photo (Figma) */
+  --preview-dim: rgb(0 0 0 / 0.2);   /* dark wash over the preview before Play (1:1506) */
+  --table-green-top: #1f4130;     /* preview table edge colours, sampled from the Figma render, */
+  --table-green: #132a1f;         /* fill the space around the table so it never floats in a box */
+  --text-watermark: #dfd5b1;      /* landing "Pixel Crawl II" big background title */
+  --surface: #fbf9f4;             /* cream: modals, panels, user bubble */
+  --surface-raised: #ffffff;      /* bot bubble, Google button, post/thread cards, inputs ONLY */
+  --surface-sand: #eee6d0;        /* tags, selected sidebar item */
+  --surface-selected: #f5f2ea;    /* selected version-history row (1:1308) */
+  --page-bg: #efead8;             /* page base under the gradient */
+  --divider: rgba(23, 23, 23, 0.1);
+  --overlay: rgba(0, 0, 0, 0.6);
+  --overlay-blur: 6px;
+
+  /* ---------- Colour: brand and status ---------- */
+  --brand: #e97a50;               /* primary actions only */
+  --warning-fg: #e97a50;          /* warning border, dot, icon */
+  --warning-tint: #fff4ea;        /* warning background (peach) */
+  --error: #ff5948;               /* error border, icon, meter fill */
+  --error-tint: #ffe9e6;          /* error background */
+  --error-text: #b42318;          /* red text, 6.2:1 on cream */
+  --success-solid: #22b077;       /* confirmed segment, success border, meter fill */
+  --success-tint: #c5f8df;        /* confirmed status dot */
+  --success-soft: #ebf9f4;        /* SNAP APPROVED and success banner background */
+  --success-text: #15795a;        /* green text, 5.1:1 on cream (approved Step 1) */
+  --assumed-fg: #8b5cf6;          /* SNAP assumption icon and segment */
+  --assumed-tint: #e7e2ff;        /* SNAP assumption background */
+  --assumed-text: #6d28d9;        /* violet text on lavender, 5.7:1 (approved Step 1) */
+  --star: #f59e0b;                /* star rating */
+
+  /* ---------- Plans (M1, Figma Home pricing 30:3671) ---------- */
+  --plan-gradient: linear-gradient(20deg, #e97a50 0%, #df6ac9 91%, #ecb66f 100%); /* Creator card */
+
+  /* ---------- Colour: test aids (prototype only, not SNAP's design) ---------- */
+  --test-fill: #e4e4e2;           /* test buttons, panels and notes: muted grey, never cream */
+  --test-fill-hover: #d6d6d3;
+  --test-border: #6b6b6b;         /* dashed */
+  --test-text: #3f3f3f;           /* 8.4:1 on the grey fill */
+  --test-tag: #525252;            /* the small "TEST" label */
+  --test-dock-bg: #f4f4f3;        /* floating test panel: neutral grey, clearly not SNAP's cream */
+
+  /* ---------- Page background ---------- */
+  --page-gradient: url("../assets/page-gradient.svg"); /* Figma "Gradient" incl. grain, 78% opacity */
+  --landing-photo: url("../assets/images/landing-hero.jpg");  /* Home 1:3108 */
+  --landing-gradient: url("../assets/landing-gradient.svg");  /* Home 1:3109, hard-light over the photo */
+  --landing-footer: url("../assets/images/landing-footer.jpg");  /* Home 1:3101 */
+  --gradient-studio: linear-gradient(167deg, #ff77e6 21%, #e7a36d 38%, #fb8575 55%, #a3b8ff 74%, #ac80ef 89%); /* "One Shared Studio" text */
+  --glow-cta: radial-gradient(closest-side, rgba(247, 160, 140, 0.55), rgba(247, 160, 140, 0)); /* "Ready to bring" pink glow */
+
+  /* ---------- Type families ---------- */
+  --font-display: "Bricolage Grotesque Variable", "Bricolage Grotesque", sans-serif;
+  --font-body: "Geist Variable", "Geist", sans-serif;
+  --font-mono: "Geist Mono Variable", "Geist Mono", monospace;
+  --opsz-display: "opsz" 96, "wdth" 100;  /* page, section, modal titles */
+  --opsz-text: "opsz" 14, "wdth" 100;     /* panel and card titles */
+
+  /* ---------- Type scale (size / line-height) ---------- */
+  --fs-watermark: 180px;  /* landing feature title */
+  --fs-slogan: 32px;      /* landing footer */
+  --fs-studio: 70px;      /* landing "One Shared Studio" */
+  --fs-display: 92px;   --lh-display: 0.96;  --tracking-display: -0.04em;
+  --fs-page-title: 42px; --tracking-page-title: -0.01em;
+  --fs-section: 24px;
+  --fs-card-title: 20px;
+  --fs-panel-title: 18px;
+  --fs-body-lg: 16px;   --lh-body-lg: 1.5;
+  --fs-body: 14px;      --lh-body: 18px;
+  --fs-nav: 14px;
+  --fs-small: 11px;     --lh-small: 1.4;
+  --fs-button: 14px;    --lh-button: 16px;
+  --fs-label: 11px;
+  --lh-heading: 1.2;
+  --weight-extralight: 200;
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-extrabold: 800;
+
+  /* ---------- Radius ---------- */
+  --radius-accent: 2px;    /* left edge of prompt-step cards */
+  --radius-xs: 3px;        /* tags */
+  --radius-badge: 4px;     /* badges, chips, checkboxes, small thumbnails */
+  --radius-control: 6px;   /* small and icon buttons, sidebar items */
+  --radius-sm: 8px;        /* buttons, panels, bubbles, inputs */
+  --radius-md: 10px;       /* status dots */
+  --radius-card: 12px;     /* content cards, banners */
+  --radius-lg: 16px;       /* modals */
+  --radius-round: 999px;   /* avatars, pills */
+
+  /* ---------- Border ---------- */
+  --border-w: 2px;
+  --border-badge-w: 1.5px;
+  --border-thin-w: 1px;
+  --border-accent-w: 4px;
+  --border: var(--border-w) solid var(--ink);             /* buttons, inputs, modals, cards, banners */
+  --border-badge: var(--border-badge-w) solid var(--ink); /* badges, chips */
+  --border-thin: var(--border-thin-w) solid var(--ink);   /* static panels, bubbles */
+
+  /* ---------- Elevation: hard shadows, zero blur, ink only ---------- */
+  --elev-sm: 2px;   /* small buttons, chips, inputs, composer, static panels */
+  --elev-md: 4px;   /* default buttons, toasts */
+  --elev-lg: 6px;   /* modals */
+  --shadow-sm: var(--elev-sm) var(--elev-sm) 0 var(--ink);
+  --shadow-md: var(--elev-md) var(--elev-md) 0 var(--ink);
+  --shadow-lg: var(--elev-lg) var(--elev-lg) 0 var(--ink);
+  /* Soft, blurred shadow: only for things that float outside SNAP's neo-brutalist layout (toasts, the test panel). */
+  --shadow-soft: 0 4px 16px rgb(23 23 23 / 0.14);
+
+  /* ---------- Interaction (proposed) ---------- */
+  --hover-lift: -1px;       /* hover moves up-left 1px and grows the shadow 1px */
+  --hover-grow: 1px;
+  --press-sink: 2px;        /* pressed moves down-right 2px and drops the shadow */
+  --focus-ring: 2px solid var(--ink);
+  --focus-offset: 2px;
+  --disabled-opacity: 0.45;
+  --duration-fast: 120ms;
+
+  /* ---------- Spacing (4px base) ---------- */
+  --space-0-5: 2px;
+  --space-1: 4px;
+  --space-1-5: 6px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* ---------- Sizes ---------- */
+  --icon-xs: 10px;
+  --icon-sm: 14px;
+  --icon-md: 16px;
+  --icon-lg: 21px;
+  --icon-xl: 24px;
+  --dot-sm: 5px;
+  --dot-md: 10px;
+  --status-dot: 20px;
+  --timeline-dot: 15px;       /* version-history checkpoint dot (1:1308) */
+  --timeline-dot-inner: 4px;
+  --avatar-sm: 24px;
+  --avatar-md: 32px;
+  --avatar-lg: 48px;
+  --icon-button: 26px;
+  --control-h: 48px;
+  --meter-h: 6px;
+  --composer-min-h: 100px;
+  --star-size: 18px;
+
+  /* ---------- Layout ---------- */
+  --sidebar-w: 245px;
+  --rail-w: 65px;
+  --modal-w: 480px;
+  --modal-w-wide: 624px;
+  --logo-h: 28px;               /* SNAP logo (hand + wordmark): sidebar */
+  --logo-h-lg: 34px;            /* SNAP logo: landing nav and footer */
+  --logo-icon-h: 30px;          /* hand icon alone: collapsed sidebar rail */
+  --logo-icon-h-lg: 40px;       /* hand icon alone: sign-in cards */
+  --splash-hand-w: min(402px, 62vw);      /* load cover: the hand, as in the brand cover (1442px wide) */
+  --splash-wordmark-w: min(340px, 56vw);  /* load cover: the wordmark */
+  --dialog-title-gap: var(--space-2);  /* popups and sign-in cards: title to body copy (tight); body to content is the card gap, 24px */
+  --test-dock-w: 320px;         /* floating test panel */
+  --toast-top: 64px;            /* toasts sit below the top bar */        /* long-content modals (full build journey): modal-w + 30% */
+  --panel-w: 300px;
+  --preview-share: 0.515;       /* C1 preview pane: 708 of the 1375px beside the rail (1:1506) */
+  --chat-w: 728px;              /* chat column (1:844) */
+  --hero-w: 720px;              /* landing prompt box */
+  --hero-text-w: 448px;
+  --bubble-user-max: 540px;
+  --bubble-bot-max: 560px;
+  --game-card-w: 278px;
+  --game-thumb-h: 155px;
+  --poster-w: 317px;             /* landing "Ranked and rising" poster */
+  --poster-h: 409px;
+  --collage-thumb: 136px;        /* landing community collage tiles */
+  --collage-photo-w: 200px;
+  --feature-img-w: 823px;        /* landing Pixel Crawl screenshot */
+  --cta-art: 320px;              /* landing retro computer */
+  --content-max: 1280px;
+  --protobar-h: 32px;           /* prototype bar docked along the bottom; pages leave this much room for it */
+  --marker-dot: 10px;            /* Placeholder / Proposed hover marker */
+  --tooltip-w: 260px;
+  /* Layout breakpoint: 1100px (chat panel stacks). Used in media queries, which cannot read tokens. */
+  --z-pane: 40;                 /* preview pane, under the prototype toolbar */
+  --z-toolbar: 50;
+  --z-modal: 100;
+  --z-toast: 110;
+  --z-testdock: 115;            /* floating test panel: above modals so a modal's test shortcut stays clickable */
+  --z-tooltip: 120;
+  --z-splash: 200;              /* load cover: over everything, the prototype bar too */
+}

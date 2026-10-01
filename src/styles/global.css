@@ -1,0 +1,186 @@
+@import "@fontsource-variable/bricolage-grotesque/opsz.css";
+@import "@fontsource-variable/geist/index.css";
+@import "@fontsource-variable/geist-mono/index.css";
+@import "./tokens.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  /* Room for the prototype bar docked along the bottom, so nothing ends up under it. */
+  padding-bottom: var(--protobar-h);
+  background: var(--page-bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, p {
+  margin: 0;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+/* ---------- Type roles (CLAUDE.md 5.3) ---------- */
+.t-display {
+  font-family: var(--font-display);
+  font-weight: var(--weight-extrabold);
+  font-size: var(--fs-display);
+  line-height: var(--lh-display);
+  letter-spacing: var(--tracking-display);
+  font-variation-settings: var(--opsz-text);
+}
+.t-page-title {
+  font-family: var(--font-display);
+  font-weight: var(--weight-extrabold);
+  font-size: var(--fs-page-title);
+  line-height: var(--lh-heading);
+  letter-spacing: var(--tracking-page-title);
+  font-variation-settings: var(--opsz-display);
+}
+.t-section {
+  font-family: var(--font-display);
+  font-weight: var(--weight-extrabold);
+  font-size: var(--fs-section);
+  line-height: var(--lh-heading);
+  font-variation-settings: var(--opsz-display);
+}
+.t-card-title {
+  font-family: var(--font-display);
+  font-weight: var(--weight-extrabold);
+  font-size: var(--fs-card-title);
+  line-height: var(--lh-heading);
+  font-variation-settings: var(--opsz-text);
+}
+.t-panel-title {
+  font-family: var(--font-display);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-panel-title);
+  line-height: var(--lh-heading);
+  font-variation-settings: var(--opsz-text);
+}
+.t-body-lg {
+  font-size: var(--fs-body-lg);
+  line-height: var(--lh-body-lg);
+}
+.t-body {
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+}
+.t-small {
+  font-size: var(--fs-small);
+  line-height: var(--lh-small);
+}
+.t-label {
+  font-family: var(--font-mono);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-label);
+  line-height: var(--lh-heading);
+  text-transform: uppercase;
+}
+.t-muted {
+  color: var(--text-muted);
+}
+.t-body-color {
+  color: var(--text-body);
+}
+
+/*
+  Shared press behaviour (proposed). An element sets --elev to its shadow size.
+  [data-force] lets the gallery show hover/pressed/focus statically.
+*/
+.pressable {
+  --elev: var(--elev-md);
+  box-shadow: var(--elev) var(--elev) 0 var(--ink);
+  transition:
+    transform var(--duration-fast) ease-out,
+    box-shadow var(--duration-fast) ease-out;
+}
+.pressable:hover:not(:disabled),
+.pressable[data-force="hover"] {
+  transform: translate(var(--hover-lift), var(--hover-lift));
+  box-shadow: calc(var(--elev) + var(--hover-grow)) calc(var(--elev) + var(--hover-grow)) 0 var(--ink);
+}
+.pressable:active:not(:disabled),
+.pressable[data-force="pressed"] {
+  transform: translate(var(--press-sink), var(--press-sink));
+  box-shadow: none;
+}
+.pressable[data-force="focus"] {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Popups and sign-in cards (Modal and AuthCard carry `.dialog`), shared rule (PM direction):
+   a lone text link, one not directly under a button, sits right-aligned with an arrow.
+   A link paired under a primary or secondary button stays centred, as is. */
+.dialog [data-variant="text"] {
+  align-self: flex-end;
+  width: auto;
+}
+.dialog [data-variant="text"] > span::after {
+  content: " →";
+}
+.dialog :is([data-variant="primary"], [data-variant="secondary"], [data-variant="outline"]) + [data-variant="text"] {
+  align-self: stretch;
+  width: 100%;
+}
+.dialog :is([data-variant="primary"], [data-variant="secondary"], [data-variant="outline"]) + [data-variant="text"] > span::after {
+  content: none;
+}
+/* Exception (PM ruling): a lone back-navigation link points backward, so it sits left as "← Back". */
+.dialog [data-variant="text"][data-back] {
+  align-self: flex-start;
+}
+.dialog [data-variant="text"][data-back] > span::after {
+  content: none;
+}
+.dialog [data-variant="text"][data-back] > span::before {
+  content: "← ";
+}

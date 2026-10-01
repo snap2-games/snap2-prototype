@@ -1,0 +1,93 @@
+/* Prototype bar: fixed along the bottom, full width, one row, small mono text. */
+.bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: var(--z-toolbar);
+  height: var(--protobar-h);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 0 var(--space-3);
+  overflow-x: auto;
+  white-space: nowrap;
+  background: var(--surface);
+  border-top: var(--border-thin);
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.label {
+  font-weight: var(--weight-bold);
+  color: var(--text-body);
+}
+.group {
+  display: inline-flex;
+  gap: var(--space-0-5);
+  padding: var(--space-0-5);
+  border: var(--border-thin);
+  border-radius: var(--radius-control);
+}
+.persona {
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-badge);
+  font: inherit;
+  color: inherit;
+  text-transform: inherit;
+}
+.persona:hover {
+  background: var(--surface-sand);
+}
+/* Active persona: ink fill (rule 12). */
+.persona.on {
+  background: var(--ink);
+  color: var(--text-on-ink);
+  font-weight: var(--weight-bold);
+}
+.check {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  cursor: pointer;
+}
+.check input {
+  margin: 0;
+  accent-color: var(--ink);
+}
+.spacer {
+  flex: 1;
+}
+.link {
+  font: inherit;
+  color: var(--text-body);
+  text-decoration: none;
+  text-transform: inherit;
+}
+.link:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+.persona:focus-visible,
+.link:focus-visible,
+.check input:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+/* Phones: drop the label and the design-system link so the rest stays on one line. */
+@media (max-width: 700px) {
+  .label,
+  .wideOnly {
+    display: none;
+  }
+  .bar {
+    gap: var(--space-2);
+    padding: 0 var(--space-2);
+  }
+  .persona {
+    padding: var(--space-1) var(--space-1-5);
+  }
+}

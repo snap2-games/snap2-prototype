@@ -1,0 +1,143 @@
+/* Version history panel (1:1308): same panel as the CANON checklist. */
+.panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  width: var(--panel-w);
+  padding: var(--space-6);
+  background: var(--surface);
+  border: var(--border-thin);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+}
+.close {
+  position: absolute;
+  top: var(--space-3);
+  right: var(--space-3);
+  display: inline-flex;
+  padding: var(--space-1);
+  background: none;
+  border: 0;
+  color: var(--ink);
+  cursor: pointer;
+}
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.intro {
+  color: var(--text-muted);
+}
+.rule {
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-top: var(--border-thin-w) solid var(--text-muted);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.row {
+  display: flex;
+  align-items: stretch;
+  gap: var(--space-2);
+  width: 100%;
+  padding: var(--space-2);
+  background: none;
+  border: var(--border-thin-w) solid transparent;
+  border-radius: var(--radius-control);
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+}
+.row:hover {
+  background: var(--surface-selected);
+}
+.row:focus-visible {
+  outline: var(--border-w) solid var(--ink);
+  outline-offset: var(--space-0-5);
+}
+.selected {
+  background: var(--surface-selected);
+  border-color: var(--ink);
+}
+
+/* Timeline: a dot per checkpoint joined by a line. */
+.track {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  width: var(--timeline-dot);
+}
+.dot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: var(--timeline-dot);
+  height: var(--timeline-dot);
+  background: var(--surface);
+  border: var(--border-thin);
+  border-radius: var(--radius-round);
+}
+.dot::after {
+  content: '';
+  width: var(--timeline-dot-inner);
+  height: var(--timeline-dot-inner);
+  background: var(--text-muted);
+  border-radius: var(--radius-round);
+}
+.selected .dot {
+  background: var(--brand);
+}
+.selected .dot::after {
+  background: var(--surface-raised);
+}
+.line {
+  flex: 1;
+  min-height: var(--space-4);
+  border-left: var(--border-thin);
+}
+
+.text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+.date {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-1-5);
+  font-size: var(--fs-small);
+  font-weight: var(--weight-bold);
+}
+.version {
+  font-family: var(--font-mono);
+  color: var(--text-body);
+}
+.alert {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: var(--space-3);
+  height: var(--space-3);
+  background: var(--brand);
+  border-radius: var(--radius-round);
+  color: var(--surface-raised);
+  font-size: var(--fs-small);
+  font-weight: var(--weight-bold);
+  line-height: 1;
+}

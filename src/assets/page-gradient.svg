@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1375" height="900" viewBox="0 0 1375 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Gradient" opacity="0.78" filter="url(#filter0)">
+<g clip-path="url(#paint0_angular_0_63_clip_path)" data-figma-skip-parse="true"><g transform="matrix(0.648379 0.706 -1.20062 0.832834 912.448 607)"><foreignObject x="-1073.27" y="-1073.27" width="2146.54" height="2146.54"><div xmlns="http://www.w3.org/1999/xhtml" style="background:conic-gradient(from 90deg,rgba(255, 185, 226, 1) 0deg,rgba(255, 208, 161, 1) 106.197deg,rgba(255, 244, 234, 0) 155.769deg,rgba(255, 244, 234, 0) 182.814deg,rgba(255, 158, 148, 1) 261.323deg,rgba(255, 185, 226, 1) 360deg);height:100%;width:100%;opacity:1"></div></foreignObject></g></g><rect width="1375" height="900" data-figma-gradient-fill="{&#34;type&#34;:&#34;GRADIENT_ANGULAR&#34;,&#34;stops&#34;:[{&#34;color&#34;:{&#34;r&#34;:1.0,&#34;g&#34;:0.72813999652862549,&#34;b&#34;:0.88927990198135376,&#34;a&#34;:1.0},&#34;position&#34;:0.0},{&#34;color&#34;:{&#34;r&#34;:1.0,&#34;g&#34;:0.81869298219680786,&#34;b&#34;:0.63316929340362549,&#34;a&#34;:1.0},&#34;position&#34;:0.2949911355972290},{&#34;color&#34;:{&#34;r&#34;:1.0,&#34;g&#34;:0.95686274766921997,&#34;b&#34;:0.91764706373214722,&#34;a&#34;:0.0},&#34;position&#34;:0.43269231915473938},{&#34;color&#34;:{&#34;r&#34;:1.0,&#34;g&#34;:0.95686274766921997,&#34;b&#34;:0.91764706373214722,&#34;a&#34;:0.0},&#34;position&#34;:0.50781625509262085},{&#34;color&#34;:{&#34;r&#34;:1.0,&#34;g&#34;:0.62006741762161255,&#34;b&#34;:0.5812988281250,&#34;a&#34;:1.0},&#34;position&#34;:0.72589677572250366}],&#34;transform&#34;:{&#34;m00&#34;:1296.7575683593750,&#34;m01&#34;:-2401.2312011718750,&#34;m02&#34;:1464.68457031250,&#34;m10&#34;:1411.9998779296875,&#34;m11&#34;:1665.668457031250,&#34;m12&#34;:-931.8342285156250},&#34;opacity&#34;:1.0,&#34;blendMode&#34;:&#34;NORMAL&#34;,&#34;stopsVar&#34;:[{&#34;color&#34;:{&#34;r&#34;:1.0,&#34;g&#34;:0.72813999652862549,&#34;b&#34;:0.88927990198135376,&#34;a&#34;:1.0},&#34;position&#34;:0.0},{&#34;color&#34;:{&#34;r&#34;:1.0,&#34;g&#34;:0.81869298219680786,&#34;b&#34;:0.63316929340362549,&#34;a&#34;:1.0},&#34;position&#34;:0.2949911355972290},{&#34;color&#34;:{&#34;r&#34;:1.0,&#34;g&#34;:0.95686274766921997,&#34;b&#34;:0.91764706373214722,&#34;a&#34;:0.0},&#34;position&#34;:0.43269231915473938},{&#34;color&#34;:{&#34;r&#34;:1.0,&#34;g&#34;:0.95686274766921997,&#34;b&#34;:0.91764706373214722,&#34;a&#34;:0.0},&#34;position&#34;:0.50781625509262085},{&#34;color&#34;:{&#34;r&#34;:1.0,&#34;g&#34;:0.62006741762161255,&#34;b&#34;:0.5812988281250,&#34;a&#34;:1.0},&#34;position&#34;:0.72589677572250366}],&#34;visible&#34;:true}"/>
+</g>
+<defs>
+<filter id="filter0" x="0" y="0"  width="1375" height="900" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="2 2" stitchTiles="stitch" numOctaves="3" result="noise" seed="6804" />
+<feColorMatrix in="noise" type="luminanceToAlpha" result="alphaNoise" />
+<feComponentTransfer in="alphaNoise" result="coloredNoise1">
+<feFuncA type="discrete" tableValues="0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+</feComponentTransfer>
+<feComposite operator="in" in2="shape" in="coloredNoise1" result="noise1Clipped" />
+<feFlood flood-color="#F8EDE0" result="color1Flood" />
+<feComposite operator="in" in2="noise1Clipped" in="color1Flood" result="color1" />
+<feMerge result="effect1_noise_0_63">
+<feMergeNode in="shape" />
+<feMergeNode in="color1" />
+</feMerge>
+</filter>
+<clipPath id="paint0_angular_0_63_clip_path"><rect width="1375" height="900"/></clipPath></defs>
+</svg>

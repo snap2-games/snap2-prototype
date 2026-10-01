@@ -1,0 +1,17 @@
+.logo {
+  display: block;
+  width: auto;
+  flex-shrink: 0;
+}
+.full_md {
+  height: var(--logo-h);
+}
+.full_lg {
+  height: var(--logo-h-lg);
+}
+.icon_md {
+  height: var(--logo-icon-h);
+}
+.icon_lg {
+  height: var(--logo-icon-h-lg);
+}

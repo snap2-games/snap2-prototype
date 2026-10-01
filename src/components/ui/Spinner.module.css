@@ -1,0 +1,33 @@
+.spinner {
+  display: inline-block;
+  flex-shrink: 0;
+  border-radius: var(--radius-round);
+  border: var(--border-w) solid var(--divider);
+  animation: spin 800ms linear infinite;
+}
+.sm {
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+}
+.md {
+  width: var(--icon-md);
+  height: var(--icon-md);
+}
+.ink {
+  border-top-color: var(--ink);
+}
+.success {
+  border-top-color: var(--success-solid);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation-duration: 2400ms;
+  }
+}

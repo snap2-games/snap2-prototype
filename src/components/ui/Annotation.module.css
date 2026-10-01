@@ -1,0 +1,14 @@
+.note {
+  display: inline-flex;
+  align-self: flex-start;
+  padding: var(--space-0-5) var(--space-1-5);
+  border: var(--border-thin-w) dashed var(--assumed-text);
+  border-radius: var(--radius-badge);
+  background: var(--surface-raised);
+  color: var(--assumed-text);
+  font-family: var(--font-mono);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-label);
+  line-height: var(--lh-small);
+  white-space: nowrap;
+}

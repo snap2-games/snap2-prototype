@@ -1,0 +1,98 @@
+/* Submit modal (Figma 1:1643): a boxed version list, a Public / Private segment, then the actions. */
+.versions {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface-raised);
+  border: var(--border);
+  border-radius: var(--radius-sm);
+}
+.all {
+  padding: var(--space-3) var(--space-4);
+  border-bottom: var(--border);
+}
+.all span {
+  font-family: var(--font-mono);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-label);
+  text-transform: uppercase;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+}
+.row + .row {
+  border-top: var(--border-thin-w) solid var(--divider);
+}
+.row span {
+  font-weight: var(--weight-semibold);
+}
+
+.visibility {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.segment {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: var(--space-0-5);
+  background: var(--surface-sand);
+  border: var(--border);
+  border-radius: var(--radius-sm);
+}
+.segment button {
+  padding: var(--space-2);
+  border-radius: var(--radius-control);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-weight: var(--weight-bold);
+  font-size: var(--fs-button);
+  text-transform: uppercase;
+}
+.segment .on {
+  background: var(--surface);
+  border: var(--border);
+}
+.people {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.emailRow {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-2);
+}
+.emailRow > div {
+  flex: 1;
+}
+.emails {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.emails li {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-0-5) var(--space-2);
+  background: var(--surface-sand);
+  border-radius: var(--radius-badge);
+  font-size: var(--fs-small);
+}
+.emails button {
+  color: var(--text-body);
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-3);
+}
+.foot {
+  color: var(--text-body);
+}
